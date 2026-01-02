@@ -140,7 +140,6 @@ Enables Cross-Band Repeater mode.
 Requirements:
 * VFO A and VFO B must be set to different bands (VHF and UHF)
 * Both VFOs must be permitted to transmit
-Behaviour:
 * Signals received on either VFO are retransmitted on the other
 * Both VFOs appear active
 * An XB icon is displayed while active
