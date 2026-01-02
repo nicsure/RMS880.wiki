@@ -66,3 +66,197 @@ Functions the same as Channel Mode. If the entered channel is not a member of th
 
 ## 0 and * (Group Mode Only)
 Selects the previous or next group.
+
+
+# Key Functions
+Key Functions are accessed via LP-GREEN, which opens a dedicated menu containing radio-mode–specific functions.  
+Each function in this menu may also be assigned directly to a key press and customized by the user.  
+For more information on key customization, see: **RMS → User Keys** and **Main Menu → User Keys**
+When a function is selected in the menu, its currently assigned key (if any) is displayed beneath the menu for reference.
+
+## Edit TX Frequency
+Default Key: LP-RED  
+Allows entry of a split (offset) transmit frequency. Frequency entry follows the same rules as RX frequency entry.  
+Enter an absolute TX frequency by keying in the value directly.  
+Enter an offset TX frequency by pressing UP or DOWN to indicate the entered value is relative to the RX frequency. When an offset is selected, a + or - symbol appears next to the input field.
+
+## Reverse TX / RX
+Default Key: LP-5  
+When operating with a split or offset TX frequency, this function swaps the RX and TX frequencies. When active, an R indicator appears in the VFO display. Activating the function again restores the original configuration.
+
+## Busy Lock
+Default Key: LP-6  
+Prevents transmission when the squelch is open. When active, a padlock symbol is displayed on the VFO.
+
+## Squelch Override
+Default Key: SP-S1  
+Forces the squelch open regardless of received signals or tones. While active, the RX/TX indicator area displays OV. Activate the function again to cancel the override.
+
+## Multiwatch
+Default Key: SP-9  
+When enabled, the radio continuously monitors all three VFOs. Upon receiving a signal, the radio switches to the active VFO.
+After the signal ends, the radio either:
+* Remains on the detected VFO, or
+* Returns to the previously active VFO  
+This behaviour is controlled by **Menu → VFO → MW Keep VFO**.
+A circular arrow icon is shown when Multiwatch is active.
+
+## Key Lock
+Default Key: LP-*  
+Locks the keypad to prevent accidental input. When active, a key icon is displayed. Only PTT and the key assigned to Key Lock remain functional.
+If Menu → Advanced → PIN is enabled:
+* PTT is disabled
+* The configured PIN must be entered to unlock the keypad
+
+## Edit RX Frequency
+Default Key: LP-0  
+In Channel and Group modes, numeric keys are assigned to other functions and cannot initiate RX frequency editing directly. This function must be used to begin editing the RX frequency of a channel.
+
+## Enter Group
+Default Key: LP-#  
+Available in Group Mode. Allows direct entry of a group number:
+* 1 = Group A
+* 2 = Group B
+* 3 = Group C etc..
+
+## Scan (Menu)
+Default Key: LP-3  
+Starts a scan using parameters defined in the scanning menu.
+* Frequency Mode: Scans frequencies using configured scan settings
+* Channel Mode: Scans all channels that do not require switching between HF and VHF
+* Group Mode: Scans all channels in the selected group that do not require HF/VHF switching  
+See: Menu → Scanning
+
+## Scan (VFO)
+Default Key: LP-4  
+Available in Frequency Mode only. Starts a scan using the current VFO settings, rather than the scan settings defined in the menu.
+
+## Shut Down
+Default Key: LP-EMG  
+Places the radio into a safe shutdown state so it may be powered off. This is only required when the red flash deferral icon is displayed.
+
+## XB Repeater
+Default Key: LP-S2  
+Enables Cross-Band Repeater mode.  
+Requirements:
+* VFO A and VFO B must be set to different bands (VHF and UHF)
+* Both VFOs must be permitted to transmit
+Behaviour:
+* Signals received on either VFO are retransmitted on the other
+* Both VFOs appear active
+* An XB icon is displayed while active
+
+## Day / Night Mode
+Default Key: SP-EMG  
+Toggles the LCD between Day and Night display modes. Night mode is typically dimmer Brightness levels for both modes are configurable See: **Menu → Display → Day/Night Level**  
+A crescent moon icon is displayed in Night mode.
+
+## Frequency Counter
+Default Key: LP-7  
+Also known as a Fast Frequency Scanner on other radios. Rapidly scans for strong signals and locks onto them quickly. The scan is limited to the band (HF or VHF/UHF) on which it is initiated.
+
+## Invert LCD
+Default Key: LP-S1  
+Toggles the LCD between normal and inverted display modes. Inverted mode can improve readability in bright ambient light.
+
+## Si4732 Tuner
+Default Key: LP-8  
+Enters Tuner mode. See: **Radio Modes → Tuner**
+
+## Spectrum Scope
+Default Key: LP-2  
+Enters Spectrum Scope mode. See: **Radio Modes → Scope**
+
+## Scan Presets
+Default Key: LP-1  
+Displays a menu of pre-configured Frequency Mode scan presets.  
+* Use UP/DOWN to browse presets
+* Press RED to exit without starting a scan  
+See: **RMS → Scanning** and **Main Menu → Scanning**
+
+DTMF Presets
+
+Default Key: SP-S2
+
+Displays a menu of pre-configured DTMF tone sequences.
+
+Use UP/DOWN to browse sequences
+
+Press RED to exit without transmitting
+
+See:
+
+RMS → DTMF
+
+Main Menu → DTMF
+
+Chan → VFO
+
+Default Key: None
+
+Available in Channel and Group modes only.
+
+Copies the currently selected channel into Frequency Mode on the VFO.
+
+DTMF Speed Dial
+
+Default Key: None
+
+When assigned to LP-0 through LP-9, transmits the DTMF preset associated with the corresponding numeric slot.
+
+GPS
+
+Default Key: None
+
+Enters GPS operating mode.
+See: Radio Modes → GPS
+
+Enter DTMF
+
+Default Key: None
+
+Allows manual entry of a DTMF sequence for transmission.
+
+Key mapping:
+
+0–9, *, # → Enter themselves
+
+GREEN = A
+
+UP = B
+
+DOWN = C
+
+RED = D
+
+Press PTT to transmit
+
+Press S2 to cancel
+
+Beacons
+
+Default Key: None
+
+Displays a list of received APRS beacons.
+
+Beacons are numbered #1–#50
+
+#1 is the most recently received
+
+Use UP/DOWN to browse
+
+Press RED to exit
+
+Weather
+
+Default Key: None
+
+If a Weather APRS packet has been received, displays the decoded weather data.
+
+Press RED to exit.
+
+TX Power Up / TX Power Down
+
+Default Key: None
+
+Increases or decreases the transmit power level of the active VFO.
