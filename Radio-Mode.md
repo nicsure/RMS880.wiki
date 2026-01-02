@@ -146,7 +146,8 @@ Requirements:
 
 ## Day / Night Mode
 Default Key: SP-EMG  
-Toggles the LCD between Day and Night display modes. Night mode is typically dimmer. Brightness levels for both modes are configurable. See: **Menu → Display → Day/Night Level**  
+Toggles the LCD between Day and Night display modes. Night mode is typically dimmer. Brightness levels for both modes are configurable.  
+See: **Menu → Display → Day/Night Level**  
 A crescent moon icon is displayed in Night mode.
 
 ## Frequency Counter
