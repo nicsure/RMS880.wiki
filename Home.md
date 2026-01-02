@@ -2,3 +2,30 @@
 
 This wiki will evolve over time as I add more and more documentation which I'm going to have to do piece wise.
 
+## RMS
+* Serial Ports and BAUD rate
+* Channels
+* Groups
+* User Keys
+* Band Plan
+* Scanning
+* DTMF
+* GPS/APRS
+* Settings
+* Codeplug
+* Power
+* Calibration
+* Remote
+* Fonts
+* UI
+* Startup
+* Firmware
+
+## Radio
+* Operating Modes
+  > Radio  
+  > Tuner  
+  > GPS  
+  > Cross Band Repeater  
+  > KISS  
+
