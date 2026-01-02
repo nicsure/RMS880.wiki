@@ -20,6 +20,7 @@ This wiki will evolve over time as I add more and more documentation which I'm g
 * UI
 * Startup
 * Firmware
+* MacOS & Linux
 
 ## Radio
 * Operating Modes
@@ -28,4 +29,22 @@ This wiki will evolve over time as I add more and more documentation which I'm g
   > GPS  
   > Cross Band Repeater  
   > KISS  
+* Main Menu
+  > Channel  
+  > CMS  
+  > Squelch  
+  > Scanning  
+  > VFO  
+  > Calibration  
+  > Display  
+  > User Keys  
+  > Advanced  
+  > DTMF  
+  > Time  
+  > GPS  
+  > APRS  
+  > Band Plan  
+  > Shut Down  
+
+
 
