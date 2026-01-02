@@ -174,89 +174,48 @@ Displays a menu of pre-configured Frequency Mode scan presets.
 * Press RED to exit without starting a scan  
 See: **RMS → Scanning** and **Main Menu → Scanning**
 
-DTMF Presets
-
-Default Key: SP-S2
-
+## DTMF Presets
+Default Key: SP-S2  
 Displays a menu of pre-configured DTMF tone sequences.
+* Use UP/DOWN to browse sequences
+* Press RED to exit without transmitting  
+See: **RMS → DTMF** and** Main Menu → DTMF**
 
-Use UP/DOWN to browse sequences
+## Chan 2 VFO
+Default Key: None  
+Available in Channel and Group modes only. Copies the currently selected channel into Frequency Mode on the VFO.
 
-Press RED to exit without transmitting
-
-See:
-
-RMS → DTMF
-
-Main Menu → DTMF
-
-Chan → VFO
-
-Default Key: None
-
-Available in Channel and Group modes only.
-
-Copies the currently selected channel into Frequency Mode on the VFO.
-
-DTMF Speed Dial
-
-Default Key: None
-
+## DTMF Speed Dial
+Default Key: None  
 When assigned to LP-0 through LP-9, transmits the DTMF preset associated with the corresponding numeric slot.
 
-GPS
+## GPS
+Default Key: None  
+Enters GPS operating mode. See: **Radio Modes → GPS**
 
-Default Key: None
-
-Enters GPS operating mode.
-See: Radio Modes → GPS
-
-Enter DTMF
-
-Default Key: None
-
-Allows manual entry of a DTMF sequence for transmission.
-
+## Enter DTMF
+Default Key: None  
+Allows manual entry of a DTMF sequence for transmission.  
 Key mapping:
+* 0–9, *, # → Enter themselves
+* GREEN = A
+* UP = B
+* DOWN = C
+* RED = D
+* PTT to transmit
+* S2 to cancel
 
-0–9, *, # → Enter themselves
-
-GREEN = A
-
-UP = B
-
-DOWN = C
-
-RED = D
-
-Press PTT to transmit
-
-Press S2 to cancel
-
-Beacons
-
-Default Key: None
-
+## Beacons
+Default Key: None  
 Displays a list of received APRS beacons.
+* Beacons are numbered #1–#50. #1 is the most recently received
+* Use UP/DOWN to browse
+* Press RED to exit
 
-Beacons are numbered #1–#50
+## Weather
+Default Key: None  
+If a Weather APRS packet has been received, displays the decoded weather data. Press RED to exit.
 
-#1 is the most recently received
-
-Use UP/DOWN to browse
-
-Press RED to exit
-
-Weather
-
-Default Key: None
-
-If a Weather APRS packet has been received, displays the decoded weather data.
-
-Press RED to exit.
-
-TX Power Up / TX Power Down
-
-Default Key: None
-
+## TX Power Up / TX Power Down
+Default Key: None  
 Increases or decreases the transmit power level of the active VFO.
