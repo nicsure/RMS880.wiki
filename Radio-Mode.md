@@ -178,7 +178,7 @@ Default Key: SP-S2
 Displays a menu of pre-configured DTMF tone sequences.
 * Use UP/DOWN to browse sequences
 * Press RED to exit without transmitting  
-See: **RMS → DTMF** and** Main Menu → DTMF**
+See: **RMS → DTMF** and **Main Menu → DTMF**
 
 ## Chan 2 VFO
 Default Key: None  
