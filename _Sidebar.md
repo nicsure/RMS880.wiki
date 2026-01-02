@@ -1,1 +1,1 @@
-Test
+[Home](https://github.com/nicsure/RMS880/wiki)
