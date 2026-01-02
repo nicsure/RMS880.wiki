@@ -20,7 +20,7 @@ The radio can store up to 999 pre-programmed channels. Channel Mode provides acc
 * Group Mode  
 The pre-programmed channels can also be organized into groups (sometimes referred to as “zones” in other radios). Group Mode allows browsing and operating channels according to these groupings for easier management and navigation.
 
-
+# 
 # Controls
 ## SP-RED
 Switches the active position (VFO) between Frequency, Channel, and Group modes.
@@ -30,7 +30,6 @@ Switches the active position (VFO) between Frequency, Channel, and Group modes.
 ## SP-#
 Cycles the active position (VFO) between A, B, and C.
 
-> Important
 > nicFW has historically used the above key combinations consistently across all supported radios.
 However, the RT-880’s native firmware implements these functions in reverse. To accommodate this difference, a setting is provided to swap the behavior of SP-RED and SP-#.  
 See: Main Menu → Advanced → #/Red Mode
@@ -67,7 +66,7 @@ Functions the same as Channel Mode. If the entered channel is not a member of th
 ## 0 and * (Group Mode Only)
 Selects the previous or next group.
 
-
+# 
 # Key Functions
 Key Functions are accessed via LP-GREEN, which opens a dedicated menu containing radio-mode–specific functions.  
 Each function in this menu may also be assigned directly to a key press and customized by the user.  
