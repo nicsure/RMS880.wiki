@@ -70,7 +70,7 @@ Selects the previous or next group.
 # Key Functions
 Key Functions are accessed via LP-GREEN, which opens a dedicated menu containing radio-mode–specific functions.  
 Each function in this menu may also be assigned directly to a key press and customized by the user.  
-For more information on key customization, see: **RMS → User Keys** and **Main Menu → User Keys**
+For more information on key customization, see: **RMS → User Keys** and **Main Menu → User Keys**  
 When a function is selected in the menu, its currently assigned key (if any) is displayed beneath the menu for reference.
 
 ## Edit TX Frequency
