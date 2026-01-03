@@ -26,7 +26,7 @@ Each group can be assigned a custom name of up to 12 characters.
 * Open **Main Menu → CMS → Group Name**
 * Press GREEN to begin editing the group name
 * Press GREEN to confirm once editing is complete
-* Or press RED to cancel
+* Or press RED to cancel  
 Text entry follows the standard T9 input method. See: [Radio → T9 Text Entry](https://github.com/nicsure/RMS880/wiki/T9-Text-Entry) 
   
 **Using RMS**  
