@@ -5,7 +5,7 @@ Like a PC, smartphone, or tablet, the radio contains non-volatile storage used t
 However, the storage device used in the radio has a limited write endurance, typically rated for approximately 100,000 write cycles. Exceeding this limit can result in permanent storage failure, rendering the radio unusable.  
   
 To protect the storage device and extend the radio’s usable lifespan, nicFW employs an aggressive strategy to minimize write operations. This mechanism is referred to as Storage Deferral.
-
+  
 ## How It Works
 
 When a change would normally require a write to storage, the update is first placed into a temporary buffer rather than being written immediately. Multiple changes can then accumulate in this buffer and are later committed to storage in a single write operation.  
@@ -14,7 +14,7 @@ By consolidating many small writes into fewer large ones, Storage Deferral drama
   
 The amount of time changes remain buffered before being written is user-configurable.  
 See: **Main Menu → Advanced → SPI Deferral**
-
+  
 ## Impact on User Experience
 
 When there are pending changes waiting to be written to storage, a red warning triangle is displayed on the main screen.  
