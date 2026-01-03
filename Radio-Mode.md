@@ -223,3 +223,8 @@ If a Weather APRS packet has been received, displays the decoded weather data. P
 ## TX Power Up / TX Power Down
 Default Key: None  
 Increases or decreases the transmit power level of the active VFO.
+
+## Focus
+Default Key: None  
+Toggles Focus Mode on and off. Focus mode changes the layout of the main display so that only the active VFO is visible. The VFO is stretched to fill the whole screen.  
+See **Main Menu → Display → VFO Dim Level**
