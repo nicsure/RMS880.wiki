@@ -25,4 +25,4 @@ If the radio is powered off while this indicator is visible:
 
 To ensure all changes are preserved, you may:
 * Wait for the warning triangle to disappear, indicating that storage has been updated, or
-* Use Main Menu → Shut Down to place the radio into a safe state before powering it off
+* Use **Main Menu → Shut Down** to place the radio into a safe state before powering it off
