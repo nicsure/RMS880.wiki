@@ -46,7 +46,7 @@ This wiki will evolve over time as I add more and more documentation which I'm g
   > APRS  
   > Band Plan  
   > Shut Down  
-* Channel Groups
+* [Channel Groups](https://github.com/nicsure/RMS880/wiki/Channel-Groups)
 * Scanning
   > VFO Scan  
   > Channel & Group Scan  
