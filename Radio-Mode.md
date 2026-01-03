@@ -134,7 +134,8 @@ Available in Frequency Mode only. Starts a scan using the current VFO settings, 
 
 ## Shut Down
 Default Key: LP-EMG  
-Places the radio into a safe shutdown state so it may be powered off. This is only required when the red flash deferral icon is displayed.
+Places the radio into a safe shutdown state so it may be powered off. This is only required when the red flash deferral icon is displayed.  
+See [Radio -> Storage Deferral](https://github.com/nicsure/RMS880/wiki/Storage-Deferral)
 
 ## XB Repeater
 Default Key: LP-S2  
