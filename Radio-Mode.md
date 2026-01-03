@@ -122,12 +122,13 @@ Available in Group Mode. Allows direct entry of a group number:
 
 ## Scan (Menu)
 Default Key: LP-3  
-Starts a scan using parameters defined in the scanning menu.
-* Frequency Mode: Scans frequencies using configured scan settings
+Starts a frequency (VFO) or channel scan.
+* Frequency Mode: Scans frequencies using configured scan settings in the Main Menu.  
+See: **Menu → Scanning** and **Radio → Scanning → VFO Scan**
 * Channel Mode: Scans all channels that do not require switching to or from the HF band.
 * Group Mode: Scans all channels in the selected group that do not require HF switching.  
 (Essentially, if the active VFO is in the HF band, then the scanner will only scan other HF channels, if the active VFO is not in the HF band, then the scanner will only scan other non-HF channels)  
-See: Menu → Scanning
+See : **Radio → Scanning -> Channel/Group Scan**
 
 ## Scan (VFO)
 Default Key: LP-4  
