@@ -123,8 +123,9 @@ Available in Group Mode. Allows direct entry of a group number:
 Default Key: LP-3  
 Starts a scan using parameters defined in the scanning menu.
 * Frequency Mode: Scans frequencies using configured scan settings
-* Channel Mode: Scans all channels that do not require switching between HF and VHF
-* Group Mode: Scans all channels in the selected group that do not require HF/VHF switching  
+* Channel Mode: Scans all channels that do not require switching to or from the HF band.
+* Group Mode: Scans all channels in the selected group that do not require HF switching.  
+(Essentially, if the active VFO is in the HF band, then the scanner will only scan other HF channels, if the active VFO is not in the HF band, then the scanner will only scan other non-HF channels)  
 See: Menu → Scanning
 
 ## Scan (VFO)
@@ -153,7 +154,7 @@ A crescent moon icon is displayed in Night mode.
 
 ## Frequency Counter
 Default Key: LP-7  
-Also known as a Fast Frequency Scanner on other radios. Rapidly scans for strong signals and locks onto them quickly. The scan is limited to the band (HF or VHF/UHF) on which it is initiated.
+Also known as a Fast Frequency Scanner on other radios. Rapidly scans for strong signals and locks onto them quickly. The scan is limited to the band (HF or non-HF) on which it is initiated.
 
 ## Invert LCD
 Default Key: LP-S1  
