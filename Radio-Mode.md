@@ -59,7 +59,8 @@ Press GREEN or # to confirm the entry
 Press RED to abort entry
 * Channel Mode  
 Begins entry of a channel number from 1 to 999.  
-Press GREEN or # to confirm the selection.
+Press GREEN or # to confirm the selection.  
+Press RED to abort entry
 * Group Mode
 Functions the same as Channel Mode. If the entered channel is not a member of the selected group, the closest channel within that group will be selected instead.
 
