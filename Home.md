@@ -51,4 +51,5 @@ This wiki will evolve over time as I add more and more documentation which I'm g
   > VFO Scan  
   > Channel & Group Scan  
 * APRS
+* [Storage Deferral](https://github.com/nicsure/RMS880/wiki/Storage-Deferral)
 
