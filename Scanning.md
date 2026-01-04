@@ -1,0 +1,85 @@
+# Scanning
+
+The radio supports multiple scanning modes depending on the active operating mode. Scanning can be performed in **Frequency (VFO) Mode**, **Channel Mode**, or **Group Mode**, each with specialized behaviors.
+
+---
+
+## VFO Scanning
+
+VFO Scanning is used when a scan is initiated in **Frequency Mode**. The frequencies scanned depend on the function used:
+
+- **Scan (Menu)** – Default key: `LP-3`  
+- **Scan (VFO)** – Default key: `LP-4`  
+- **Scan Presets** – Default key: `LP-1`
+
+### Scan (Menu)
+
+Scans a range of frequencies defined in the **Main Menu**.  
+- The **start frequency**, **range**, and **step size** are configurable.  
+- See: `Main Menu → Scanning` for full details.
+
+### Scan (VFO)
+
+Uses the **current VFO’s frequency and step size** instead of the menu-defined scan parameters.
+
+### Scan Presets
+
+Scans a **pre-configured frequency range** selected from a menu.  
+- See: `Operating Modes → Radio → Scan Presets`
+
+### Ultra Scan
+
+An acceleration system for VFO scanning that can **increase scan speed by up to 10×**.  
+- See: `Main Menu → Scanning → Ultra Scan`
+
+### Smart Scan
+
+Remembers previously active frequencies and revisits them periodically.  
+- Results in **more hits** but can **slow overall scan speed** as memory builds.  
+- See: `Main Menu → Scanning → Smart Scan`
+
+---
+
+## Channel Scanning
+
+Used when a scan is initiated in **Channel Mode** (default: `LP-3`).  
+
+- Steps through each pre-programmed channel at approximately **30 channels per second**.
+
+---
+
+## Group Scanning
+
+Used when a scan is initiated in **Group Mode** (default: `LP-3`).  
+
+- Functions identically to Channel Scanning, **except only channels in the selected group are scanned**.
+
+---
+
+## Scanning Controls
+
+| Control | Function |
+|---------|---------|
+| `UP/DOWN` | Change scan direction. Scan continues if already in progress. |
+| `#` | Place the current or last detected frequency into the **ignore (exclusion) list**. |
+| `RED` | Stop the scan immediately. |
+
+---
+
+## Scanning Exclusions
+
+- A list of **excluded frequencies** can be maintained to ignore nuisance signals.  
+- This list is accessible and modifiable via **RMS**: `RMS → Scanning → Exclusion`  
+- The list can be set to:
+  - **Persistent** – Saves exclusions between scans  
+  - **Temporary** – Cleared each time a scan is started (configured via `Main Menu → Scanning → Save Ignores`)  
+- Exclusions can also be manually cleared: `Main Menu → Scanning → Clr Ignores`
+
+---
+
+## Scanning Limitations
+
+- The radio uses a **mechanical relay** to switch in the **HF band (<70 MHz)**.  
+- Rapid switching between HF and non-HF channels during a scan can **stress the relay**.  
+- To protect the relay, **Channel and Group Mode scans will only scan channels that match the band of the VFO** when the scan is started.
+
