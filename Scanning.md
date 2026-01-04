@@ -20,7 +20,7 @@ Scans a range of frequencies defined in the **Main Menu**.
 
 ### Scan (VFO)
 
-Uses the **current VFO’s frequency, modulation and step size** instead of the menu-defined scan parameters.
+Uses the **current VFO’s frequency, modulation and step size** instead of the menu-defined scan parameters. The scan range is however still defined by the menu setting.
 
 ### Scan Presets
 
