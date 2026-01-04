@@ -104,8 +104,8 @@ A circular arrow icon is shown when Multiwatch is active.
 
 ## Key Lock
 Default Key: LP-*  
-Locks the keypad to prevent accidental input. When active, a key icon is displayed. Only PTT and the key assigned to Key Lock remain functional.
-If Menu → Advanced → PIN is enabled:
+Locks and unlocks the keypad. When locked, a key icon is displayed on the screen and only PTT and the key assigned to Key Lock remain functional.  
+Note: If Menu → Advanced → PIN is enabled:
 * PTT is disabled
 * The configured PIN must be entered to unlock the keypad
 
