@@ -35,7 +35,7 @@ Scans a **pre-configured frequency range** selected from a menu.
 ### Ultra Scan
 
 An acceleration system for VFO scanning that can **increase scan speed by up to 10×**.  
-- See: `Main Menu → Scanning → Ultra Scan`
+- See: [Main Menu → Scanning → Ultra Scan Level](https://github.com/nicsure/RMS880/wiki/Scanning-Menu#ultra-scan-level)
 
 ### Smart Scan
 
