@@ -21,6 +21,7 @@ Scans a range of frequencies defined in the **Main Menu**.
 - `Main Menu → Scanning → VFO Modul` sets the modulation mode of the scan, FM, AM or DSB or Automatic for whatever the band plan defines.
 - `Main Menu → Scanning → VFO Bandw` sets the receive bandwidth of the scan, Wide, Narrow or Automatic for whatever the band plan defines.
 
+Note: See `Main Menu -> Band Plan` and `RMS -> Band Plan` for more information on the above automatic settings. 
 
 ### Scan (VFO)
 
