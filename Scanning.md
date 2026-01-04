@@ -60,7 +60,8 @@ Used when a scan is initiated in **Group Mode** (default: `LP-3`).
 
 | Control | Function |
 |---------|---------|
-| `UP/DOWN` | Change scan direction. Scan continues if already in progress. |
+| `UP/DOWN` | Change scan direction. |
+| `UP` | During monitoring, stops the monitor and continues the scan. |
 | `#` | Place the current or last detected frequency into the **ignore (exclusion) list**. |
 | `RED` | Stop the scan immediately. |
 
