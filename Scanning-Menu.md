@@ -151,7 +151,7 @@ This can significantly increase scan hits over large frequency ranges, but as th
 
 See:
 - `RMS → Scanning → Smart List`
-- `Radio → Scanning → Smart Scan`
+- [Radio → Scanning → Smart Scan](https://github.com/nicsure/RMS880/wiki/Scanning#smart-scan)
 
 ---
 
