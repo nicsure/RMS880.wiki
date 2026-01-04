@@ -45,7 +45,7 @@ This wiki will evolve over time as I add more and more documentation which I'm g
   > GPS  
   > APRS  
   > Band Plan  
-  > Shut Down  
+  > [Shut Down](https://github.com/nicsure/RMS880/wiki/Storage-Deferral#impact-on-user-experience)
 * [Channel Groups](https://github.com/nicsure/RMS880/wiki/Channel-Groups)
 * [Scanning](https://github.com/nicsure/RMS880/wiki/Scanning)
   > [VFO Scan](https://github.com/nicsure/RMS880/wiki/Scanning#vfo-scanning)  
