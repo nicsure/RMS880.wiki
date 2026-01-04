@@ -15,11 +15,11 @@ VFO Scanning is used when a scan is initiated in **Frequency Mode**. The frequen
 ### Scan (Menu)
 
 Scans a range of frequencies defined in the **Main Menu**.  
-- `Main Menu → Scanning → VFO Start` defines the frequency the scan starts from in MHz.
-- `Main Menu → Scanning → VFO Range` defines the range of the scan in MHz. The scan will run up to VFO Start + VFO Range
-- `Main Menu → Scanning → VFO Step` sets in kHz the gap between scanned frequencies.
-- `Main Menu → Scanning → VFO Modul` sets the modulation mode of the scan, FM, AM or DSB or Automatic for whatever the band plan defines.
-- `Main Menu → Scanning → VFO Bandw` sets the receive bandwidth of the scan, Wide, Narrow or Automatic for whatever the band plan defines.
+- [Main Menu → Scanning → VFO Start](https://github.com/nicsure/RMS880/wiki/Scanning-Menu#vfo-start) defines the frequency the scan starts from in MHz.
+- [Main Menu → Scanning → VFO Range](https://github.com/nicsure/RMS880/wiki/Scanning-Menu#vfo-range) defines the range of the scan in MHz. The scan will run up to VFO Start + VFO Range
+- [Main Menu → Scanning → VFO Step](https://github.com/nicsure/RMS880/wiki/Scanning-Menu#vfo-step) sets in kHz the gap between scanned frequencies.
+- [Main Menu → Scanning → VFO Modul](https://github.com/nicsure/RMS880/wiki/Scanning-Menu#vfo-modulation) sets the modulation mode of the scan, FM, AM or DSB or Automatic for whatever the band plan defines.
+- [Main Menu → Scanning → VFO Bandw](https://github.com/nicsure/RMS880/wiki/Scanning-Menu#vfo-bandwidth) sets the receive bandwidth of the scan, Wide, Narrow or Automatic for whatever the band plan defines.
 
 Note: See `Main Menu -> Band Plan` and `RMS -> Band Plan` for more information on the above automatic settings. 
 
