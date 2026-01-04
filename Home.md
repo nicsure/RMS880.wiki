@@ -34,7 +34,7 @@ This wiki will evolve over time as I add more and more documentation which I'm g
   > Channel  
   > CMS  
   > Squelch  
-  > [Scanning](https://github.com/nicsure/RMS880/wiki/Scanning-Menu#vfo-start)  
+  > [Scanning](https://github.com/nicsure/RMS880/wiki/Scanning-Menu)  
   > VFO  
   > Calibration  
   > Display  
