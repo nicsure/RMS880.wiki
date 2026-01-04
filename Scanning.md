@@ -1,4 +1,4 @@
-# Scanning
+# Scanning Overview
 
 The radio supports multiple scanning modes depending on the active operating mode. Scanning can be performed in **Frequency (VFO) Mode**, **Channel Mode**, or **Group Mode**, each with specialized behaviors.
 
