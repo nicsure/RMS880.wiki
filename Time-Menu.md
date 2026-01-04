@@ -1,0 +1,71 @@
+# Time Menu Overview
+
+The radio includes a clock capable of displaying the **time of day** and, optionally, the **day of the week** on the screen. The radio does **not retain time information when powered off**. As a result, if the clock is required, it must be set each time the radio is powered on.
+
+The clock can be set in the following ways:
+
+- **GPS**  
+  If GPS is enabled, a successful GPS lock will automatically set the clock.  
+  See `Radio > Operating Modes -> GPS`
+
+- **FM Broadcast (RDS)**  
+  When in Tuner mode, tuning to an FM broadcast station that supports **RDS** will automatically set the clock.  
+  See `Radio > Operating Modes -> Tuner`
+
+- **Manual Configuration**  
+  The clock can be set manually using the menu options described below.
+
+---
+
+## Time Zone
+
+When set automatically via GPS, the clock is synchronized to **GMT (UTC)**.  
+This setting applies a positive or negative offset to convert GMT to local time.
+
+- Range: **−12 to +14 hours**
+
+---
+
+## Day of Week
+
+Manually sets the current day of the week.
+
+- Available values: **MON** through **SUN**
+
+---
+
+## Hours
+
+Manually sets the current hour of the day.
+
+- Range: **0 to 23**
+
+---
+
+## Minutes
+
+Manually sets the current minute.
+
+- Range: **0 to 59**
+
+---
+
+## Format
+
+Selects how the time is displayed on the screen.
+
+- **24 Hour**  
+  Displays the weekday and time in 24-hour format.  
+  Example: `MON 23:21`
+
+- **12 Hour**  
+  Displays the time in 12-hour format with an AM/PM suffix.  
+  Example: `4:20 PM`
+
+---
+
+## Enabled
+
+Turns the clock display **on or off**.
+
+- When **Enabled** is off, no time or weekday information is shown on the display.
