@@ -124,11 +124,11 @@ Available in Group Mode. Allows direct entry of a group number:
 Default Key: LP-3  
 Starts a frequency (VFO) or channel scan.
 * Frequency Mode: Scans frequencies using configured scan settings in the Main Menu.  
-See: **Menu → Scanning** and **Radio → Scanning → VFO Scan**
+See: [Menu → Scanning](https://github.com/nicsure/RMS880/wiki/Scanning-Menu) and [Radio → Scanning → VFO Scan](https://github.com/nicsure/RMS880/wiki/Scanning#vfo-scanning)
 * Channel Mode: Scans all channels that do not require switching to or from the HF band.
 * Group Mode: Scans all channels in the selected group that do not require HF switching.  
 (Essentially, if the active VFO is in the HF band, then the scanner will only scan other HF channels, if the active VFO is not in the HF band, then the scanner will only scan other non-HF channels)  
-See : **Radio → Scanning -> Channel/Group Scan**
+See : [Radio → Scanning -> Channel/Group Scan](https://github.com/nicsure/RMS880/wiki/Scanning#channel-scanning)
 
 ## Scan (VFO)
 Default Key: LP-4  
@@ -178,7 +178,7 @@ Default Key: LP-1
 Displays a menu of pre-configured Frequency Mode scan presets.  
 * Use UP/DOWN to browse presets
 * Press RED to exit without starting a scan  
-See: **RMS → Scanning** and **Main Menu → Scanning**
+See: **RMS → Scanning** and [Main Menu → Scanning](https://github.com/nicsure/RMS880/wiki/Scanning-Menu)
 
 ## DTMF Presets
 Default Key: SP-S2  
