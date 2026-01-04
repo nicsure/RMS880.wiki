@@ -41,7 +41,7 @@ An acceleration system for VFO scanning that can **increase scan speed by up to 
 
 Remembers previously active frequencies and revisits them periodically.  
 - Results in **more hits** but can **slow overall scan speed** as memory builds.  
-- See: `Main Menu → Scanning → Smart Scan`
+- See: [Main Menu → Scanning → Smart Scan](https://github.com/nicsure/RMS880/wiki/Scanning-Menu#smart-scan)
 
 ---
 
