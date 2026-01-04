@@ -15,12 +15,12 @@ VFO Scanning is used when a scan is initiated in **Frequency Mode**. The frequen
 ### Scan (Menu)
 
 Scans a range of frequencies defined in the **Main Menu**.  
-- The **start frequency**, **range**, and **step size** are configurable.  
+- The **start frequency**, **range**, **modulation** and **step size** are configurable.  
 - See: `Main Menu → Scanning` for full details.
 
 ### Scan (VFO)
 
-Uses the **current VFO’s frequency and step size** instead of the menu-defined scan parameters.
+Uses the **current VFO’s frequency, modulation and step size** instead of the menu-defined scan parameters.
 
 ### Scan Presets
 
