@@ -41,7 +41,7 @@ This wiki will evolve over time as I add more and more documentation which I'm g
   > User Keys  
   > Advanced  
   > DTMF  
-  > Time  
+  > [Time](https://github.com/nicsure/RMS880/wiki/Time-Menu)  
   > GPS  
   > APRS  
   > Band Plan  
