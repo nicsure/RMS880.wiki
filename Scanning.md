@@ -25,7 +25,7 @@ Uses the **current VFO’s frequency and step size** instead of the menu-defined
 ### Scan Presets
 
 Scans a **pre-configured frequency range** selected from a menu.  
-- See: `Operating Modes → Radio → Scan Presets`
+- See: [Operating Modes → Radio → Scan Presets](https://github.com/nicsure/RMS880/wiki/Radio-Mode#scan-presets)
 
 ### Ultra Scan
 
