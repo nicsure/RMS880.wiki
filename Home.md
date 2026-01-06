@@ -31,7 +31,7 @@ This wiki will evolve over time as I add more and more documentation which I'm g
   > Cross Band Repeater  
   > KISS  
 * Main Menu
-  > Channel  
+  > [Channel](https://github.com/nicsure/RMS880/wiki/Channel-Menu)  
   > CMS  
   > Squelch  
   > [Scanning](https://github.com/nicsure/RMS880/wiki/Scanning-Menu)  
