@@ -62,6 +62,7 @@ Sets the **CTCSS tone required for reception**.
 - Range: **0.1 to 300.0 Hz**
 - Exact values (including non-standard tones) may be entered manually
 - Standard tones can be browsed using `UP/DOWN`
+- A special value of `105.0` enables NOAA alert monitoring
 
 When set:
 - Squelch will only open if the received signal includes the matching tone
