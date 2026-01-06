@@ -68,7 +68,7 @@ When set:
 - A **`CR`** indicator appears on the VFO display
 
 See:
-- `Radio → NOAA`
+- [Radio → NOAA](https://github.com/nicsure/RMS880/wiki/NOAA)
 - `Radio → VFO → Tone Monitor`
 
 ---
