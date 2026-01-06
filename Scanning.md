@@ -63,6 +63,8 @@ Used when a scan is initiated in **Group Mode** (default: `LP-3`).
 
 ## Scanning Controls
 
+While a scan is running the following keys perform scanning-specific functions.
+
 | Control | Function |
 |---------|---------|
 | `UP/DOWN` | Change scan direction. |
