@@ -68,6 +68,51 @@ Functions the same as Channel Mode. If the entered channel is not a member of th
 ## 0 and * (Group Mode Only)
 Selects the previous or next group.
 
+#  
+# Transmit Controls
+
+While **PTT** is engaged, additional keys become available to perform transmit-specific functions.
+
+---
+
+## DTMF Transmission
+
+When transmitting, the keypad can be used to send **DTMF tones**.
+
+**Key mappings:**
+
+- `0–9`, `*`, `#` → Send their respective DTMF tones
+- **GREEN** → A
+- **UP** → B
+- **DOWN** → C
+- **RED** → D
+
+---
+
+## Side Key S1 — Manual APRS Beacon
+
+When **APRS** is enabled, pressing **S1** during transmission sends a **manual APRS beacon** on the **currently transmitting frequency**.
+
+> ⚠️ **Important**  
+> This does **not** transmit on the VFO assigned for APRS operation.  
+> The beacon is sent strictly on the active transmit frequency.
+
+See:  
+`Radio → APRS`
+
+---
+
+## Side Key S2 — Repeater Tone
+
+Pressing **S2** transmits a **legacy repeater access tone**.
+
+- Default tone: **1750 Hz**
+- The tone frequency is user-configurable
+
+See:  
+`Radio → Main Menu → Repeater Tone`
+
+
 # 
 # Key Functions
 Key Functions are accessed via LP-GREEN, which opens a dedicated menu containing radio-mode–specific functions.  
