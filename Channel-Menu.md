@@ -160,6 +160,7 @@ This setting is always displayed on the VFO.
 
 See:
 - `Radio → Main Menu → Band Plan`
+- `RMS → Power`
 - `RMS → Band Plan`
 
 ---
