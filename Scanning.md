@@ -77,7 +77,6 @@ While a scan is running the following keys perform scanning-specific functions.
 ## Scanning Exclusions
 
 - A list of **excluded frequencies** can be maintained to ignore nuisance signals.  
-- This list is accessible and modifiable via **RMS**: `RMS → Scanning → Exclusion`  
 - The list can be set to:
   - **Persistent** – Saves exclusions between scans  
   - **Temporary** – Cleared each time a scan is started (configured via [Main Menu → Scanning → Save Ignores](https://github.com/nicsure/RMS880/wiki/Scanning-Menu#save-ignores) )  
