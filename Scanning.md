@@ -80,7 +80,7 @@ Used when a scan is initiated in **Group Mode** (default: `LP-3`).
   - **Persistent** – Saves exclusions between scans  
   - **Temporary** – Cleared each time a scan is started (configured via [Main Menu → Scanning → Save Ignores](https://github.com/nicsure/RMS880/wiki/Scanning-Menu#save-ignores) )  
 - Exclusions can also be manually cleared: [Main Menu → Scanning → Clear Ignores](https://github.com/nicsure/RMS880/wiki/Scanning-Menu#clear-ignores)
-- The exclusion list may also be managed via the RMS. 'RMS → Scanning → Exclusions'
+- The exclusion list may also be managed via the RMS. See: `RMS → Scanning → Exclusions`
 
 ---
 
