@@ -28,7 +28,7 @@ Because NOAA frequencies typically transmit a continuous carrier:
 - The radio cannot immediately reject the signal
 - It must wait the full detection period to determine whether the tone is present
 
-As a result, when monitoring NOAA frequencies—particularly while **Multiwatch** is enabled—the radio may feel slightly less responsive.
+As a result, when monitoring NOAA frequencies, particularly while **Multiwatch** is enabled, the radio may feel slightly less responsive.
 
 ---
 
