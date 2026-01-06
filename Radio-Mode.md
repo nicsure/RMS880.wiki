@@ -21,7 +21,7 @@ The radio can store up to 999 pre-programmed channels. Channel Mode provides acc
 The pre-programmed channels can also be organized into groups (sometimes referred to as “zones” in other radios). Group Mode allows browsing and operating channels according to these groupings for easier management and navigation.  
 See: [Radio -> Channel Groups](https://github.com/nicsure/RMS880/wiki/Channel-Groups)
 
-# 
+---
 # Controls
 ## SP-RED
 Switches the active position (VFO) between Frequency, Channel, and Group modes.
@@ -68,12 +68,11 @@ Functions the same as Channel Mode. If the entered channel is not a member of th
 ## 0 and * (Group Mode Only)
 Selects the previous or next group.
 
-#  
+---
 # Transmit Controls
 
 While **PTT** is engaged, additional keys become available to perform transmit-specific functions.
 
----
 
 ## DTMF Transmission
 
@@ -113,7 +112,7 @@ See:
 `Radio → Main Menu → Repeater Tone`
 
 
-# 
+---
 # Key Functions
 Key Functions are accessed via LP-GREEN, which opens a dedicated menu containing radio-mode–specific functions.  
 Each function in this menu may also be assigned directly to a key press and customized by the user.  
