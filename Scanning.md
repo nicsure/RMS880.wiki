@@ -18,6 +18,8 @@ VFO Scanning is used when a scan is initiated in **Frequency Mode**. The frequen
 - **Scan (VFO)** – Default key: `LP-4`  
 - **Scan Presets** – Default key: `LP-1`
 
+See [Main Menu → User Keys](https://github.com/nicsure/RMS880/wiki/User-Keys-Menu)
+
 ### Scan (Menu)
 
 Scans a range of frequencies defined in the **Main Menu**.  
