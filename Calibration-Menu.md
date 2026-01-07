@@ -137,7 +137,7 @@ A: When these radios are manufactured, each one can be tested on the production 
 
 ## Common Questions
 
-### Q: Why 671? That seems rather arbitrary.
+**Q:** Why 671? That seems rather arbitrary.
 
 **A:** It is anything but arbitrary. The value **671** was chosen for a very specific and practical reason.
 
