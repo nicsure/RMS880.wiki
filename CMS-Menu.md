@@ -46,9 +46,10 @@ Adds or removes group membership for the currently selected channel.
 
 A channel may belong to multiple groups (up to 4) simultaneously.
 
-The extra info field will display the selected channel's current group membership.
+The extra info field will display the selected channel's current group membership.  
 
 See: [Radio → Channel Groups](https://github.com/nicsure/RMS880/wiki/Channel-Groups)
+
 ---
 
 ## Group Name
