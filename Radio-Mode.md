@@ -218,7 +218,8 @@ Also known as a Fast Frequency Scanner on other radios. Rapidly scans for strong
 
 ## Invert LCD
 Default Key: LP-S1  
-Toggles the LCD between normal and inverted display modes. Inverted mode can improve readability in bright ambient light.
+Toggles the LCD between normal and inverted display modes. Inverted mode can improve readability in bright ambient light.  
+See: [Main Menu → Display → Inverted](https://github.com/nicsure/RMS880/wiki/Display-Menu#inverted)
 
 ## Si4732 Tuner
 Default Key: LP-8  
