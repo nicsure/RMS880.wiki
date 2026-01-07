@@ -8,11 +8,11 @@ The clock can be set in the following ways:
 
 - **GPS**  
   If GPS is enabled, a successful GPS lock will automatically set the clock.  
-  See `Radio > Operating Modes -> GPS`
+  See `Radio > Operating Modes → GPS`
 
 - **FM Broadcast (RDS)**  
   When in Tuner mode, tuning to an FM broadcast station that supports **RDS** will automatically set the clock.  
-  See `Radio > Operating Modes -> Tuner`
+  See `Radio > Operating Modes → Tuner`
 
 - **Manual Configuration**  
   The clock can be set manually using the menu options described below.
