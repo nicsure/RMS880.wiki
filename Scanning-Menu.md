@@ -17,8 +17,8 @@ Sets the **start frequency**, in MHz, used when a Frequency Mode scan is initiat
 
 Defines the **width of the scan range**, in MHz.
 
-The scan end frequency is calculated as:  
-End Frequency = Start + Range
+The scan end frequency is calculated as: End Frequency = Start + Range  
+The End Frequency is displayed in the 'Extra Info' field of the menu.
 
 
 ---
