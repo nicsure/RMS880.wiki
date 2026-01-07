@@ -1,0 +1,63 @@
+# CMS (Channel Management System) Menu
+
+The Channel Management System (CMS) menu provides tools for creating, deleting, naming, and organizing channels and channel groups.
+
+---
+
+## Write To
+
+Saves the currently active VFO configuration as a channel.
+
+- The source may be:
+  - A frequency-mode VFO configuration, or
+  - An existing channel (effectively copying it)
+- Select a channel number from **1 to 999** and press **GREEN** to confirm
+- The menu’s *Extra Info* field indicates whether the selected channel slot is **in use** or **free**
+
+---
+
+## Delete
+
+Erases a stored channel and returns it to a free state.
+
+- Operates in the same manner as **Write To**
+- Select the channel number to erase and press **GREEN** to confirm
+- The *Extra Info* field indicates whether the selected channel is currently in use
+
+---
+
+## Channel Name
+
+Duplicate menu entry.
+
+See:  
+[Main Menu → Channel → Channel Name](https://github.com/nicsure/RMS880/wiki/Channel-Menu#channel-name)
+
+---
+
+## Add Group / Rem Group
+
+**Channel and Group modes only**
+
+Adds or removes group membership for the currently selected channel.
+
+- Use the `UP/DOWN` keys to select a group letter (**A–Z**)
+- Press **GREEN** to confirm the action
+
+A channel may belong to multiple groups (up to 4) simultaneously.
+
+The extra info field will display the selected channel's current group membership.
+
+---
+
+## Group Name
+
+**Group mode only**
+
+Sets a custom name for the currently selected group.
+
+- Maximum length: **12 characters**
+- Press **GREEN** to confirm the new name
+
+See:  
+[Radio → T9 Text Entry](https://github.com/nicsure/RMS880/wiki/T9-Text-Entry)
