@@ -125,6 +125,8 @@ Allows entry of a split (offset) transmit frequency. Frequency entry follows the
 Enter an absolute TX frequency by keying in the value directly.  
 Enter an offset TX frequency by pressing UP or DOWN to indicate the entered value is relative to the RX frequency. When an offset is selected, a + or - symbol appears next to the input field.
 
+A video guide demonstrating how to do this can be viewed [HERE](https://www.patreon.com/posts/145799458?collection=1537808)
+
 ## Reverse TX / RX
 Default Key: LP-5  
 When operating with a split or offset TX frequency, this function swaps the RX and TX frequencies. When active, an R indicator appears in the VFO display. Activating the function again restores the original configuration.
