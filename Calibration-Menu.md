@@ -141,7 +141,7 @@ A: When these radios are manufactured, each one can be tested on the production 
 
 **A:** It is anything but arbitrary. The value **671** was chosen for a very specific and practical reason.
 
-To accurately correct oscillator drift, the calibration math requires a reference frequency. Several factors influenced the choice of this reference:
+To accurately correct oscillator drift, the calibration math requires a reference point. Several factors influenced the choice of this reference:
 
 - Higher reference frequencies provide better adjustment resolution
 - Values that are easy for processors to work with are preferred, especially powers of two
