@@ -209,7 +209,7 @@ Operation:
 ## Day / Night Mode
 Default Key: SP-EMG  
 Toggles the LCD between Day and Night display modes. Night mode is typically dimmer. Brightness levels for both modes are configurable.  
-See: **Menu → Display → Day/Night Level**  
+See: [Menu → Display → Day/Night Level](https://github.com/nicsure/RMS880/wiki/Display-Menu#day-level)  
 A crescent moon icon is displayed in Night mode.
 
 ## Frequency Counter
@@ -285,4 +285,4 @@ See: [Main Menu → Channel → TX Power](https://github.com/nicsure/RMS880/wiki
 ## Focus
 Default Key: None  
 Toggles Focus Mode on and off. Focus mode changes the layout of the main display so that only the active VFO is visible. The VFO is stretched to fill the whole screen.  
-See **Main Menu → Display → VFO Dim Level**
+See [Main Menu → Display → VFO Dim Level](https://github.com/nicsure/RMS880/wiki/Display-Menu#vfo-dim-level)
