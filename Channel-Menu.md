@@ -71,7 +71,7 @@ When set:
 See:
 - [Radio → NOAA](https://github.com/nicsure/RMS880/wiki/NOAA)
 - [Main Menu → VFO → Tone Monitor](https://github.com/nicsure/RMS880/wiki/VFO-Menu#tone-monitor)
-- [Main Menu → Calibration → XTAL 671](https://github.com/nicsure/RMS880/wiki/Calibration-Menu)
+- [Main Menu → Calibration → XTAL 671](https://github.com/nicsure/RMS880/wiki/Calibration-Menu#xtal-671)
 ---
 
 ## TX DCS
@@ -102,7 +102,7 @@ When set:
 
 See:
 - [Main Menu → VFO → Tone Monitor](https://github.com/nicsure/RMS880/wiki/VFO-Menu#tone-monitor)
-- [Main Menu → Calibration → XTAL 671](https://github.com/nicsure/RMS880/wiki/Calibration-Menu)
+- [Main Menu → Calibration → XTAL 671](https://github.com/nicsure/RMS880/wiki/Calibration-Menu#xtal-671)
 
 ---
 
