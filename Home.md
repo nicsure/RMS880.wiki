@@ -38,7 +38,7 @@ This wiki will evolve over time as I add more and more documentation which I'm g
   > [VFO](https://github.com/nicsure/RMS880/wiki/VFO-Menu)  
   > [Calibration](https://github.com/nicsure/RMS880/wiki/Calibration-Menu)  
   > [Display](https://github.com/nicsure/RMS880/wiki/Display-Menu)  
-  > User Keys  
+  > [User Keys](https://github.com/nicsure/RMS880/wiki/User-Keys-Menu)  
   > Advanced  
   > DTMF  
   > [Time](https://github.com/nicsure/RMS880/wiki/Time-Menu)  
