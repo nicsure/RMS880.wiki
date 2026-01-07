@@ -32,7 +32,7 @@ This wiki will evolve over time as I add more and more documentation which I'm g
   > KISS  
 * Main Menu
   > [Channel](https://github.com/nicsure/RMS880/wiki/Channel-Menu)  
-  > CMS  
+  > [CMS](https://github.com/nicsure/RMS880/wiki/CMS-Menu)  
   > Squelch  
   > [Scanning](https://github.com/nicsure/RMS880/wiki/Scanning-Menu)  
   > [VFO](https://github.com/nicsure/RMS880/wiki/VFO-Menu)  
