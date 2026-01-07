@@ -9,8 +9,8 @@ There are 26 available groups, labelled A through Z. Letters are used instead of
 * Enter Channel Mode
 * Navigate to the channel you wish to modify
 * Open:  
-  > **Main Menu → CMS → Add Group** - to add the channel to a group, or  
-  > **Main Menu → CMS → Rem Group** - to remove the channel from a group
+  > [Main Menu → CMS → Add Group](https://github.com/nicsure/RMS880/wiki/CMS-Menu#add-group--rem-group) - to add the channel to a group, or  
+  > [Main Menu → CMS → Rem Group](https://github.com/nicsure/RMS880/wiki/CMS-Menu#add-group--rem-group) - to remove the channel from a group
 * Select a group letter (A–Z) and press GREEN to confirm (or RED to cancel)
 The Extra Info field in the menu displays the current group membership of the active channel.
 
@@ -23,7 +23,7 @@ Each group can be assigned a custom name of up to 12 characters.
 **On the Radio**
 * Enter Group Mode
 * Select the group you wish to rename
-* Open **Main Menu → CMS → Group Name**
+* Open [Main Menu → CMS → Group Name](https://github.com/nicsure/RMS880/wiki/CMS-Menu#group-name)
 * Press GREEN to begin editing the group name
 * Press GREEN to confirm once editing is complete
 * Or press RED to cancel  
