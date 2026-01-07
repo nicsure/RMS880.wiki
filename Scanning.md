@@ -25,7 +25,7 @@ Note: See `Main Menu -> Band Plan` and `RMS -> Band Plan` for more information o
 
 ### Scan (VFO)
 
-Uses the **current VFO’s frequency, modulation, bandwidth and step size** instead of the menu-defined scan parameters. The scan range is however still defined by the menu setting.
+Uses the **current VFO’s frequency, modulation, bandwidth and step size** instead of the menu-defined scan parameters. The scan range is however still defined by [Main Menu → Scanning → VFO Range](https://github.com/nicsure/RMS880/wiki/Scanning-Menu#vfo-range).
 
 ### Scan Presets
 
