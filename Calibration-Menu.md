@@ -125,9 +125,41 @@ CTCSS generally requires accuracy within **~1 kHz**, and DCS within **~500 Hz**,
 
 Proper XTAL calibration ensures reliable CTCSS/DCS decoding and accurate frequency display across all bands.
 
+---
+
 ## Common Whinges
 
 Q: My radio was on-frequency with the factory firmware, why is it off with nicFW?
 
 A: When these radios are manufactured, each one can be tested on the production line and calibration data written to the radio's stock settings. I cannot do that can I? And I have no idea where this data is stored or what format it is in. So calibration has to be performed by the user, I cannot visit each one of you personally to tune your radios or use a time machine, teleport to China and insert myself into the factory to secretly write my own calibration data to new radios.
 
+---
+
+## Common Questions
+
+### Q: Why 671? That seems rather arbitrary.
+
+**A:** It is anything but arbitrary. The value **671** was chosen for a very specific and practical reason.
+
+To accurately correct oscillator drift, the calibration math requires a reference frequency. Several factors influenced the choice of this reference:
+
+- Higher reference frequencies provide better adjustment resolution
+- Values that are easy for processors to work with are preferred, especially powers of two
+- A frequency close to a whole MHz simplifies user-side calculations
+- The value must align cleanly with the radio’s internal frequency representation
+
+Internally, the radio represents frequencies in **10 Hz units**.  
+For example, a frequency of 423.12600 MHz is stored as the integer 42,312,600.
+
+Now consider the frequency **671.08864 MHz**.
+
+This value meets all of the design goals:
+
+- It is reasonably high in frequency
+- It is very close to a round MHz value (671 MHz)
+- Internally it becomes 67,108,864
+- 67,108,864 is a power of two
+
+Perfect.
+
+That is why the calibration constant is **671**.
