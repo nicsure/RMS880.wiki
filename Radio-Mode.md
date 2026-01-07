@@ -273,6 +273,7 @@ If a Weather APRS packet has been received, displays the decoded weather data. P
 ## TX Power Up / TX Power Down
 Default Key: None  
 Increases or decreases the transmit power level of the active VFO.
+See: [Main Menu → Channel → TX Power](https://github.com/nicsure/RMS880/wiki/Channel-Menu#tx-power)
 
 ## Focus
 Default Key: None  
