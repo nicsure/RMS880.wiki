@@ -172,7 +172,7 @@ Swaps the RX and TX frequencies.
 - When active, an **`R`** indicator appears on the VFO display
 
 See:  
-[Radio -> Main Menu -> Reverse RX TX](https://github.com/nicsure/RMS880/wiki/Radio-Mode#reverse-tx--rx)
+[Radio → Main Menu → Reverse RX TX](https://github.com/nicsure/RMS880/wiki/Radio-Mode#reverse-tx--rx)
 
 ---
 
@@ -211,6 +211,6 @@ Allows customization of the channel name.
 - Visibility can be increased by selecting a smaller font in the UI settings
 
 See:
-- [Radio -> T9 Text Entry](https://github.com/nicsure/RMS880/wiki/T9-Text-Entry)
+- [Radio → T9 Text Entry](https://github.com/nicsure/RMS880/wiki/T9-Text-Entry)
 - `RMS → UI`
 - `RMS → Channel`
