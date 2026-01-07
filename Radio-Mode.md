@@ -10,7 +10,7 @@ The radio can operate on up to three frequencies or channels simultaneously. His
 
 Each VFO can operate in its own independent mode.
 
-### Operating Modes
+### VFO Modes
 * Frequency Mode  
 In Frequency Mode, any valid frequency can be manually entered and used. This mode provides full flexibility for direct frequency operation.
 
