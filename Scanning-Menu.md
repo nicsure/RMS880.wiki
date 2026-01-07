@@ -164,6 +164,7 @@ Defines how long, in seconds, the scanner will monitor a detected signal.
   - This time expires (if non zero)
   - The signal drops, or
   - The user manually resumes scanning with `UP`
+  - The user adds the detected frequency to the exclusions by pressing '#'
 
 ---
 
