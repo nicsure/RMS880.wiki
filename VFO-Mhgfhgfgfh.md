@@ -1,0 +1,165 @@
+# VFO Menu Overview
+
+The VFO Menu contains settings that control frequency stepping, transmission behavior, audio handling, and multi-VFO operation for the active position.
+
+---
+
+## Step
+
+Sets the frequency step size, in kHz, used when adjusting the VFO frequency with the `UP/DOWN` keys in Frequency Mode.
+
+This value also determines:
+- The spacing between bars in the Spectrum Scope
+- The scanning interval used during VFO frequency scans (default scan key: `LP-4`)
+
+**Default value:** `12.50 kHz`
+
+---
+
+## TX Timeout
+
+Sets the maximum continuous transmission time, in seconds.
+
+- A value of **0** disables the timeout and allows indefinite transmission
+
+**Default value:** `120 seconds`
+
+---
+
+## Mic Gain
+
+Adjusts the sensitivity of the radio’s microphone.
+
+- Range: **0** (minimum gain) to **31** (maximum gain)
+- This is a relative level with no physical unit
+
+**Default value:** `25`
+
+---
+
+## MultiWatch
+
+When enabled, the radio continuously monitors all three VFOs.
+
+Behavior:
+- Upon receiving a signal, the radio switches to the detected VFO
+- After the signal ends, the radio either:
+  - Remains on the detected VFO, or
+  - Returns to the previously active VFO after the time defined by **MW Pause**
+
+This behaviour is controlled by **MW Keep VFO**.
+
+A **circular arrow** icon is displayed when MultiWatch is active.
+
+**Default value:** `Off`
+
+---
+
+## MW Pause (MultiWatch Pause)
+
+Defines the delay, in seconds, after a signal loss or user interaction before MultiWatch resumes scanning all VFOs.
+
+**Default value:** `2.0 seconds`
+
+---
+
+## MW Keep VFO
+
+Controls which VFO remains active after a detected signal from MultiWatch is lost.
+
+- **On**  
+  The detected VFO remains active after the signal ends.
+
+- **Off**  
+  The radio returns to the previously active VFO after the delay defined by **MW Pause**.
+
+**Default value:** `Off`
+
+---
+
+## VOX Level
+
+Enables and configures **VOX (Voice-Operated Transmit)**, allowing transmission without pressing PTT.
+
+- Transmission occurs on the currently active VFO
+- **Off** disables VOX
+- Values **1–15** enable VOX
+  - `1` = least sensitive
+  - `15` = most sensitive
+
+**Default value:** `Off`
+
+---
+
+## VOX Tail
+
+Defines how long, in seconds, a VOX-triggered transmission continues after the user stops speaking.
+
+**Default value:** `2.0 seconds`
+
+---
+
+## Tone Monitor
+
+When enabled, any received signal containing a **CTCSS tone or DCS code** will display the detected tone/code on the screen.
+
+**Default value:** `Off`
+
+---
+
+## Key Frequency
+
+Controls audible keypress feedback.
+
+- **Off** disables key beeps
+- When enabled, the value defines the beep frequency in Hz
+
+**Default value:** `Off`
+
+---
+
+## Roger Beep
+
+Controls transmission of a terminating **roger beep** when a transmission ends.
+
+- **Off** disables the roger beep
+- Values from **1 to 9999** define the beep pattern
+
+The pattern consists of a sequence of short tones:
+- Each digit represents a tone
+- Tones are played in **reverse order**
+
+**Examples:**
+- `1234` → `F E D C`
+- `562` → `D A G`
+- `2` → `D`
+
+**Default value:** `Off`
+
+---
+
+## Roger Beep Time
+
+Defines the duration, in milliseconds, of each tone in the roger beep pattern.
+
+**Default value:** `100 ms`
+
+---
+
+## Multi PTT
+
+Configures how PTT buttons map to VFOs.
+
+- **Off**  
+  Only the main (top) PTT button transmits on the currently active VFO.
+
+- **On**  
+  All three side buttons function as PTT buttons:
+  - Top button → **VFO A**
+  - Middle button → **VFO B**
+  - Bottom button → **VFO C**
+
+> ⚠️ **Note**  
+> When Multi PTT is enabled, the short-press and long-press key functions assigned to **S1** and **S2** are unavailable.
+
+**Default value:** `Off`
