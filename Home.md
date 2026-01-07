@@ -35,7 +35,7 @@ This wiki will evolve over time as I add more and more documentation which I'm g
   > CMS  
   > Squelch  
   > [Scanning](https://github.com/nicsure/RMS880/wiki/Scanning-Menu)  
-  > VFO  
+  > [VFO](https://github.com/nicsure/RMS880/wiki/VFO-Menu)  
   > Calibration  
   > Display  
   > User Keys  
