@@ -1,0 +1,127 @@
+# Calibration Menu
+
+The Calibration Menu provides tools for calibrating battery measurements and correcting oscillator frequency error.
+
+While this menu is open, the *Extra Info* field displays live diagnostic values to assist with calibration.
+
+---
+
+## Batt V Cal
+
+Calibrates the displayed battery voltage.
+
+To set this value correctly:
+
+1. Fully charge the battery
+2. Adjust this value until the battery voltage shown in the *Extra Info* field reads **8.4 V**
+
+This value is typically around **970**, but may vary slightly between radios.
+
+---
+
+## Batt Full
+
+Defines the ADC value corresponding to a fully charged battery.
+
+To calibrate:
+
+1. Fully charge the battery
+2. Note the **ADC** value shown in the *Extra Info* field
+3. Set **Batt Full** to match that ADC value
+
+---
+
+## Batt Flat
+
+Defines the ADC value at which the battery is considered discharged.
+
+This is typically the point where:
+- The radio still powers on
+- Transmission is no longer possible due to insufficient battery voltage
+
+To calibrate:
+
+1. Allow the battery to discharge to this low state
+2. Note the **ADC** value shown in the *Extra Info* field
+3. Set **Batt Flat** to match that ADC value
+
+---
+
+## XTAL 671
+
+Compensates for manufacturing tolerances in the radio’s base crystal oscillator.
+
+The reference oscillator should ideally produce **26.000000 MHz**, but in practice it will always be slightly high or low. This error is multiplied as operating frequency increases.
+
+### Why this matters
+
+Frequency error scales with frequency multiplication. For example:
+
+- Target frequency: **442 MHz**
+- Oscillator frequency: **25.99970 MHz**
+- Multiplier: **17**
+- Actual tuned frequency: **441.99490 MHz**
+
+This results in a **5.1 kHz** error.
+
+This is by far the most common cause of “non-bug” reports where:
+- RX CTCSS fails to open squelch
+- RX DCS fails entirely
+
+CTCSS generally requires accuracy within **~1 kHz**, and DCS within **~500 Hz**, making proper calibration essential.
+
+---
+
+## XTAL 671 Quick Calibration Procedure
+
+### Requirements
+
+- A trusted reference signal:
+  - Another radio known to be accurately on frequency, **or**
+  - An external signal generator
+  - A known accurate signal, such as from a repeater.
+- The signal must transmit **CTCSS or DCS**
+- Higher frequencies yield better accuracy
+
+---
+
+### Step-by-Step Calibration
+
+1. Configure the VFO:
+   - Set **RX CTCSS** or **RX DCS** to match the test signal
+   - Set `Main Menu → VFO → Step` to **0.01 kHz**
+   - Tune to the target frequency  
+     Example: **450.00000 MHz**
+
+2. Using `UP/DOWN`, adjust the frequency until squelch opens reliably.
+
+3. Find the **lower limit**:
+   - Step **down** until squelch no longer opens  
+   Example: `450.00020 MHz`
+
+4. Find the **upper limit**:
+   - Step **up** until squelch no longer opens  
+   Example: `450.00050 MHz`
+
+5. Calculate the midpoint frequency:
+   - (Lower + Upper) / 2  
+   Example: (450.00020 + 450.00050) / 2 = 450.00035 MHz
+
+6. Calculate frequency drift:
+   - Drift = (Midpoint − Target) × 100,000  
+   Example: (450.00035 − 450.00000) × 100,000 = 35
+
+7. Calculate XTAL 671 value:
+   - (Drift × 671) / Target Frequency  
+   Example: (35 × 671) / 450 = 52.19 → 52
+
+8. Set **XTAL 671** to **52**
+
+---
+
+### Notes
+
+- If the calculated value is **negative**, enter it as a positive number and press `#` to flip the sign.
+
+Proper XTAL calibration ensures reliable CTCSS/DCS decoding and accurate frequency display across all bands.
+
