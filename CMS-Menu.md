@@ -48,7 +48,7 @@ A channel may belong to multiple groups (up to 4) simultaneously.
 
 The extra info field will display the selected channel's current group membership.
 
-See also: [Radio → Channel Groups](https://github.com/nicsure/RMS880/wiki/Channel-Groups)
+See: [Radio → Channel Groups](https://github.com/nicsure/RMS880/wiki/Channel-Groups)
 ---
 
 ## Group Name
@@ -61,5 +61,5 @@ Sets a custom name for the currently selected group.
 - Press **GREEN** to confirm the new name
 
 See:  
-[Radio → T9 Text Entry](https://github.com/nicsure/RMS880/wiki/T9-Text-Entry)
-[Radio → Channel Groups](https://github.com/nicsure/RMS880/wiki/Channel-Groups)
+- [Radio → T9 Text Entry](https://github.com/nicsure/RMS880/wiki/T9-Text-Entry)
+- [Radio → Channel Groups](https://github.com/nicsure/RMS880/wiki/Channel-Groups)
