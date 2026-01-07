@@ -52,6 +52,8 @@ When enabled, the LCD colors are inverted. This can improve visibility in bright
 
 - **Default:** Off
 
+See Also: [Key Functions → Invert LCD](https://github.com/nicsure/RMS880/wiki/Radio-Mode#invert-lcd)
+
 ---
 
 ## Gamma
@@ -85,6 +87,8 @@ Sets the LCD brightness level when display **Mode** is set to *Day*. This should
 - **Values:** 1 (Dimmest) to 31 (Brightest)  
 - **Default:** 31
 
+See Also: [Key Functions → Day/Might Mode](https://github.com/nicsure/RMS880/wiki/Radio-Mode#day--night-mode)
+
 ---
 
 ## Night Level
@@ -93,6 +97,8 @@ Sets the LCD brightness level when display **Mode** is set to *Night*. This shou
 
 - **Values:** 1 (Dimmest) to 31 (Brightest)  
 - **Default:** 5
+
+See Also: [Key Functions → Day/Might Mode](https://github.com/nicsure/RMS880/wiki/Radio-Mode#day--night-mode)
 
 ---
 
@@ -115,6 +121,8 @@ Selects the current LCD brightness mode.
 - **Values:** Day, Night  
 - **Default:** Day
 
+See Also: [Key Functions → Day/Might Mode](https://github.com/nicsure/RMS880/wiki/Radio-Mode#day--night-mode)
+
 ---
 
 ## VFO Dim Level
@@ -128,6 +136,8 @@ Controls how much inactive VFOs are dimmed relative to the active VFO.
 
 **Focus Mode:**  
 When set to 10, inactive VFOs are not drawn at all and the active VFO expands to fill the display.
+
+See Also: [Key Functions → Focus Mode](https://github.com/nicsure/RMS880/wiki/Radio-Mode#focuse)
 
 ---
 
