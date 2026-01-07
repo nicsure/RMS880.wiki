@@ -37,7 +37,7 @@ This wiki will evolve over time as I add more and more documentation which I'm g
   > [Scanning](https://github.com/nicsure/RMS880/wiki/Scanning-Menu)  
   > [VFO](https://github.com/nicsure/RMS880/wiki/VFO-Menu)  
   > [Calibration](https://github.com/nicsure/RMS880/wiki/Calibration-Menu)  
-  > Display  
+  > [Display](https://github.com/nicsure/RMS880/wiki/Display-Menu)  
   > User Keys  
   > Advanced  
   > DTMF  
