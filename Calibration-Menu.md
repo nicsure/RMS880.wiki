@@ -1,4 +1,4 @@
-# Calibration Menu
+# Calibration Menu Overview
 
 The Calibration Menu provides tools for calibrating battery measurements and correcting oscillator frequency error.
 
