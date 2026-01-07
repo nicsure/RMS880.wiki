@@ -19,7 +19,7 @@ The radio can store up to 999 pre-programmed channels. Channel Mode provides acc
 
 * Group Mode  
 The pre-programmed channels can also be organized into groups (sometimes referred to as “zones” in other radios). Group Mode allows browsing and operating channels according to these groupings for easier management and navigation.  
-See: [Radio -> Channel Groups](https://github.com/nicsure/RMS880/wiki/Channel-Groups)
+See: [Radio → Channel Groups](https://github.com/nicsure/RMS880/wiki/Channel-Groups)
 
 ---
 # Controls
@@ -176,7 +176,7 @@ See: [Menu → Scanning](https://github.com/nicsure/RMS880/wiki/Scanning-Menu) a
 * Channel Mode: Scans all channels that do not require switching to or from the HF band.
 * Group Mode: Scans all channels in the selected group that do not require HF switching.  
 (Essentially, if the active VFO is in the HF band, then the scanner will only scan other HF channels, if the active VFO is not in the HF band, then the scanner will only scan other non-HF channels)  
-See : [Radio → Scanning -> Channel/Group Scan](https://github.com/nicsure/RMS880/wiki/Scanning#channel-scanning)
+See : [Radio → Scanning → Channel/Group Scan](https://github.com/nicsure/RMS880/wiki/Scanning#channel-scanning)
 
 ## Scan (VFO)
 Default Key: LP-4  
@@ -185,7 +185,7 @@ Available in Frequency Mode only. Starts a scan using the current VFO settings, 
 ## Shut Down
 Default Key: LP-EMG  
 Places the radio into a safe shutdown state so it may be powered off. This is only required when the red flash deferral icon is displayed.  
-See [Radio -> Storage Deferral](https://github.com/nicsure/RMS880/wiki/Storage-Deferral)
+See [Radio → Storage Deferral](https://github.com/nicsure/RMS880/wiki/Storage-Deferral)
 
 ## XB Repeater
 Default Key: LP-S2  
