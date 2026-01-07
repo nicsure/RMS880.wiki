@@ -123,7 +123,10 @@ When a function is selected in the menu, its currently assigned key (if any) is 
 Default Key: LP-RED  
 Allows entry of a split (offset) transmit frequency. Frequency entry follows the same rules as RX frequency entry.  
 Enter an absolute TX frequency by keying in the value directly.  
-Enter an offset TX frequency by pressing UP or DOWN to indicate the entered value is relative to the RX frequency. When an offset is selected, a + or - symbol appears next to the input field.
+Enter an offset TX frequency by pressing UP or DOWN to indicate the entered value is relative to the RX frequency. When an offset is selected, a + or - symbol appears next to the input field.  
+Press `GREEN` or `#` to confirm entry  
+Press `RED` to abort.  
+Press `S2` to cancel split frequency mode and remove the TX offset.  
 
 A video guide demonstrating how to do this can be viewed [HERE](https://www.patreon.com/posts/145799458?collection=1537808)
 
