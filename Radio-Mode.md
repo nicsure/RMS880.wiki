@@ -44,7 +44,7 @@ Opens the Function Menu.
 ## UP / DOWN
 Behaviour depends on the active mode:
 * Frequency Mode : Increases or decreases the active position’s frequency by the configured step size.
-See: Main Menu → VFO → Step
+See: [Main Menu → VFO → Step](https://github.com/nicsure/RMS880/wiki/VFO-Menu#step)
 * Channel Mode : Selects the next or previous pre-programmed channel.
 * Group Mode : Selects the next or previous pre-programmed channel that is a member of the currently selected group.
 
@@ -143,7 +143,7 @@ When enabled, the radio continuously monitors all three VFOs. Upon receiving a s
 After the signal ends, the radio either:
 * Remains on the detected VFO, or
 * Returns to the previously active VFO  
-This behaviour is controlled by **Menu → VFO → MW Keep VFO**.
+This behaviour is controlled by [Menu → VFO → MW Keep VFO](https://github.com/nicsure/RMS880/wiki/VFO-Menu#mw-keep-vfo).
 A circular arrow icon is shown when Multiwatch is active.
 
 ## Key Lock
