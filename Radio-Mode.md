@@ -143,8 +143,11 @@ When enabled, the radio continuously monitors all three VFOs. Upon receiving a s
 After the signal ends, the radio either:
 * Remains on the detected VFO, or
 * Returns to the previously active VFO  
+
 This behaviour is controlled by [Menu → VFO → MW Keep VFO](https://github.com/nicsure/RMS880/wiki/VFO-Menu#mw-keep-vfo).  
+
 Multiwatch only monitors VFOs that are of the same HF or non-HF band. I.e. if the active VFO is set to a frequency over 70 MHz then only VFOs that are also over 70 MHz will be monitored. Similarly if the active VFO is less than 70 MHz only other VFOs that are also less than 70 MHz will be monitored.  
+
 A circular arrow icon is shown when Multiwatch is active.
 
 ## Key Lock
