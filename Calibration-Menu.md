@@ -125,7 +125,7 @@ CTCSS generally requires accuracy within **~1 kHz**, and DCS within **~500 Hz**,
 
 Proper XTAL calibration ensures reliable CTCSS/DCS decoding and accurate frequency display across all bands.
 
-## Common Winges
+## Common Whinges
 
 Q: My radio was on-frequency with the factory firmware, why is it off with nicFW?
 
