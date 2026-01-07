@@ -70,7 +70,7 @@ When set:
 
 See:
 - [Radio → NOAA](https://github.com/nicsure/RMS880/wiki/NOAA)
-- [Radio → VFO → Tone Monitor](https://github.com/nicsure/RMS880/wiki/VFO-Menu#tone-monitor)
+- [Main Menu → VFO → Tone Monitor](https://github.com/nicsure/RMS880/wiki/VFO-Menu#tone-monitor)
 
 ---
 
@@ -101,7 +101,7 @@ When set:
 - A **`DR`** indicator appears on the VFO display
 
 See:
-- [Radio → VFO → Tone Monitor](https://github.com/nicsure/RMS880/wiki/VFO-Menu#tone-monitor)
+- [Main Menu → VFO → Tone Monitor](https://github.com/nicsure/RMS880/wiki/VFO-Menu#tone-monitor)
 
 ---
 
