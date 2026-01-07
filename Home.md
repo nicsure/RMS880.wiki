@@ -33,7 +33,7 @@ This wiki will evolve over time as I add more and more documentation which I'm g
 * Main Menu
   > [Channel](https://github.com/nicsure/RMS880/wiki/Channel-Menu)  
   > [CMS](https://github.com/nicsure/RMS880/wiki/CMS-Menu)  
-  > Squelch  
+  > [Squelch](https://github.com/nicsure/RMS880/wiki/Squelch-Menu)  
   > [Scanning](https://github.com/nicsure/RMS880/wiki/Scanning-Menu)  
   > [VFO](https://github.com/nicsure/RMS880/wiki/VFO-Menu)  
   > Calibration  
