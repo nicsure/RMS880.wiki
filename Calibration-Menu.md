@@ -6,7 +6,6 @@ While this menu is open, the *Extra Info* field displays live diagnostic values 
 
 Calibration values can be set via the RMS. See `RMS → Calibration`
 
-A video guide for battery calibration can be viewed [HERE](https://www.patreon.com/posts/140810689?collection=1537808)
 
 ---
 
