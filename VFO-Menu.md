@@ -49,6 +49,8 @@ Behavior:
 
 This behaviour is controlled by **MW Keep VFO**.
 
+Multiwatch only monitors VFOs that are of the same HF or non-HF band. I.e. if the active VFO is set to a frequency over 70 MHz then only VFOs that are also over 70 MHz will be monitored. Similarly if the active VFO is less than 70 MHz only other VFOs that are also less than 70 MHz will be monitored.
+
 A **circular arrow** icon is displayed when MultiWatch is active.
 
 **Default value:** `Off`
