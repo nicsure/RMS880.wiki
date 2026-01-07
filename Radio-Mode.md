@@ -113,11 +113,13 @@ See:
 
 
 ---
-# Key Functions
+# Key Functions and the Function Menu
 Key Functions are accessed via LP-GREEN, which opens a dedicated menu containing radio-mode–specific functions.  
 Each function in this menu may also be assigned directly to a key press and customized by the user.  
 For more information on key customization, see: **RMS → User Keys** and **Main Menu → User Keys**  
 When a function is selected in the menu, its currently assigned key (if any) is displayed beneath the menu for reference.
+
+A video guide regarding the Function Menu can be viewed [HERE](https://www.patreon.com/posts/144892121?collection=1537808)
 
 ## Edit TX Frequency
 Default Key: LP-RED  
