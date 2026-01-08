@@ -275,10 +275,12 @@ Displays a list of received APRS beacons.
 * Beacons are numbered #1–#50. #1 is the most recently received
 * Use UP/DOWN to browse
 * Press RED to exit
+See: [Radio → APRS](https://github.com/nicsure/RMS880/wiki/APRS-Menu)
 
 ## Weather
 Default Key: None  
 If a Weather APRS packet has been received, displays the decoded weather data. Press RED to exit.
+See: [Radio → APRS](https://github.com/nicsure/RMS880/wiki/APRS-Menu)
 
 ## TX Power Up / TX Power Down
 Default Key: None  
