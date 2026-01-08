@@ -2,6 +2,13 @@
 
 The DTMF menu controls generation, timing, storage, and decoding of Dual-Tone Multi-Frequency (DTMF) signaling. These settings affect manually sent tones, preset sequences, and automatic PTT-ID operation.
 
+Functions specific to DTMF operation are recommended for review:
+- [Main Menu → Channel → PTT ID](https://github.com/nicsure/RMS880/wiki/Channel-Menu#ptt-id)
+- [Key Functions → DTMF Presets](https://github.com/nicsure/RMS880/wiki/Radio-Mode#dtmf-presets)
+- [Key Functions → DTMF SpeedDial](https://github.com/nicsure/RMS880/wiki/Radio-Mode#dtmf-speed-dial)
+- [Key Functions → Enter DTMF](https://github.com/nicsure/RMS880/wiki/Radio-Mode#enter-dtmf)
+- [Transmit Controls → DTMF](https://github.com/nicsure/RMS880/wiki/Radio-Mode#dtmf-transmission)
+
 ---
 
 ### Deviation
