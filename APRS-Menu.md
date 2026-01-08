@@ -9,6 +9,7 @@ Non-GPS radios can still transmit and receive APRS packets, but positions must b
 Received APRS beacons are saved in a list, this list can be browsed using [Key Functions → Beacons](https://github.com/nicsure/RMS880/wiki/Radio-Mode#beacons)
 
 Received weather data is also saved, it can be viewed using [Key Functions → Weather](https://github.com/nicsure/RMS880/wiki/Radio-Mode#weather)
+
 ---
 
 ## APRS Menu Overview
