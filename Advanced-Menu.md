@@ -187,9 +187,9 @@ Swaps the functions of `SP-#` and `SP-RED`.
 
 ## LW Start
 
-Defines the start of the `LW Band` in Tuner Mode.
+Defines the starting frequency of the **LW (Longwave) band** when operating in Tuner Mode. This setting allows the LW band stepping to be adjusted to match different regional and country-specific standards.
 
-- **Range:** 103 kHz - 211 kHz
-- **Default:** 103 kHz
-- **See:** `Operating Modes → Tuner`
-- **Note:** The radio must be power cycled for changes to this setting to take effect.
+- **Range:** 103 kHz – 211 kHz  
+- **Default:** 103 kHz  
+- **See:** `Operating Modes → Tuner`  
+- **Note:** The radio must be power-cycled for changes to this setting to take effect.
