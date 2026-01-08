@@ -9,8 +9,13 @@ This wiki will evolve over time as I add more and more documentation which I'm g
 * User Keys
 * Band Plan
 * Scanning
+  - Presets
+  - Exclusions
+  - Smart List
 * DTMF
 * GPS/APRS
+  - Waypoints
+  - Beacons
 * Settings
 * Codeplug
 * Power
