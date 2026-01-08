@@ -37,7 +37,7 @@ Once channels have been organized into groups, they can be accessed using Group 
   
 To enter Group Mode:
 * Press RED to cycle the active VFO’s operating mode  
-(_or #, depending on **Main Menu → Advanced → #/Red Mode**_) 
+(_or #, depending on [Main Menu → Advanced → #/Red Mode](https://github.com/nicsure/RMS880/wiki/Advanced-Menu#red-mode) ) 
 * You are in Group Mode when:
   > The channel number is displayed in yellow  
   > The selected group’s name is visible in the VFO display
