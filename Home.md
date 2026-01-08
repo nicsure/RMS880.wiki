@@ -44,7 +44,7 @@ This wiki will evolve over time as I add more and more documentation which I'm g
   > [Time](https://github.com/nicsure/RMS880/wiki/Time-Menu)  
   > GPS  
   > APRS  
-  > Band Plan  
+  > [Band Plan](https://github.com/nicsure/RMS880/wiki/Band-Plan-Menu)  
   > [Shut Down](https://github.com/nicsure/RMS880/wiki/Storage-Deferral#impact-on-user-experience)
 * [Channel Groups](https://github.com/nicsure/RMS880/wiki/Channel-Groups)
 * [Scanning](https://github.com/nicsure/RMS880/wiki/Scanning)
