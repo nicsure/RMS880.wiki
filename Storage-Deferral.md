@@ -15,7 +15,7 @@ When a change would normally require a write to storage, the update is first pla
 By consolidating many small writes into fewer large ones, Storage Deferral dramatically reduces the total number of write cycles over the lifetime of the device.  
   
 The amount of time changes remain buffered before being written is user-configurable.  
-See: **Main Menu → Advanced → SPI Deferral**
+See: [Main Menu → Advanced → SPI Deferral](https://github.com/nicsure/RMS880/wiki/Advanced-Menu#spi-deferral)
   
   
   
