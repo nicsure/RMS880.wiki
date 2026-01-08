@@ -38,7 +38,7 @@ Configures the **receive modulation mode**.
 See:
 - `Radio → Main Menu → Band Plan`
 - `RMS → Band Plan`
-- `Menu → Advanced → AM Hacks`
+- [Menu → Advanced → AM Hacks](https://github.com/nicsure/RMS880/wiki/Advanced-Menu#am-emulation-notes)
 
 ---
 
