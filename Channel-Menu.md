@@ -15,7 +15,7 @@ Sets the FM receive bandwidth for the active position (VFO).
 - **Automatic** – Uses the default bandwidth defined by the band plan for the current frequency  
 
 See:
-- `Radio → Main Menu → Band Plan`
+- [Main Menu → Band Plan → Bandwidth](https://github.com/nicsure/RMS880/wiki/Band-Plan-Menu#bandwidth)
 - `RMS → Band Plan`
 
 ---
@@ -36,7 +36,7 @@ Configures the **receive modulation mode**.
 - **Automatic** – Uses the default modulation defined by the band plan for the current frequency  
 
 See:
-- `Radio → Main Menu → Band Plan`
+- [Main Menu → Band Plan → Modulation](https://github.com/nicsure/RMS880/wiki/Band-Plan-Menu#modulation)
 - `RMS → Band Plan`
 - [Menu → Advanced → AM Hacks](https://github.com/nicsure/RMS880/wiki/Advanced-Menu#am-emulation-notes)
 
