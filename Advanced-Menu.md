@@ -1,0 +1,184 @@
+# Advanced Menu Overview
+
+As the name implies, these are advanced settings intended for power users. It is strongly recommended that you become familiar with nicFW before making changes in this menu — *here be dragons*.
+
+---
+
+## Repeater Tone
+
+While transmitting, pressing side button **S2** will send a repeater access tone. This setting defines the frequency of that tone in Hz.
+
+- **Default:** 1750 Hz  
+- **See:** [Operating Modes → Radio → Transmit Controls](https://github.com/nicsure/RMS880/wiki/Radio-Mode#transmit-controls)
+
+---
+
+## TX Deviation
+
+Sets the FM deviation width using the native units of the BK4819 radio SoC. Refer to the BK4819 datasheet for exact bandwidth conversion.
+
+Most manufacturers using the BK4819 set this value to **64**, which is also the default. Beta testing suggests **70** is the upper practical limit before over-deviation becomes problematic.
+
+Increasing this value effectively increases global TX audio gain, but it affects **all** transmitted audio, including tones, beeps, DTMF, CTCSS, and DCS.
+
+- **Range:** 0–99  
+- **Default:** 64
+
+---
+
+## Subtone Deviation
+
+Controls how “loud” the transmitted CTCSS and DCS tones are. Increasing this value can help open repeaters in noisy environments.
+
+Units are specific to the BK4819; refer to the datasheet for dB equivalents.
+
+- **Range:** 0–127  
+- **Default:** 74
+
+---
+
+## SPI Deferral
+
+Defines how long configuration and state changes remain cached before being written to persistent storage.
+
+- **Range:** 0–250 seconds  
+- **Default:** 10 seconds  
+- **See:** [Radio → Storage Deferral](https://github.com/nicsure/RMS880/wiki/Storage-Deferral)
+
+---
+
+## Tone Monitor Time
+
+Sets how long the detected tone readout remains visible after the signal or tone is lost.
+
+- **Range:** 2–99 seconds  
+- **Default:** 7 seconds  
+- **See:** [Main Menu → VFO → Tone Monitor](https://github.com/nicsure/RMS880/wiki/VFO-Menu#tone-monitor)
+
+---
+
+## AM AGC Fix
+
+A common issue with the BK4819 occurs when receiving strong AM signals: the built-in AGC cannot attenuate the signal sufficiently, resulting in overdrive.
+
+When enabled, this setting disables the chip’s AGC in AM mode and replaces it with a firmware-level RF gain control system. Strong signals may briefly begin with loud buzzing before attenuation takes effect.
+
+- **Default:** On
+
+---
+
+## AM Emulation Notes
+
+The radio attempts a very crude AM transmission emulation using frequency offset and over-modulated FM. While intelligible to a receiving station, audio quality is poor and adjacent-channel interference is likely.
+
+This feature is experimental and **not recommended** for practical operation.
+
+---
+
+## AM Hack Transpose
+
+Defines the frequency offset used for AM emulation.
+
+- **Units:** 10 Hz  
+- Use `#` to flip polarity  
+- **Range:** −20,000 to +20,000  
+- **Default:** +150
+
+---
+
+## AM Hack Displacement
+
+Defines the FM deviation used for AM emulation. Uses the same units as **TX Deviation**.
+
+- **Range:** 0–127  
+- **Default:** 99
+
+---
+
+## Noise Gate
+
+When enabled, this system mutes audio whenever noise reaches or exceeds the value set in  
+`Main Menu → Squelch → Noise Ceiling`.
+
+Using this in combination with fully open squelch provides the most sensitive static gating possible.
+
+- **Values:** On / Off  
+- **Default:** Off
+
+---
+
+## AF Filters
+
+Selects which built-in hardware audio filters are applied to speaker output.
+
+| Option          | Description                                  |
+|-----------------|----------------------------------------------|
+| None            | No filters applied                           |
+| De-emf Only     | De-emphasis filter only                     |
+| Lo Only         | Low-pass filter only                        |
+| Lo + De-emf     | Low-pass + de-emphasis                      |
+| Hi Only         | High-pass filter only                       |
+| Hi + De-emf     | High-pass + de-emphasis                     |
+| Hi + Lo         | High-pass + low-pass                        |
+| All             | All filters enabled                         |
+| FSK             | Optimized for data decoding                 |
+
+- **Default:** All
+
+---
+
+## PIN
+
+Sets a four-digit PIN required to unlock the radio.
+
+- **Range:** 0001–9999  
+- **Default:** 0000 (Disabled)  
+- **See:** [Operating Modes → Radio → Keylock](https://github.com/nicsure/RMS880/wiki/Radio-Mode#key-lock)
+
+---
+
+## PIN Action
+
+Defines when the PIN is required.
+
+| Option   | Description                                      |
+|----------|--------------------------------------------------|
+| Unlock   | PIN required only when unlocking the keypad     |
+| Startup  | PIN required at radio power-on                  |
+
+- **Default:** Unlock
+
+---
+
+## Auto Lock
+
+Automatically locks the keypad after a period of inactivity.
+
+- **Range:** 0–999 seconds  
+- **0 = Disabled**  
+- **Default:** 0
+
+---
+
+## Audio Boost
+
+Boosts the audio output level generated by the radio SoC. Useful on radios with weak speaker output.
+
+- **Values:**  
+  - 0: Off  
+  - 1–7: Increasing boost level  
+- **Default:** Off
+
+---
+
+## #/Red Mode
+
+Swaps the functions of **SP-#** and **SP-RED**.
+
+- Normal behavior:
+  - SP-# cycles active VFOs
+  - SP-RED switches between Frequency, Channel, and Group modes
+- When enabled, these functions are reversed.
+
+- **Default:** Off  
+- **See:** [Operating Modes → Radio → Controls](https://github.com/nicsure/RMS880/wiki/Radio-Mode#sp-red)
