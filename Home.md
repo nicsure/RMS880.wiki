@@ -39,7 +39,7 @@ This wiki will evolve over time as I add more and more documentation which I'm g
   > [Calibration](https://github.com/nicsure/RMS880/wiki/Calibration-Menu)  
   > [Display](https://github.com/nicsure/RMS880/wiki/Display-Menu)  
   > [User Keys](https://github.com/nicsure/RMS880/wiki/User-Keys-Menu)  
-  > Advanced  
+  > [Advanced](https://github.com/nicsure/RMS880/wiki/Advanced-Menu)  
   > DTMF  
   > [Time](https://github.com/nicsure/RMS880/wiki/Time-Menu)  
   > GPS  
