@@ -71,7 +71,7 @@ Setting the value to `N/T` disables transmit entirely for that band.
 
 Sets the default modulation for the selected band.  
 This value is used when other modulation settings are configured as `Automatic`.
-
+- Values: `FM` `AM` `DSB`
 - **See:**  
   - [Main Menu → Channel → Modulation](https://github.com/nicsure/RMS880/wiki/Channel-Menu#modulation)  
   - [Main Menu → Scanning → VFO Modulation](https://github.com/nicsure/RMS880/wiki/Scanning-Menu#vfo-modulation)
@@ -82,7 +82,7 @@ This value is used when other modulation settings are configured as `Automatic`.
 
 Sets the default bandwidth for the selected band.  
 This value is used when other bandwidth settings are configured as `Automatic`.
-
+- Values: `Wide` `Narrow`
 - **See:**  
   - [Main Menu → Channel → Bandwidth](https://github.com/nicsure/RMS880/wiki/Channel-Menu#bandwidth)  
   - [Main Menu → Scanning → VFO Bandwidth](https://github.com/nicsure/RMS880/wiki/Scanning-Menu#vfo-bandwidth)
