@@ -48,14 +48,14 @@ This wiki will evolve over time as I add more and more documentation which I'm g
   > [DTMF](https://github.com/nicsure/RMS880/wiki/DTMF-Menu)  
   > [Time](https://github.com/nicsure/RMS880/wiki/Time-Menu)  
   > GPS  
-  > APRS  
+  > [APRS](https://github.com/nicsure/RMS880/wiki/APRS-Menu)  
   > [Band Plan](https://github.com/nicsure/RMS880/wiki/Band-Plan-Menu)  
   > [Shut Down](https://github.com/nicsure/RMS880/wiki/Storage-Deferral#impact-on-user-experience)
 * [Channel Groups](https://github.com/nicsure/RMS880/wiki/Channel-Groups)
 * [Scanning](https://github.com/nicsure/RMS880/wiki/Scanning)
   > [VFO Scan](https://github.com/nicsure/RMS880/wiki/Scanning#vfo-scanning)  
   > [Channel & Group Scan](https://github.com/nicsure/RMS880/wiki/Scanning#channel-scanning)  
-* APRS
+* [APRS](https://github.com/nicsure/RMS880/wiki/APRS-Menu)  
 * [Storage Deferral](https://github.com/nicsure/RMS880/wiki/Storage-Deferral)
 * [T9 Text Entry](https://github.com/nicsure/RMS880/wiki/T9-Text-Entry)
 * [NOAA](https://github.com/nicsure/RMS880/wiki/NOAA)
