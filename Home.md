@@ -45,7 +45,7 @@ This wiki will evolve over time as I add more and more documentation which I'm g
   > [Display](https://github.com/nicsure/RMS880/wiki/Display-Menu)  
   > [User Keys](https://github.com/nicsure/RMS880/wiki/User-Keys-Menu)  
   > [Advanced](https://github.com/nicsure/RMS880/wiki/Advanced-Menu)  
-  > DTMF  
+  > [DTMF](https://github.com/nicsure/RMS880/wiki/DTMF-Menu)  
   > [Time](https://github.com/nicsure/RMS880/wiki/Time-Menu)  
   > GPS  
   > APRS  
