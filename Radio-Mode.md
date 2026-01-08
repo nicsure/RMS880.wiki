@@ -33,7 +33,7 @@ Cycles the active position (VFO) between A, B, and C.
 
 > nicFW has historically used the above key combinations consistently across all supported radios.
 However, the RT-880’s native firmware implements these functions in reverse. To accommodate this difference, a setting is provided to swap the behavior of SP-RED and SP-#.  
-See: Main Menu → Advanced → #/Red Mode
+See: [Main Menu → Advanced → #/Red Mode](https://github.com/nicsure/RMS880/wiki/Advanced-Menu#red-mode)
 
 ## SP-GREEN
 Opens the Main Menu.
@@ -160,7 +160,7 @@ A circular arrow icon is shown when Multiwatch is active.
 ## Key Lock
 Default Key: LP-*  
 Locks and unlocks the keypad. When locked, a key icon is displayed on the screen and only PTT and the key assigned to Key Lock remain functional.  
-Note: If Menu → Advanced → PIN is enabled:
+Note: If [Menu → Advanced → PIN](https://github.com/nicsure/RMS880/wiki/Advanced-Menu#pin) is enabled:
 * PTT is disabled
 * The configured PIN must be entered to unlock the keypad
 
