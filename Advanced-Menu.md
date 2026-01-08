@@ -192,3 +192,4 @@ Defines the start of the `LW Band` in Tuner Mode.
 - **Range:** 103 kHz - 211 kHz
 - **Default:** 103 kHz
 - **See:** `Operating Modes → Tuner`
+- **Note:** The radio must be power cycled for changes to this setting to take effect.
