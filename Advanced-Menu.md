@@ -182,3 +182,13 @@ Swaps the functions of `SP-#` and `SP-RED`.
 
 - **Default:** Off  
 - **See:** [Operating Modes → Radio → Controls](https://github.com/nicsure/RMS880/wiki/Radio-Mode#sp-red)
+
+---
+
+## LW Start
+
+Defines the start of the `LW Band` in Tuner Mode.
+
+- **Range:** 103 kHz - 211 kHz
+- **Default:** 103 kHz
+- **See:** `Operating Modes → Tuner`
