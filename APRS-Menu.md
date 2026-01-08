@@ -6,11 +6,14 @@ nicFW on the RT-880 can encode and decode APRS frames even on non-GPS models, wh
 
 Non-GPS radios can still transmit and receive APRS packets, but positions must be manually configured ("spoofed").
 
+Received APRS beacons are saved in a list, this list can be browsed using [Key Functions → Beacons](https://github.com/nicsure/RMS880/wiki/Radio-Mode#beacons)
+
+Received weather data is also saved, it can be viewed using [Key Functions → Weather](https://github.com/nicsure/RMS880/wiki/Radio-Mode#weather)
 ---
 
 ## APRS Menu Overview
 
-The APRS menu controls transmission, reception, and decoding behavior for APRS packets.  
+The APRS menu controls transmission, reception, and decoding behaviour for APRS packets.  
 
 ### Deviation
 Sets the volume (loudness) of transmitted APRS FSK tones. This overrides [Main Menu → Advanced → TX Deviation](https://github.com/nicsure/RMS880/wiki/Advanced-Menu#tx-deviation).  
