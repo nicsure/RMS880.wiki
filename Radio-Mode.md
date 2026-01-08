@@ -97,7 +97,7 @@ When **APRS** is enabled, pressing **S1** during transmission sends a **manual A
 > The beacon is sent strictly on the active transmit frequency.
 
 See:  
-`Radio → APRS`
+[Radio → APRS](https://github.com/nicsure/RMS880/wiki/APRS-Menu)
 
 ---
 
