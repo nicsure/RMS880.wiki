@@ -12,7 +12,7 @@ Received weather data is also saved, it can be viewed using [Key Functions → W
 
 ### Waypoints
 See `Operating Modes → GPS → Waypoints` for a full description of GPS waypoints.  
-Waypoint 99 is a special slot, it defines the default spoofed location when GPS is disabled or when using a non-GPS radio.  
+Waypoint 99 is a special slot, it defines the default spoofed location loaded on startup when GPS is disabled or when using a non-GPS radio.  
 Any selected waypoint can be used as a spoofed location by selecting `GPS Key Functions → Spoof GPS` in the Waypoint browser.
 
 ---
