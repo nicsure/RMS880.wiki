@@ -1,6 +1,6 @@
 # Advanced Menu Overview
 
-As the name implies, these are advanced settings intended for power users. It is strongly recommended that you become familiar with nicFW before making changes in this menu — *here be dragons*.
+As the name implies, these are advanced settings intended for power users. It is strongly recommended that you become familiar with nicFW before making changes in this menu. *Here be dragons*.
 
 ---
 
