@@ -61,6 +61,14 @@ The Si4732 supports RDS in FM Broadcast mode. Data such as the station name, cat
 
 ---
 
+### Channels
+The tuner mode supports channels just like the radio mode does. These channels can be programmed via the RMS or directly by the radio by opening the `Main Menu` 
+See
+- `RMS → Channels`
+- [Main Menu → CMS](https://github.com/nicsure/RMS880/wiki/CMS-Menu)
+
+---
+
 ## Controls
 
 ### Numeric Keys (0–9)
