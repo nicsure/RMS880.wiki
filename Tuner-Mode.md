@@ -66,6 +66,7 @@ The tuner mode supports channels just like the radio mode does. These channels c
 See:
 - `RMS → Channels`
 - [Main Menu → CMS](https://github.com/nicsure/RMS880/wiki/CMS-Menu)
+- [SP-RED](#sp-red)
 
 ---
 
