@@ -32,7 +32,7 @@ This wiki will evolve over time as I add more and more documentation which I'm g
   > [Radio](https://github.com/nicsure/RMS880/wiki/Radio-Mode)  
   > [Tuner](https://github.com/nicsure/RMS880/wiki/Tuner-Mode)  
   > [Scope](https://github.com/nicsure/RMS880/wiki/Spectrum-Scope-Mode)  
-  > [GPS](https://github.com/nicsure/RMS880/wiki/GPS-Mode)
+  > [GPS](https://github.com/nicsure/RMS880/wiki/GPS-Mode)  
   > [Cross Band Repeater](https://github.com/nicsure/RMS880/wiki/Radio-Mode#xb-repeater)  
   > [KISS](https://github.com/nicsure/RMS880/wiki/APRS-Menu#kiss-mode)  
 * Main Menu
