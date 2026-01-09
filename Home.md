@@ -1,6 +1,6 @@
 # Welcome to the nicFW880 Documentation Wiki
 
-This wiki will evolve over time as I add more and more documentation which I'm going to have to do piece wise.
+Any sections that are not clickable have not been written yet. They will be completed soon.
 
 ---
 
