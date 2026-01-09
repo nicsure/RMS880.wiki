@@ -34,7 +34,7 @@ This wiki will evolve over time as I add more and more documentation which I'm g
   > [Scope](https://github.com/nicsure/RMS880/wiki/Spectrum-Scope-Mode)  
   > GPS  
   > Cross Band Repeater  
-  > KISS  
+  > [KISS](https://github.com/nicsure/RMS880/wiki/APRS-Menu#kiss-mode)  
 * Main Menu
   > [Channel](https://github.com/nicsure/RMS880/wiki/Channel-Menu)  
   > [CMS](https://github.com/nicsure/RMS880/wiki/CMS-Menu)  
