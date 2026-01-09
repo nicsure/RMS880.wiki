@@ -134,7 +134,7 @@ Pressing **S2** transmits a **legacy repeater access tone**.
 - The tone frequency is user-configurable
 
 See:  
-`Radio → Main Menu → Repeater Tone`
+[Main Menu → Advanced → Repeater Tone](https://github.com/nicsure/RMS880/wiki/Advanced-Menu#repeater-tone)
 
 
 ---
