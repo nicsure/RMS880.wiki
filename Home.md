@@ -31,7 +31,7 @@ This wiki will evolve over time as I add more and more documentation which I'm g
 * Operating Modes
   > [Radio](https://github.com/nicsure/RMS880/wiki/Radio-Mode)  
   > [Tuner](https://github.com/nicsure/RMS880/wiki/Tuner-Mode)  
-  > Scope  
+  > [Scope](https://github.com/nicsure/RMS880/wiki/Spectrum-Scope-Mode)  
   > GPS  
   > Cross Band Repeater  
   > KISS  
