@@ -55,7 +55,9 @@ While enabled, the radio will continuously attempt to acquire and maintain a GPS
 
 - **Values:** On, Off  
 - **Default:** On  
-- **See:** [Radio → GPS Waypoints → Spoofing](https://github.com/nicsure/RMS880/wiki/GPS-Waypoints#lp-red--spoof-gps)
+- **See:**
+  - [Radio → GPS Waypoints](https://github.com/nicsure/RMS880/wiki/GPS-Waypoints)
+  - [Operating Modes → GPS](https://github.com/nicsure/RMS880/wiki/GPS-Mode)
 
 ---
 
