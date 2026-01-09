@@ -192,6 +192,8 @@ Useful for tuning signals that are slightly off-frequency.
 
 Applies simple audio scrambling to transmitted and received audio.
 
+When active an `S` icon will appear on the display.
+
 > ⚠️ **Legal Notice**  
 > Audio scrambling is **illegal** on amateur and public-access bands in many regions.  
 > This feature is intended for **commercial use only** and provides **no real privacy**, as it is easily decoded.
