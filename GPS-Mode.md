@@ -89,7 +89,7 @@ When ring rotation mode is active, a circular arrow icon appears in the top-left
 Opens the Waypoint browser.
 
 See:  
-- `Operating Modes → GPS → Waypoints`
+- [Radio → GPS Waypoints](https://github.com/nicsure/RMS880/wiki/GPS-Waypoints)
 
 
 ### SP-RED — Exit
