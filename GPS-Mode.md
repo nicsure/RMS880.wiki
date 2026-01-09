@@ -2,6 +2,8 @@
 
 For radios equipped with GPS capability, GPS Mode provides both a **diagnostic readout** and a **basic navigation environment**.
 
+For GPS related settings see [Main Menu → GPS](https://github.com/nicsure/RMS880/wiki/GPS-Menu)
+
 ---
 
 ## Data Display Readout
