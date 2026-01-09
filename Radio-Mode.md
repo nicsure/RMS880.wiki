@@ -39,7 +39,7 @@ See:
 
 ---
 
-Battery Level
+## Battery Level
 
 The radio screen displays the current battery level. The style of the battery read out is configurable by [Main Menu → Display → Batt Style](https://github.com/nicsure/RMS880/wiki/Display-Menu#batt-style).
 
