@@ -5,16 +5,16 @@ Automatic Packet Reporting System (APRS) allows the radio to send and receive di
 nicFW on the RT-880 can encode and decode APRS frames even on non-GPS models, which is functionality not offered by even the radio's manufacturer. When used with a GPS-capable radio, the device can function as a full APRS station.  
 
 Non-GPS radios can still transmit and receive APRS packets, but positions must be manually configured ("spoofed").  
-See `Operating Modes → GPS → Spoofing`
+See [Operating Modes → GPS](https://github.com/nicsure/RMS880/wiki/GPS-Mode)
 
 Received APRS beacons are saved in a list, this list can be browsed using [Key Functions → Beacons](https://github.com/nicsure/RMS880/wiki/Radio-Mode#beacons)
 
 Received weather data is also saved, it can be viewed using [Key Functions → Weather](https://github.com/nicsure/RMS880/wiki/Radio-Mode#weather)
 
 ### Waypoints
-See `Operating Modes → GPS → Waypoints` for a full description of GPS waypoints.  
+See [Radio → GPS Waypoints](https://github.com/nicsure/RMS880/wiki/GPS-Waypoints) for a full description of GPS waypoints.  
 Waypoint 99 is a special slot, it defines the default spoofed location loaded on startup when GPS is disabled or when using a non-GPS radio.  
-Any selected waypoint can be used as a spoofed location by selecting `GPS Key Functions → Spoof GPS` in the Waypoint browser.
+Any selected waypoint can be used as a spoofed location by selecting [Waypoint Browser Functions → Spoof GPS](https://github.com/nicsure/RMS880/wiki/GPS-Waypoints#lp-red--spoof-gps) in the Waypoint browser.
 
 ---
 
@@ -31,13 +31,13 @@ Sets the volume (loudness) of transmitted APRS FSK tones. This overrides [Main M
 Interval between automatic APRS beacon transmissions of the current location.  
 - **Range:** 0 (Disabled) to 9999 seconds  
 - **Default:** Disabled  
-- **See:** `Operating Modes → GPS`
+- **See:** [Operating Modes → GPS](https://github.com/nicsure/RMS880/wiki/GPS-Mode)
 
 ### Beacon Distance
 Minimum distance travelled when GPS is enabled, before a new APRS beacon is sent.  
 - **Range:** 0 (Disabled) to 9999 meters  
 - **Default:** Disabled  
-- **See:** `Operating Modes → GPS`
+- **See:** [Operating Modes → GPS](https://github.com/nicsure/RMS880/wiki/GPS-Mode)
 
 ### Beacon TX
 Sends an APRS beacon at the start or end of a normal PTT transmission, or both. This operates on the current transmit VFO, not the dedicated APRS VFO.  
@@ -156,7 +156,6 @@ Software-level phase hysteresis for APRS decoding.
 
 ### KISS Mode
 Enables KISS mode (virtual TNC) over the serial interface. Press RED to return to Radio Mode.  
-- **See:** `Operating Modes → KISS`
 
 ### Persist & Slot Time
 KISS-mode settings:  
