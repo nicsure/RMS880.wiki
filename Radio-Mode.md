@@ -31,7 +31,7 @@ A thin auxiliary bar indicates the amount of **Ex-Noise (external noise)** curre
 
 The signal meter is fully customizable by the user. By default, it appears as shown below:
 
-[Image inserted here]
+![alt](https://github.com/nicsure/RMS880/blob/main/signalbar.jpg?raw=true)
 
 See:
 - `RMS → UI`
