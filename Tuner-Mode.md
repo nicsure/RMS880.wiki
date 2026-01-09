@@ -219,7 +219,8 @@ This is not a scan; the tuner steps through the band as quickly as possible at t
 ---
 
 ### SP-S1
-Cycles between available bands: **FM, LW, MW, SW1, SW2, SW3**.
+Cycles between available bands: **FM, LW, MW, SW1, SW2, SW3**.  
+The band name is displayed above the tuned frequency.
 
 ---
 
