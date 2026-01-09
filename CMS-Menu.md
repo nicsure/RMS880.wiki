@@ -9,10 +9,12 @@ The Channel Management System (CMS) menu provides tools for creating, deleting, 
 Saves the currently active VFO configuration as a channel.
 
 - The source may be:
-  - A frequency-mode VFO configuration, or
+  - A frequency-mode VFO configuration
+  - An Si4732 Tuner Frequency see [Tuner Mode](https://github.com/nicsure/RMS880/wiki/Tuner-Mode)
   - An existing channel (effectively copying it)
 - Select a channel number from **1 to 999** and press **GREEN** to confirm
 - The menu’s *Extra Info* field indicates whether the selected channel slot is **in use** or **free**
+- If the source was a tuner frequency that supports RDS, the station name will be set as the new channel's name.
 
 ---
 
