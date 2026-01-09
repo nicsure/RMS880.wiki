@@ -5,6 +5,8 @@ The radio supports multiple scanning modes depending on the active operating mod
 While scanning, the radio steps through frequencies/channels until it detects a signal that is strong enough to break the current squelch settings. At which point the scan stops and the radio begins monitoring the detected signal.  
 See: [Main Menu → Squelch](https://github.com/nicsure/RMS880/wiki/Squelch-Menu)
 
+A scan icon (a series of concentric circles) is shown on the display during scanning.
+
 There are various menu settings that configure the performance and behaviour of scanning.  
 See: [Main Menu → Scanning](https://github.com/nicsure/RMS880/wiki/Scanning-Menu)
 
