@@ -6,7 +6,7 @@ The Channel Management System (CMS) menu provides tools for creating, deleting, 
 
 ## Write To
 
-Saves the currently active VFO configuration as a channel.
+Saves the currently active VFO or Tuner configuration as a channel.
 
 - The source may be:
   - A frequency-mode VFO configuration
