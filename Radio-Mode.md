@@ -22,6 +22,23 @@ The pre-programmed channels can also be organized into groups (sometimes referre
 See: [Radio → Channel Groups](https://github.com/nicsure/RMS880/wiki/Channel-Groups)
 
 ---
+
+## Signal Meter
+
+The signal meter displays the strength of incoming signals. It consists of a graphical bar and a numeric **S-unit** readout, as well as more precise **dBm values** for both the signal level and the signal floor.
+
+A thin auxiliary bar indicates the amount of **Ex-Noise (external noise)** currently being received. The meter also displays the current radio state (**RX** or **TX**), and during transmission the signal meter doubles as a **power output meter**.
+
+The signal meter is fully customizable by the user. By default, it appears as shown below:
+
+[Image inserted here]
+
+See:
+- `RMS → UI`
+- `Main Menu → Display → SBar Style`
+
+---
+
 # Controls
 ## SP-RED
 Switches the active position (VFO) between Frequency, Channel, and Group modes.
