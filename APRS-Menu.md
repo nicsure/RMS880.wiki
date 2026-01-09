@@ -34,13 +34,13 @@ Interval between automatic APRS beacon transmissions of the current location.
 - **See:** `Operating Modes → GPS`
 
 ### Beacon Distance
-Minimum distance travelled before a new APRS beacon is sent.  
+Minimum distance travelled when GPS is enabled, before a new APRS beacon is sent.  
 - **Range:** 0 (Disabled) to 9999 meters  
 - **Default:** Disabled  
 - **See:** `Operating Modes → GPS`
 
 ### Beacon TX
-Sends an APRS beacon at the start or end of a manual PTT transmission, or both. This operates on the current transmit VFO, not the dedicated APRS VFO.  
+Sends an APRS beacon at the start or end of a normal PTT transmission, or both. This operates on the current transmit VFO, not the dedicated APRS VFO.  
 - **Values:** Off, BoT (Beginning of Transmission), EoT (End of Transmission), Both  
 - **Default:** Off
 
@@ -73,12 +73,12 @@ Controls which VFO APRS operates on.
 
 \*Except for `Beacon TX` and [TX Controls → Manual APRS Beacon](https://github.com/nicsure/RMS880/wiki/Radio-Mode#side-key-s1--manual-aprs-beacon).  
 
-> Operating APRS on a dedicated VFO is recommended. An APRS icon will appear on the main display when enabled, with a dot in the middle if automatic beacons are configured. IF a VFO is assigned to APRS it will also display the same icon. 
+> Operating APRS on a dedicated VFO is recommended. An APRS icon will appear on the main display when enabled, with a dot in the middle if automatic beacons are configured. If a VFO is assigned to APRS the VFO will also display the same icon. 
 
 - **Default:** Off
 
 ### Hear Tones
-Controls whether transmitted APRS FSK tones are audible.  
+Controls whether transmitted and received APRS FSK tones are audible.  
 | Value | Description |
 |-------|-------------|
 | On | Tones audible; APRS VFO not muted |
@@ -122,6 +122,7 @@ Configures AX.25 digipeater paths.
 ### Custom Digipeater
 Callsign used when `Digipeaters` = `Custom`.  
 - **See:** [Radio → T9 Text Entry](https://github.com/nicsure/RMS880/wiki/T9-Text-Entry)
+Default: AR0ISS (The international space station)
 
 ### AX25 DP SSID
 SSID used for the custom digipeater.  
@@ -132,7 +133,7 @@ SSID used for the custom digipeater.
 Defines location precision in transmitted APRS beacons.  
 | Value | Description |
 |-------|-------------|
-| 20 m | High precision, best available|
+| 20 m | High precision, best available |
 | 200 m | Medium precision |
 | 2 km | Low precision |
 
