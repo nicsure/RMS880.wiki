@@ -130,7 +130,7 @@ See:
 Opens a text input field to enter a Maidenhead Locator string to be used as a navigation target.
 
 See:  
-- *(external resource explaining Maidenhead locators)*  
+- [Maidenhead Locator System](https://en.wikipedia.org/wiki/Maidenhead_Locator_System) 
 - [Radio → T9 Text Entry](https://github.com/nicsure/RMS880/wiki/T9-Text-Entry)
 
 
