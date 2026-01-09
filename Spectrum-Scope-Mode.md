@@ -38,10 +38,6 @@ Opens the Scope Function Menu.
 The menu lists all available scope functions and their associated key shortcuts.  
 Functions may also be executed directly from this menu.
 
-### SP-# — Set Strongest
-
-Sets the centre frequency to the currently strongest detected signal.
-
 ---
 
 ## Navigation
@@ -56,6 +52,10 @@ Increments the centre frequency upward by the current step value.
 ### DOWN — Roll Right
 
 Same as **Roll Left**, but in the opposite direction.
+
+### SP-# — Set Strongest
+
+Sets the centre frequency to the currently strongest detected signal.
 
 ---
 
