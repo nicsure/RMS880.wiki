@@ -4,7 +4,8 @@ Automatic Packet Reporting System (APRS) allows the radio to send and receive di
 
 nicFW on the RT-880 can encode and decode APRS frames even on non-GPS models, which is functionality not offered by even the radio's manufacturer. When used with a GPS-capable radio, the device can function as a full APRS station.  
 
-Non-GPS radios can still transmit and receive APRS packets, but positions must be manually configured ("spoofed").
+Non-GPS radios can still transmit and receive APRS packets, but positions must be manually configured ("spoofed").  
+See `Operating Modes → GPS → Spoofing`
 
 Received APRS beacons are saved in a list, this list can be browsed using [Key Functions → Beacons](https://github.com/nicsure/RMS880/wiki/Radio-Mode#beacons)
 
