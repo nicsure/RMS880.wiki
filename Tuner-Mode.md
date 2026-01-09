@@ -55,6 +55,12 @@ Signal meter updates may also introduce audible interference (typically perceive
 
 ---
 
+### RDS
+
+The Si4732 supports RDS in FM Broadcast mode. Data such as the station name, category and status text will be displayed on screen when it is received. RDS Data is also used to set the radio's clock.
+
+---
+
 ## Controls
 
 ### Numeric Keys (0–9)
