@@ -161,3 +161,6 @@ Cycles the latitude and longitude display format between:
 
 - Decimal degrees  
 - Degrees and minutes  
+
+### LP-GREEN - GPS Function Menu
+Opens the GPS Function Menu. This menu lists and executes all available functions and displays a reminder of their activation key presses.
