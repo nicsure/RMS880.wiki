@@ -6,6 +6,8 @@ It can be started by executing
 [Key Functions → Scope](https://github.com/nicsure/RMS880/wiki/Radio-Mode#spectrum-scope) (default key: **LP-2**)  
 while in **frequency mode**.
 
+![alt](https://github.com/nicsure/RMS880/blob/main/scope.jpg?raw=true)
+
 ---
 
 ## Monitoring
