@@ -35,7 +35,7 @@ The signal meter is fully customizable by the user. By default, it appears as sh
 
 See:
 - `RMS → UI`
-- `Main Menu → Display → SBar Style`
+- [Main Menu → Display → SBar Style](https://github.com/nicsure/RMS880/wiki/Display-Menu#sbar-style)
 
 ---
 
