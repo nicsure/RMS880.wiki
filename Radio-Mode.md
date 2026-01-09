@@ -223,7 +223,7 @@ See: [Main Menu → Display → Inverted](https://github.com/nicsure/RMS880/wiki
 
 ## Si4732 Tuner
 Default Key: LP-8  
-Enters Tuner mode. See: **Radio Modes → Tuner**
+Enters Tuner mode. See: [Radio Modes → Tuner](https://github.com/nicsure/RMS880/wiki/Tuner-Mode)
 
 ## Spectrum Scope
 Default Key: LP-2  
