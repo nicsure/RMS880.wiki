@@ -47,7 +47,7 @@ This wiki will evolve over time as I add more and more documentation which I'm g
   > [Advanced](https://github.com/nicsure/RMS880/wiki/Advanced-Menu)  
   > [DTMF](https://github.com/nicsure/RMS880/wiki/DTMF-Menu)  
   > [Time](https://github.com/nicsure/RMS880/wiki/Time-Menu)  
-  > GPS  
+  > [GPS](https://github.com/nicsure/RMS880/wiki/GPS-Menu)  
   > [APRS](https://github.com/nicsure/RMS880/wiki/APRS-Menu#aprs-menu-overview)  
   > [Band Plan](https://github.com/nicsure/RMS880/wiki/Band-Plan-Menu)  
   > [Shut Down](https://github.com/nicsure/RMS880/wiki/Storage-Deferral#impact-on-user-experience)
