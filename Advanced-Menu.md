@@ -191,5 +191,5 @@ Defines the starting frequency of the **LW (Longwave) band** when operating in T
 
 - **Range:** 103 kHz – 211 kHz  
 - **Default:** 103 kHz  
-- **See:** `Operating Modes → Tuner`  
+- **See:** [Operating Modes → Tuner`](https://github.com/nicsure/RMS880/wiki/Tuner-Mode)  
 - **Note:** The radio must be power-cycled for changes to this setting to take effect.
