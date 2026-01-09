@@ -83,6 +83,8 @@ Controls which VFO remains active after a detected signal from MultiWatch is los
 
 Enables and configures **VOX (Voice-Operated Transmit)**, allowing transmission without pressing PTT.
 
+When active a `Speech Bubble` icon is shown on the display.
+
 - Transmission occurs on the currently active VFO
 - **Off** disables VOX
 - Values **1–15** enable VOX
@@ -123,6 +125,8 @@ Controls audible keypress feedback.
 ## Roger Beep
 
 Controls transmission of a terminating **roger beep** when a transmission ends.
+
+When active a `Music Note` icon is shown on the display.
 
 - **Off** disables the roger beep
 - Values from **1 to 9999** define the beep pattern
