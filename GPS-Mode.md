@@ -38,7 +38,9 @@ The radio does **not** contain a magnetic compass. Direction is determined from 
 Two rotation modes are available:
 
 - The compass needle remains fixed while the outer ring rotates  
+  * A circular arrow icon is displayed top left.
 - The outer ring remains fixed while the needle rotates  
+  * No icon is displayed top left.
 
 When a target location is set, a blip appears on the compass indicating the target’s **direction and distance**.  
 If the target lies beyond the current compass radius, the blip is drawn on the outer ring to indicate direction only.
