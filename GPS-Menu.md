@@ -1,6 +1,6 @@
 ## GPS Menu Overview
 
-The GPS menu controls all aspects of the radio’s Global Positioning System functionality, including waypoint management, navigation targets, unit preferences, and hardware behavior.
+The GPS menu controls aspects of the radio’s Global Positioning System functionality, including waypoint management, navigation targets, unit preferences, and hardware behaviour.
 
 For a more detailed explanation of the radio’s GPS capabilities, see  
 `Operating Modes → GPS`.
