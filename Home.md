@@ -2,6 +2,8 @@
 
 This wiki will evolve over time as I add more and more documentation which I'm going to have to do piece wise.
 
+---
+
 ## RMS
 * Serial Ports and BAUD rate
 * Channels
