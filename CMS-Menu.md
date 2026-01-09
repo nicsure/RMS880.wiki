@@ -11,7 +11,7 @@ Saves the currently active VFO or Tuner configuration as a channel.
 - The source may be:
   - A frequency-mode VFO configuration
   - An Si4732 Tuner Frequency. See [Operating Modes → Tuner](https://github.com/nicsure/RMS880/wiki/Tuner-Mode)
-  - An existing channel (effectively copying it)
+  - An existing currently selected channel (effectively copying it)
 - Select a channel number from **1 to 999** and press **GREEN** to confirm
 - The menu’s *Extra Info* field indicates whether the selected channel slot is **in use** or **free**
 - If the source was a tuner frequency that supports RDS, the station name will be set as the new channel's name.
