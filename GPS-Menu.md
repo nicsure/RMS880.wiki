@@ -13,8 +13,8 @@ Saves the current navigation **Target** location as a GPS waypoint.
 Select one of the 99 available waypoint slots to save to. The **Extra Info** field indicates whether the selected slot is already in use or free.
 
 - **See:**
-  - `Operating Modes → GPS → Waypoints`
-  - `Operating Modes → GPS → Navigation`
+  - [Operating Modes → GPS → Waypoints](https://github.com/nicsure/RMS880/wiki/GPS-Waypoints)
+  - [Operating Modes → GPS → Navigation](https://github.com/nicsure/RMS880/wiki/GPS-Mode#navigation-environment)
   - `RMS → GPS/APRS → Waypoints`
 
 ---
@@ -25,8 +25,8 @@ Loads a previously saved GPS waypoint and sets it as the current navigation targ
 Select one of the 99 waypoint slots to load from. The **Extra Info** field indicates whether the selected slot contains a waypoint.
 
 - **See:**
-  - `Operating Modes → GPS → Waypoints`
-  - `Operating Modes → GPS → Navigation`
+  - [Operating Modes → GPS → Waypoints](https://github.com/nicsure/RMS880/wiki/GPS-Waypoints)
+  - [Operating Modes → GPS → Navigation](https://github.com/nicsure/RMS880/wiki/GPS-Mode#navigation-environment)
   - `RMS → GPS/APRS → Waypoints`
 
 ---
@@ -37,7 +37,7 @@ Deletes a stored GPS waypoint.
 Select one of the 99 waypoint slots to erase. The **Extra Info** field indicates whether the selected slot is currently in use.
 
 - **See:**
-  - `Operating Modes → GPS → Waypoints`
+  - [Operating Modes → GPS → Waypoints](https://github.com/nicsure/RMS880/wiki/GPS-Waypoints)
   - `RMS → GPS/APRS → Waypoints`
 
 ---
@@ -55,7 +55,7 @@ While enabled, the radio will continuously attempt to acquire and maintain a GPS
 
 - **Values:** On, Off  
 - **Default:** On  
-- **See:** `Operating Modes → GPS → Spoofing`
+- **See:** [Radio → GPS Waypoints → Spoofing](https://github.com/nicsure/RMS880/wiki/GPS-Waypoints#lp-red--spoof-gps)
 
 ---
 
