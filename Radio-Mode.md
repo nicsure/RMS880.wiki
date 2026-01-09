@@ -39,6 +39,14 @@ See:
 
 ---
 
+Battery Level
+
+The radio screen displays the current battery level. The style of the battery read out is configurable by [Main Menu → Display → Batt Style](https://github.com/nicsure/RMS880/wiki/Display-Menu#batt-style).
+
+A `Lightning Bolt` icon will be shown next to the battery readout when the battery is being charged.
+
+---
+
 # Controls
 ## SP-RED
 Switches the active position (VFO) between Frequency, Channel, and Group modes.
