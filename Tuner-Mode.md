@@ -16,6 +16,9 @@ Some bands require the use of a **secondary antenna**, as detailed below.
 | Short Wave 2 | 6.000 – 12.000 MHz | AM / USB / LSB / CW | Secondary Antenna |
 | Short Wave 3 | 12.000 – 30.000 MHz | AM / USB / LSB / CW | Secondary Antenna |
 
+Regionally, the Long Wave band can have different step points. This can be fixed by defining the start of the band.  
+See: [Main Menu → Advanced → LW Start](https://github.com/nicsure/RMS880/wiki/Advanced-Menu#lw-start)
+
 ---
 
 ### Spectrum Scope
