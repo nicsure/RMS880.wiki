@@ -55,7 +55,7 @@ This wiki will evolve over time as I add more and more documentation which I'm g
 * [Scanning](https://github.com/nicsure/RMS880/wiki/Scanning)
   > [VFO Scan](https://github.com/nicsure/RMS880/wiki/Scanning#vfo-scanning)  
   > [Channel & Group Scan](https://github.com/nicsure/RMS880/wiki/Scanning#channel-scanning)  
-* GPS Waypoints  
+* [GPS Waypoints](https://github.com/nicsure/RMS880/wiki/GPS-Waypoints)  
 * [APRS](https://github.com/nicsure/RMS880/wiki/APRS-Menu)  
 * [Storage Deferral](https://github.com/nicsure/RMS880/wiki/Storage-Deferral)
 * [T9 Text Entry](https://github.com/nicsure/RMS880/wiki/T9-Text-Entry)
