@@ -12,7 +12,7 @@ The clock can be set in the following ways:
 
 - **FM Broadcast (RDS)**  
   When in Tuner mode, tuning to an FM broadcast station that supports **RDS** will automatically set the clock.  
-  See `Radio > Operating Modes → Tuner`
+  See [Operating Modes → Tuner](https://github.com/nicsure/RMS880/wiki/Tuner-Mode)
 
 - **Manual Configuration**  
   The clock can be set manually using the menu options described below.
