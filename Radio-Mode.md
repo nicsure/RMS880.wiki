@@ -252,7 +252,7 @@ Enters Tuner mode. See: [Radio Modes → Tuner](https://github.com/nicsure/RMS88
 
 ## Spectrum Scope
 Default Key: LP-2  
-Enters Spectrum Scope mode. See: **Radio Modes → Scope**
+Enters Spectrum Scope mode. See: [Radio Modes → Scope](https://github.com/nicsure/RMS880/wiki/Spectrum-Scope-Mode)
 
 ## Scan Presets
 Default Key: LP-1  
