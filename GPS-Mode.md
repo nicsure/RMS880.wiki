@@ -49,6 +49,15 @@ Target information is shown at the bottom of the display, including:
 - Distance to target  
 - Heading to target  
 
+An satellite dish icon is displayed top right representing the current GPS status.
+
+- Not Shown
+  * GPS is disabled
+- Dish Pointing Down
+  * GPS is enabled but not locked
+- Dish Pointing Up
+  * GPS is enabled and locked
+
 ---
 
 ## Rudimentary Walkie-Talkie Operation
