@@ -280,7 +280,7 @@ When assigned to LP-0 through LP-9, transmits the DTMF preset associated with th
 
 ## GPS
 Default Key: None  
-Enters GPS operating mode. See: **Radio Modes → GPS**
+Enters GPS operating mode. See: [Operating Modes → GPS](https://github.com/nicsure/RMS880/wiki/GPS-Mode)
 
 ## Enter DTMF
 Default Key: None  
