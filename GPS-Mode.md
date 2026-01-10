@@ -10,6 +10,8 @@ For GPS related settings see [Main Menu → GPS](https://github.com/nicsure/RMS8
 
 The Data Display is shown first when entering GPS Mode. It presents real-time information received from the GPS chip in an easy-to-read format.
 
+![alt](https://github.com/nicsure/RMS880/blob/main/gpsdata.jpg?raw=true)
+
 Displayed fields:
 
 - Latitude  
