@@ -160,7 +160,7 @@ This setting is always displayed on the VFO.
 > The band plan may override this setting if a frequency range defines a maximum allowed transmit power.
 
 See:
-- `Radio → Main Menu → Band Plan`
+- [Radio → Main Menu → Band Plan](https://github.com/nicsure/RMS880/wiki/Band-Plan-Menu)
 - `RMS → Power`
 - `RMS → Band Plan`
 
