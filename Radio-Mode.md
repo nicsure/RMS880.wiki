@@ -15,7 +15,7 @@ Each VFO can operate in its own independent mode.
 In Frequency Mode, any valid frequency can be manually entered and used. This mode provides full flexibility for direct frequency operation.
 
 * Channel Mode  
-The radio can store up to 999 pre-programmed channels. Channel Mode provides access to these stored channels for quick selection and operation.
+The radio can store up to 999 pre-programmed channels. Channel Mode provides access to these stored channels for quick selection and operation.  
 See: [Main Menu → Channels](https://github.com/nicsure/RMS880/wiki/Channel-Menu)
 
 * Group Mode  
