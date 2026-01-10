@@ -16,7 +16,7 @@ Avoid cheaper cables using **Prolific** chipsets, as they are often unreliable.
 The **bottom-right corner** of the RMS application window contains the serial configuration controls.  
 These are labeled **`Port/Baud`** and consist of two drop-down selectors.
 
-[text](https://github.com/nicsure/RMS880/blob/main/portbaud.jpg?raw=true)
+![text](https://github.com/nicsure/RMS880/blob/main/portbaud.jpg?raw=true)
 
 ---
 
