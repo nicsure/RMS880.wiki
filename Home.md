@@ -5,7 +5,7 @@ Any sections that are not clickable have not been written yet. They will be comp
 ---
 
 ## RMS
-* Serial Ports and BAUD rate
+* [Serial Ports and BAUD rate](https://github.com/nicsure/RMS880/wiki/RMS-Serial)
 * Channels
 * Groups
 * User Keys
