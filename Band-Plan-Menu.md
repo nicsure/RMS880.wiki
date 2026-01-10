@@ -24,6 +24,7 @@ Transmit is disabled on both of these bands.
 
 # RMS
 The RMS application allows more control over frequency bands and is recommended over radio side editing.
+
 See `RMS → Band Plan` 
 
 ---
