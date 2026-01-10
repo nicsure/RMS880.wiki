@@ -8,6 +8,8 @@ While Radio mode shares many similarities with other radio models and firmware, 
 
 The radio can operate on up to three frequencies or channels simultaneously. Historically, these “positions” are called VFOs (Variable Frequency Oscillators) and are labelled A, B, and C from top to bottom.
 
+![alt](https://github.com/nicsure/RMS880/blob/main/vfo.jpg?raw=true)
+
 Each VFO can operate in its own independent mode.
 
 ### VFO Modes
