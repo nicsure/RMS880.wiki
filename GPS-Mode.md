@@ -17,6 +17,7 @@ Displayed fields:
 - Latitude  
 - Longitude  
 - Altitude  
+- Locked Satellites  
 - Maidenhead Locator  
 - Velocity  
 - Course (heading)  
