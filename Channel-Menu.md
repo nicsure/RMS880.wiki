@@ -134,7 +134,7 @@ When enabled, the standard **PTT-ID icon** appears on the VFO display.
 
 See:
 - `RMS → DTMF`
-- `Radio → Main Menu → DTMF`
+- [Radio → Main Menu → DTMF](https://github.com/nicsure/RMS880/wiki/DTMF-Menu)
 
 ---
 
