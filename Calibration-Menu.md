@@ -92,7 +92,7 @@ CTCSS generally requires accuracy within **~1 kHz**, and DCS within **~500 Hz**,
 
 1. Configure the VFO:
    - Set **RX CTCSS** or **RX DCS** to match the test signal
-   - Set `Main Menu → VFO → Step` to **0.01 kHz**
+   - Set [Main Menu → VFO → Step](https://github.com/nicsure/RMS880/wiki/VFO-Menu#step) to **0.01 kHz**
    - Tune to the target frequency  
      Example: **450.00000 MHz**
 
