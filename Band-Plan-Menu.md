@@ -22,18 +22,11 @@ Transmit is disabled on both of these bands.
 
 ---
 
-# RMS
-The RMS application allows more control over frequency bands and is recommended over radio side editing.
-
-See `RMS → Band Plan` 
-
----
-
 ## Band Plan Menu
 
 The Band Plan menu allows configuration of individual band slots directly from the radio. While this menu is open, the **Extra Info** field displays information related to the currently selected slot number.
 
-Band slots may also be configured using the RMS application.  
+Band slots may also be configured using the RMS application which offers greater control and options.  
 See: `RMS → Band Plan`
 
 ---
