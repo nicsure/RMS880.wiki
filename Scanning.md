@@ -49,7 +49,10 @@ An acceleration system for VFO scanning that can **increase scan speed by up to 
 
 ### Smart Scan
 
-Remembers previously active frequencies and revisits them periodically.  
+Remembers previously active frequencies and revisits them periodically.
+
+Smart scan is not recommended to be used with [Monitor Time](https://github.com/nicsure/RMS880/wiki/Scanning-Menu#monitor-time) enabled, as their root purposes conflict. Neither is it ideal for users who regularly skip detected frequencies by pressing UP/DOWN during monitoring. That use-case is incompatible with the fundamental idea of the smart scan system.
+
 - Results in **more hits** but can **slow overall scan speed** as memory builds.  
 - See: [Main Menu → Scanning → Smart Scan](https://github.com/nicsure/RMS880/wiki/Scanning-Menu#smart-scan)
 
