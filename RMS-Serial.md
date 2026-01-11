@@ -11,13 +11,15 @@ Avoid cheaper cables using **Prolific** chipsets, as they are often unreliable.
 
 ---
 
-**Note about Prolific and FTDI and why you should boycott their products.**  
+### Note about Prolific and FTDI and why you should boycott their products.
+
 Prolific and FTDI suffered from a counterfeiting problem. Their chips were copied and the market flooded with cheap counterfeit chips. Many of these chips found their way into legitimate products, manufacturers and fabs were often unaware they were purchasing fake chips. Prolific and FTDI responded by hobbling their drivers so that the driver would not function if it detected a counterfeit chip. FTDI even went a step further by deliberately destroying the chip when it detected it.
 
 This is absolutely abhorrent behaviour, it created enormous problems and punished innocent consumers for matters beyond their control. Many consumers didn't even understand what was happening as their devices stopped working, and in some cases were even bricked.
 
 Please do not reward corporate evil, avoid Prolific and FTDI.
 
+[FTDI Gate on Hackaday](https://hackaday.com/tag/ftdi-gate/)
 
 ---
 
