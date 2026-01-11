@@ -20,7 +20,7 @@ This is absolutely abhorrent behaviour, it created enormous problems and punishe
 Please do not reward corporate evil, avoid Prolific and FTDI.
 
 [FTDI Gate on Hackaday](https://hackaday.com/tag/ftdi-gate/)
-
+[FTDI Scandal](https://www.elektroda.com/qa,ftdi-ft232-scandal-driver-bricking-2024.html)
 ---
 
 ## Port / Baud Controls
