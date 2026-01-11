@@ -6,7 +6,8 @@ nicFW can store up to **99 pre-programmed locations**, referred to as **Waypoint
 - Set navigation target locations  
 - Spoof GPS coordinates  
 
-**Waypoint #99** is reserved as the default spoofed location when the radio is powered on with GPS functionality disabled.
+**Waypoint #99** is reserved as the default spoofed location when the radio is powered on with GPS functionality disabled.  
+See: [Main Menu → GPS → Enabled](https://github.com/nicsure/RMS880/wiki/GPS-Menu#enabled)
 
 ---
 
