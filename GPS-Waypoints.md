@@ -19,8 +19,8 @@ Each waypoint entry displays:
 
 - Waypoint number  
 - Waypoint name  
-- Location in decimal degrees  
 - Location in degrees/minutes  
+- Location in decimal degrees  
 - Maidenhead locator  
 
 ![alt](https://github.com/nicsure/RMS880/blob/main/waypoints.jpg?raw=true)
