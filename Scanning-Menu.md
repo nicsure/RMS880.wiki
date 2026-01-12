@@ -217,3 +217,10 @@ Deletes a scan preset.
 - Select the preset slot to erase
 - Press **GREEN** to confirm deletion
 
+---
+
+## Stop Any Key
+
+Enables additional keys to stop a scan in progress.
+When `On`, any key not assigned to a function while scanning will act like `RED` and stop the scan.
+
