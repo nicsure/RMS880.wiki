@@ -7,6 +7,8 @@ See: [Main Menu → Squelch](https://github.com/nicsure/RMS880/wiki/Squelch-Menu
 
 A scan icon (a series of concentric circles) is shown on the display during scanning.
 
+During signal scanning, the display **DOES NOT** update for every scanned channel or frequency. This is because updating the screen takes time and would slow the scan down significantly. To compromise, the display updates every tenth of a second instead, this provides a fast enough visual reference without slowing down the scanner too much. nicFW scans much faster than this however, so it may appear as though channels and frequencies are being missed, this is NOT the case.
+
 There are various menu settings that configure the performance and behaviour of scanning.  
 See: [Main Menu → Scanning](https://github.com/nicsure/RMS880/wiki/Scanning-Menu)
 
