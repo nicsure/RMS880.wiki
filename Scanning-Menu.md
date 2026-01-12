@@ -221,6 +221,6 @@ Deletes a scan preset.
 
 ## Stop Any Key
 
-Enables additional keys to stop a scan in progress.
+Enables additional keys to stop a scan in progress.  
 When `On`, any key not assigned to a function while scanning will act like `RED` and stop the scan.
 
