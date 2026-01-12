@@ -84,7 +84,7 @@ While a scan is running the following keys perform scanning-specific functions.
 | `#` | Place the current or last detected frequency into the **ignore (exclusion) list**. |
 | `RED` | Stop the scan immediately. |
 | `*` / `0` | Group scan only, change group during scanning |
-| `Any Other Key` | If [Stop Any Key](https://github.com/nicsure/RMS880/wiki/Scanning-Menu#stop-any-key) is `On`, also stops the scan |
+| `Any Other Key` | If [Main Menu → Scanning → Stop Any Key](https://github.com/nicsure/RMS880/wiki/Scanning-Menu#stop-any-key) is `On`, also stops the scan |
 
 ---
 
