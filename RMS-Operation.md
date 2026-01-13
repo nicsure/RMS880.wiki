@@ -11,6 +11,16 @@ As you change settings in the RMS, you are modifying this draft copy, not the ra
 
 ---
 
+# Configuration Files
+
+All configuration files loaded and saved by the RMS use the **`.csv` (Comma-Separated Values)** format. This is a plain-text format that can be opened and viewed with common tools such as spreadsheet applications or text editors.
+
+Using a text-based format was a deliberate design choice. Files with clearly labeled, human-readable fields are far easier to inspect, edit, back up, and troubleshoot than opaque binary files.
+
+For power users, this makes advanced manipulation and automation straightforward. For everyday users, these files behave just like any other configuration file; load them, save them, and move them around as needed, without requiring any special knowledge of how they work internally.
+
+---
+
 # RMS Tabs – Common Controls
 
 Most RMS tabs include the same four buttons. Understanding what these do will make using the RMS much easier.
