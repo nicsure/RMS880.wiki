@@ -89,7 +89,8 @@ Press RED to abort entry
 * Channel Mode  
 Begins entry of a channel number from 1 to 999.  
 Press GREEN or # to confirm the selection.  
-Press RED to abort entry
+Press RED to abort entry.  
+_If the entered channel does not exist, the closest configured channel is selected._
 * Group Mode
 Functions the same as Channel Mode. If the entered channel is not a member of the selected group, the closest channel within that group will be selected instead.
 
