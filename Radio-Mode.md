@@ -76,8 +76,9 @@ See: [Main Menu → VFO → Step](https://github.com/nicsure/RMS880/wiki/VFO-Men
 * Channel Mode : Selects the next or previous pre-programmed channel.
 * Group Mode : Selects the next or previous pre-programmed channel that is a member of the currently selected group.
 
-## PTT
+## PTT (or Muti-PTT)
 If transmission is permitted, begins transmitting on the selected frequency or channel.
+Also see: [Main Menu → VFO → Multi-PTT](https://github.com/nicsure/RMS880/wiki/VFO-Menu#multi-ptt)
 
 ## Numeric Keys (0–9)
 (Note: 0 is not used for channel selection in Group Mode)
