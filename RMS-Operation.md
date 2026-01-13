@@ -38,7 +38,7 @@ Here's some examples of common tasks you might perform with the RMS tabs.
 - Click `Read` to synchronize the RMS to the radio.
 - Click `Save` to create and save a `.csv` file to your computer.
 
-## Restoring a tabs configuration from backup
+## Restoring tab configuration from backup
 - Switch to the tab responsible for the settings you wish to restore.
 - Click `Load` and select the `.csv` file created previously.
 - Click `Write` to apply the backup to the radio.
