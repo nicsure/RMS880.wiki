@@ -24,7 +24,7 @@ Any sections that are not clickable have not been written yet. They will be comp
 * Power
 * Calibration
 * Remote
-* Fonts
+* [Fonts](https://github.com/nicsure/RMS880/wiki/Fonts-Tab)
 * UI
 * Startup
 * Firmware
