@@ -23,7 +23,7 @@ Any sections that are not clickable have not been written yet. They will be comp
 * [Codeplug](https://github.com/nicsure/RMS880/wiki/Codeplug-Tab)
 * [Power](https://github.com/nicsure/RMS880/wiki/Power-Tab)
 * Calibration
-* Remote
+* [Remote](https://github.com/nicsure/RMS880/wiki/Remote-Tab)
 * [Fonts](https://github.com/nicsure/RMS880/wiki/Fonts-Tab)
 * UI
 * [Startup](https://github.com/nicsure/RMS880/wiki/Startup-Tab)
