@@ -31,14 +31,15 @@ Once a frequency slot is selected, the following parameters can be adjusted inde
 Controls the power amplifier (PA) bias voltage.
 
 - Range:
-  - `0` = 0.0 V
-  - to
+  - `0` = 0.0 V  _to_
   - `255` = 3.2 V  
 
 
 ### Gain 1 & Gain 2
 
 Adjusts the RF gain tuning stages used by the power amplifier.
+
+- Range: 0 to 7
 
 ### Technical Info
 
