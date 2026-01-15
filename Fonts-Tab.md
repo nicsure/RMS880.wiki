@@ -60,7 +60,7 @@ Reads all font data previously written to the radio into the RMS.
 ### Write
 
 Writes all currently selected fonts in the RMS to the radio.  
-This permanently replaces any previously written custom fonts on the device.
+This overrides the default fonts or replaces any previously written custom fonts on the device.
 
 ---
 
