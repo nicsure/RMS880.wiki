@@ -3,7 +3,7 @@
 The User Keys menu allows the user to assign custom functions to keypad and side-button presses. Both short and long presses can be configured, enabling quick access to commonly used features.
 
 User key assignments can also be configured using the RMS application.  
-See: `RMS → User Keys`
+See: [RMS → User Keys](https://github.com/nicsure/RMS880/wiki/User-Keys-Tab)
 
 ---
 
