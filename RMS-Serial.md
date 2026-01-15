@@ -18,9 +18,7 @@ These are labeled **`Port/Baud`** and consist of two drop-down selectors.
 
 ![text](https://github.com/nicsure/RMS880/blob/main/portbaud.jpg?raw=true)
 
----
-
-## Port Dropdown
+### Port Dropdown
 
 Displays all serial ports currently detected by your computer.
 
@@ -33,9 +31,9 @@ If multiple ports are listed, an easy way to identify the correct one is:
 3. Note which port disappears  
 4. Plug the cable back in and select that port  
 
----
 
-## Baud Dropdown
+
+### Baud Dropdown
 
 Allows selection of the communication speed used between RMS and the radio.
 
