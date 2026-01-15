@@ -10,6 +10,8 @@ The available power levels are:
 - High  
 - Very High  
 
+See [Main Menu → Channel → TX Power](https://github.com/nicsure/RMS880/wiki/Channel-Menu#tx-power)
+
 ---
 
 ## Frequency Slots
