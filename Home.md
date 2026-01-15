@@ -66,6 +66,10 @@ Any sections that are not clickable have not been written yet. They will be comp
   - [Storage Deferral](https://github.com/nicsure/RMS880/wiki/Storage-Deferral)
   - [T9 Text Entry](https://github.com/nicsure/RMS880/wiki/T9-Text-Entry)
   - [NOAA](https://github.com/nicsure/RMS880/wiki/NOAA)
+  - Factory Reset
+    > When the radio is turned off, press and hold `EMG` _(Top Button)_ while turning the radio on.  
+    > Wait until the display tells you the wipe process is completes.
+    > Turn the radio off and then back on.
 
 ---
 
