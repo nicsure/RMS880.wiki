@@ -21,7 +21,7 @@ Any sections that are not clickable have not been written yet. They will be comp
   - Beacons
 * Settings
 * [Codeplug](https://github.com/nicsure/RMS880/wiki/Codeplug-Tab)
-* Power
+* [Power](https://github.com/nicsure/RMS880/wiki/Power-Tab)
 * Calibration
 * Remote
 * [Fonts](https://github.com/nicsure/RMS880/wiki/Fonts-Tab)
