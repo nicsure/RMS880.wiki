@@ -20,7 +20,7 @@ Any sections that are not clickable have not been written yet. They will be comp
   - Waypoints
   - Beacons
 * Settings
-* Codeplug
+* [Codeplug](https://github.com/nicsure/RMS880/wiki/_new)
 * Power
 * Calibration
 * Remote
