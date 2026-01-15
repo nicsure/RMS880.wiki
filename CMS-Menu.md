@@ -65,6 +65,9 @@ Sets a custom name for the currently selected group.
 - Maximum length: **12 characters**
 - Press **GREEN** to confirm the new name
 
+Note: Group names may also be configured with the RMS
+
 See:  
 - [Radio → T9 Text Entry](https://github.com/nicsure/RMS880/wiki/T9-Text-Entry)
 - [Radio → Channel Groups](https://github.com/nicsure/RMS880/wiki/Channel-Groups)
+- [RMS → Groups](https://github.com/nicsure/RMS880/wiki/Groups-Tab)
