@@ -26,7 +26,7 @@ Any sections that are not clickable have not been written yet. They will be comp
 * Remote
 * [Fonts](https://github.com/nicsure/RMS880/wiki/Fonts-Tab)
 * UI
-* Startup
+* [Startup](https://github.com/nicsure/RMS880/wiki/Startup-Tab)
 * Firmware
 * MacOS & Linux
 
