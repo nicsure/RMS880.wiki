@@ -43,7 +43,7 @@ Adjusts the RF gain tuning stages used by the power amplifier.
 
 ### Technical Info
 
-The Bias and Gain values map directly to internal BK4819 registers. For detailed technical information, refer to the [BK4819 Application Notes](https://www.eevblog.com/forum/index.php?thememode=full;redirect=https%3A%2F%2Fwww.eevblog.com%2Fforum%2Fbeginners%2Fbk4819-programming-guide%2F%3Faction%3Ddlattach%3Battach%3D2469533), specifically **Register 0x36**.
+The Bias and Gain values map directly to internal BK4819 registers. For detailed technical information, refer to the [BK4819 Application Notes](https://nicsure.github.io/RMS880/BK4819ApplicationNote1.0.pdf), specifically **Register 0x36**.
 
 ---
 
