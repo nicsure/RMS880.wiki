@@ -3,7 +3,7 @@
 The RMS is organized into a series of tabs, with each tab responsible for configuring a specific aspect of radio operation. You can work with each tab independently, adjusting only the settings you are interested in.
 
 There is also a **Codeplug** tab, which allows you to combine many common configurations into a single file. This is useful for creating backups, sharing configurations, or moving a complete setup between radios.  
-See: `RMS → Codeplug`
+See: [RMS → Codeplug](https://github.com/nicsure/RMS880/wiki/Codeplug-Tab)
 
 An important concept is that the RMS does **not** immediately apply changes to the radio. Instead, it maintains its own internal copy of the radio’s storage, think of this as a **working draft**.
 
