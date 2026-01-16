@@ -7,7 +7,7 @@ Any sections that are not clickable have not been written yet. They will be comp
 ## RMS
 * [Serial Ports and BAUD rate](https://github.com/nicsure/RMS880/wiki/RMS-Serial)
 * [General Operation](https://github.com/nicsure/RMS880/wiki/RMS-Operation)
-* Channels
+* [Channels](https://github.com/nicsure/RMS880/wiki/Channel-Tab)
 * [Groups](https://github.com/nicsure/RMS880/wiki/Groups-Tab)
 * [User Keys](https://github.com/nicsure/RMS880/wiki/User-Keys-Tab)
 * Band Plan
