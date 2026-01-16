@@ -42,7 +42,7 @@ This makes it easy to move channel data between RMS, CHIRP, and other compatible
 
 ## Channel Settings
 
-For detailed explanations of radio-side behaviour, see:  
+For detailed explanations of these settings, see:  
 [Main Menu → Channel](https://github.com/nicsure/RMS880/wiki/Channel-Menu)
 
 ---
