@@ -1,7 +1,7 @@
 # Channels Tab Overview
 
-The **Channels** tab provides advanced tools for configuring and organizing radio channels and channel groups. It is the RMS equivalent of the radio’s  
-[Main Menu → CMS](https://github.com/nicsure/RMS880/wiki/CMS-Menu) section, but with significantly expanded capabilities.
+The **Channels** tab provides advanced tools for configuring and organizing radio channels and channel groups.  
+It is the RMS equivalent of the radio’s [Main Menu → CMS](https://github.com/nicsure/RMS880/wiki/CMS-Menu) section, but with significantly expanded capabilities.
 
 ---
 
