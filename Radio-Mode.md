@@ -275,6 +275,7 @@ Displays a menu of pre-configured DTMF tone sequences.
 * Press RED to exit without transmitting  
 * LP-GREEN to edit the name of the selected sequence.
 * PTT to begin transmitting and send the selected sequence.
+
 See: [RMS → DTMF](https://github.com/nicsure/RMS880/wiki/DTMF-Tab) and [Main Menu → DTMF](https://github.com/nicsure/RMS880/wiki/DTMF-Menu)
 
 ## Chan 2 VFO
