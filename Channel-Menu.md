@@ -133,7 +133,7 @@ The sequence transmitted is defined by **DTMF preset slot #99**.
 When enabled, the standard **PTT-ID icon** appears on the VFO display.
 
 See:
-- `RMS → DTMF`
+- [RMS → DTMF](https://github.com/nicsure/RMS880/wiki/DTMF-Tab)
 - [Radio → Main Menu → DTMF](https://github.com/nicsure/RMS880/wiki/DTMF-Menu)
 
 ---
