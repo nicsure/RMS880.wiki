@@ -9,6 +9,9 @@ Functions specific to DTMF operation are recommended for review:
 - [Key Functions → Enter DTMF](https://github.com/nicsure/RMS880/wiki/Radio-Mode#enter-dtmf)
 - [Transmit Controls → DTMF](https://github.com/nicsure/RMS880/wiki/Radio-Mode#dtmf-transmission)
 
+DTMF Sequences may also be configured from the RMS  
+- See: [RMS → DTMF](https://github.com/nicsure/RMS880/wiki/DTMF-Tab)
+
 ---
 
 ### Deviation
