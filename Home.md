@@ -15,7 +15,7 @@ Any sections that are not clickable have not been written yet. They will be comp
   - Presets
   - Exclusions
   - Smart List
-* DTMF
+* [DTMF](https://github.com/nicsure/RMS880/wiki/DTMF-Tab)
 * GPS/APRS
   - Waypoints
   - Beacons
