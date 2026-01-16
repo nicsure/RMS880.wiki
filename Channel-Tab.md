@@ -14,7 +14,8 @@ On the left side of the tab is a scrollable list displaying all **999 channel sl
 - Hold **SHIFT** while clicking to select a continuous range of channels
 
 When **one channel** is selected, all of its settings are displayed in the controls on the right.  
-When **multiple channels** are selected, only settings that are **common to all selected channels** are shown. Any setting that differs between channels will appear blank.
+
+When **multiple channels** are selected, only settings that are **common to all selected channels** are shown. Any setting that differs between channels will appear blank. Editing a setting will set all selected channels at once.
 
 ---
 
