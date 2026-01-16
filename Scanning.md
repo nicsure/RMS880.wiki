@@ -107,3 +107,9 @@ While a scan is running the following keys perform scanning-specific functions.
 - Rapid switching between HF and non-HF channels during a scan can **stress the relay**.  
 - To protect the relay, **Channel and Group Mode scans will only scan channels that match the band of the VFO** when the scan is started.
 
+---
+
+## Frequency Counter / Fast Frequency Scan
+
+A special scanning mode designed to find very string signals quickly.  
+See: [Operating Modes → Radio → Frequency Counter](https://github.com/nicsure/RMS880/wiki/Radio-Mode#frequency-counter)
