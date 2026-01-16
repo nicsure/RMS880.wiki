@@ -19,6 +19,11 @@ When **multiple channels** are selected, only settings that are **common to all 
 
 ---
 
+## CHIRP Import and Export Buttons
+You may load in (import) a CHIRP format channel `.csv` file into the RMS and the RMS will convert it for use with nicFW loading in all the channels it defines from 1 to 999 (channels outside this range are ignored). Saving (export) coverts all currently defined channels in the RMS into a CHIRP format `.csv` file which may then be loaded into CHIRP or any other application that support CHIRP csvs.
+
+---
+
 ## Channel Settings
 
 For detailed explanations of radio-side behaviour, see:  
