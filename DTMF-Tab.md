@@ -19,6 +19,9 @@ To create, edit, or delete a preset:
 
 As changes are made, the slot list updates in real time to reflect the current configuration.
 
+Slot **#99** is reserved and is used to define the DTMF PTT-ID to be used when PTT-ID is active.
+- See: [Main Menu → Channel → PTT ID](https://github.com/nicsure/RMS880/wiki/Channel-Menu#ptt-id)
+
 ---
 
 ## Slot Controls
