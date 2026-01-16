@@ -40,6 +40,63 @@ This makes it easy to move channel data between RMS, CHIRP, and other compatible
 
 ---
 
+## Channel List Right-Click Menu
+
+**The channel list provides a context (right-click) menu for managing channels efficiently.**
+
+
+
+### Up
+
+Moves the selected channel(s) up by one slot.
+
+
+### Down
+
+Moves the selected channel(s) down by one slot.
+
+
+
+### Cut
+
+Erases the selected channel(s) and places them into the clipboard.
+
+
+
+### Copy
+
+Copies the selected channel(s) into the clipboard without removing them.
+
+
+
+### Paste
+
+Overwrites channel slots starting at the selected position with the contents of the clipboard.
+
+
+
+### Insert
+
+Shifts all channels from the selected slot **down by one position**, erasing channel **999** if necessary, and leaves the selected slot empty.
+
+
+
+### Delete
+
+Erases the selected channel and shifts all subsequent channels **up by one position**, leaving channel **999** empty.
+
+
+
+### Sort Ascending / Descending
+
+Reorders a **contiguous block of selected channels** based on RX frequency:
+
+- **Ascending:** Low to high frequency  
+- **Descending:** High to low frequency
+
+
+---
+
 ## Channel Settings
 
 For detailed explanations of these settings, see:  
