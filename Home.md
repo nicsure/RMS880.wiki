@@ -61,6 +61,7 @@ Any sections that are not clickable have not been written yet. They will be comp
   - [Scanning](https://github.com/nicsure/RMS880/wiki/Scanning)
     > [VFO Scan](https://github.com/nicsure/RMS880/wiki/Scanning#vfo-scanning)  
     > [Channel & Group Scan](https://github.com/nicsure/RMS880/wiki/Scanning#channel-scanning)  
+    > [Frequency Counter](https://github.com/nicsure/RMS880/wiki/Radio-Mode#frequency-counter)  
   - [GPS Waypoints](https://github.com/nicsure/RMS880/wiki/GPS-Waypoints)  
   - [APRS](https://github.com/nicsure/RMS880/wiki/APRS-Menu)  
   - [Storage Deferral](https://github.com/nicsure/RMS880/wiki/Storage-Deferral)
