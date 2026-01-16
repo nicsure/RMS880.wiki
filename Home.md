@@ -33,14 +33,14 @@ Any sections that are not clickable have not been written yet. They will be comp
 ---
 
 ## Radio
-* Operating Modes
+### Operating Modes
   - [Radio](https://github.com/nicsure/RMS880/wiki/Radio-Mode)  
   - [Tuner](https://github.com/nicsure/RMS880/wiki/Tuner-Mode)  
   - [Scope](https://github.com/nicsure/RMS880/wiki/Spectrum-Scope-Mode)  
   - [GPS](https://github.com/nicsure/RMS880/wiki/GPS-Mode)  
   - [Cross Band Repeater](https://github.com/nicsure/RMS880/wiki/Radio-Mode#xb-repeater)  
   - [KISS](https://github.com/nicsure/RMS880/wiki/APRS-Menu#kiss-mode)  
-* Main Menu
+### Main Menu
   - [Channel](https://github.com/nicsure/RMS880/wiki/Channel-Menu)  
   - [CMS](https://github.com/nicsure/RMS880/wiki/CMS-Menu)  
   - [Squelch](https://github.com/nicsure/RMS880/wiki/Squelch-Menu)  
@@ -56,7 +56,7 @@ Any sections that are not clickable have not been written yet. They will be comp
   - [APRS](https://github.com/nicsure/RMS880/wiki/APRS-Menu#aprs-menu-overview)  
   - [Band Plan](https://github.com/nicsure/RMS880/wiki/Band-Plan-Menu)  
   - [Shut Down](https://github.com/nicsure/RMS880/wiki/Storage-Deferral#impact-on-user-experience)
-* Operation
+### Operation
   - [Channel Groups](https://github.com/nicsure/RMS880/wiki/Channel-Groups)
   - [Scanning](https://github.com/nicsure/RMS880/wiki/Scanning)
     > [VFO Scan](https://github.com/nicsure/RMS880/wiki/Scanning#vfo-scanning)  
