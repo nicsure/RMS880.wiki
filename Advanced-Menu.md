@@ -98,7 +98,7 @@ Defines the FM deviation used for AM emulation. Uses the same units as **TX Devi
 ## Noise Gate
 
 When enabled, this system mutes audio whenever noise reaches or exceeds the value set in  
-`Main Menu → Squelch → Noise Ceiling`.
+[Main Menu → Squelch → Noise Ceiling](https://github.com/nicsure/RMS880/wiki/Squelch-Menu#noise-ceiling).
 
 Using this in combination with fully open squelch provides the most sensitive static gating possible.
 
