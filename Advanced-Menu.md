@@ -176,12 +176,12 @@ Increasing the value raises the maximum audio output, which can be helpful in no
 
 Swaps the functions of `SP-#` and `SP-RED`.
 
-- Normal behaviour:
+- `nicFW` Normal behaviour:
   - `SP-#` cycles active VFOs
   - `SP-RED` switches between Frequency, Channel, and Group modes
-- When enabled, these functions are reversed.
+- `Stock` Inverted behaviour; these functions are reversed.
 
-- **Default:** Off  
+- **Default:** `nicFW`  
 - **See:** [Operating Modes → Radio → Controls](https://github.com/nicsure/RMS880/wiki/Radio-Mode#sp-red)
 
 ---
