@@ -162,7 +162,7 @@ Automatically locks the keypad after a period of inactivity.
 
 ## DAC Gain
 
-Individual radios can exhibit different audio amplifier gain levels due to normal manufacturing tolerances. This setting adjusts the output level of the radio’s **DAC (Digital-to-Analog Converter)**, effectively changing the usable range of the volume control.
+Individual radios can exhibit different audio amplifier gain levels due to normal manufacturing tolerances. This setting adjusts the output level of the radio’s **DAC (Digital-to-Analog Converter)**, effectively changing the usable range of the volume control to make the volume range more consistent.
 
 Increasing the value raises the maximum audio output, which can be helpful in noisy environments such as vehicles where the radio may be too quiet even at full volume. Lowering the value reduces overall output, providing finer control over volume levels in quieter environments.
 
