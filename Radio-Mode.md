@@ -329,3 +329,23 @@ See: [Main Menu → Channel → TX Power](https://github.com/nicsure/RMS880/wiki
 Default Key: None  
 Toggles Focus Mode on and off. Focus mode changes the layout of the main display so that only the active VFO is visible. The VFO is stretched to fill the whole screen.  
 See [Main Menu → Display → VFO Dim Level](https://github.com/nicsure/RMS880/wiki/Display-Menu#vfo-dim-level)
+
+## FM
+Default Key: None
+Switch the modulation to **FM**.
+See: [Main Menu → Channel → Modulation](https://github.com/nicsure/RMS880/wiki/Channel-Menu#modulation)
+
+## AM
+Default Key: None
+Switch the modulation to **AM**.
+See: [Main Menu → Channel → Modulation](https://github.com/nicsure/RMS880/wiki/Channel-Menu#modulation)
+
+## DSB
+Default Key: None
+Switch the modulation to **DSB**.
+See: [Main Menu → Channel → Modulation](https://github.com/nicsure/RMS880/wiki/Channel-Menu#modulation)
+
+## Modul Toggle
+Default Key: None
+Cycle the modulation between **FM → AM → DSB** in that order.
+See: [Main Menu → Channel → Modulation](https://github.com/nicsure/RMS880/wiki/Channel-Menu#modulation)
