@@ -60,7 +60,7 @@ When set to **Automatic**, the modulation is selected based on the **band plan d
 
 See:
 - [Main Menu → Band Plan → Modulation](https://github.com/nicsure/RMS880/wiki/Band-Plan-Menu#modulation)
-- `RMS → Band Plan`
+- [RMS → Band Plan](https://github.com/nicsure/RMS880/wiki/Band-Plan-Tab)
 
 ---
 
@@ -77,7 +77,7 @@ When set to **Automatic**, the bandwidth is selected based on the **band plan de
 
 See:
 - [Main Menu → Band Plan → Bandwidth](https://github.com/nicsure/RMS880/wiki/Band-Plan-Menu#bandwidth)
-- `RMS → Band Plan`
+- [RMS → Band Plan](https://github.com/nicsure/RMS880/wiki/Band-Plan-Tab)
 
 ---
 
