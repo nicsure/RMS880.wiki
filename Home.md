@@ -10,7 +10,7 @@ Any sections that are not clickable have not been written yet. They will be comp
 * [Channels](https://github.com/nicsure/RMS880/wiki/Channel-Tab)
 * [Groups](https://github.com/nicsure/RMS880/wiki/Groups-Tab)
 * [User Keys](https://github.com/nicsure/RMS880/wiki/User-Keys-Tab)
-* Band Plan
+* [Band Plan](https://github.com/nicsure/RMS880/wiki/Band-Plan-Tab)
 * Scanning
   - Presets
   - Exclusions
