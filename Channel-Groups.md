@@ -15,7 +15,7 @@ There are 26 available groups, labelled A through Z. Letters are used instead of
 The Extra Info field in the menu displays the current group membership of the active channel.
 
 **Using RMS:**  
-To edit channel group membership using the Radio Management Software, see: **RMS → Channels**
+To edit channel group membership using the Radio Management Software, see: [RMS → Channels](https://github.com/nicsure/RMS880/wiki/Channel-Tab)
   
 ## Renaming Groups
 Each group can be assigned a custom name of up to 12 characters.  
@@ -30,7 +30,7 @@ Each group can be assigned a custom name of up to 12 characters.
 Text entry follows the standard T9 input method. See: [Radio → T9 Text Entry](https://github.com/nicsure/RMS880/wiki/T9-Text-Entry) 
   
 **Using RMS**  
-To rename groups using RMS, see: **RMS → Groups**
+To rename groups using RMS, see: [RMS → Groups](https://github.com/nicsure/RMS880/wiki/Groups-Tab)
   
 ## Using Groups
 Once channels have been organized into groups, they can be accessed using Group Mode.  
