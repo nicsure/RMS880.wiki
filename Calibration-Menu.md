@@ -4,7 +4,7 @@ The Calibration Menu provides tools for calibrating battery measurements and cor
 
 While this menu is open, the *Extra Info* field displays live diagnostic values to assist with calibration.
 
-Calibration values can be set via the RMS. See `RMS → Calibration`
+Calibration values can be set via the RMS. See [RMS → Calibration](https://github.com/nicsure/RMS880/wiki/Calibration-Tab)
 
 
 ---
