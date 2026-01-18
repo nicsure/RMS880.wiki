@@ -28,7 +28,7 @@ Any sections that are not clickable have not been written yet. They will be comp
 * UI
 * [Startup](https://github.com/nicsure/RMS880/wiki/Startup-Tab)
 * Firmware
-* MacOS & Linux
+* [MacOS & Linux](https://github.com/nicsure/RMS880/wiki/Non-Windows-Users)
 
 ---
 
