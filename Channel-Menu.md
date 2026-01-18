@@ -16,7 +16,7 @@ Sets the FM receive bandwidth for the active position (VFO).
 
 See:
 - [Main Menu → Band Plan → Bandwidth](https://github.com/nicsure/RMS880/wiki/Band-Plan-Menu#bandwidth)
-- `RMS → Band Plan`
+- [RMS → Band Plan](https://github.com/nicsure/RMS880/wiki/Band-Plan-Tab)
 
 ---
 
@@ -37,7 +37,7 @@ Configures the **receive modulation mode**.
 
 See:
 - [Main Menu → Band Plan → Modulation](https://github.com/nicsure/RMS880/wiki/Band-Plan-Menu#modulation)
-- `RMS → Band Plan`
+- [RMS → Band Plan](https://github.com/nicsure/RMS880/wiki/Band-Plan-Tab)
 - [Menu → Advanced → AM Hacks](https://github.com/nicsure/RMS880/wiki/Advanced-Menu#am-emulation-notes)
 
 ---
@@ -161,8 +161,8 @@ This setting is always displayed on the VFO.
 
 See:
 - [Radio → Main Menu → Band Plan](https://github.com/nicsure/RMS880/wiki/Band-Plan-Menu)
-- `RMS → Power`
-- `RMS → Band Plan`
+- [RMS → Power](https://github.com/nicsure/RMS880/wiki/Power-Tab)
+- [RMS → Band Plan](https://github.com/nicsure/RMS880/wiki/Band-Plan-Tab)
 
 ---
 
@@ -216,4 +216,4 @@ Allows customization of the channel name.
 See:
 - [Radio → T9 Text Entry](https://github.com/nicsure/RMS880/wiki/T9-Text-Entry)
 - `RMS → UI`
-- `RMS → Channel`
+- [RMS → Channels](https://github.com/nicsure/RMS880/wiki/Channel-Tab)
