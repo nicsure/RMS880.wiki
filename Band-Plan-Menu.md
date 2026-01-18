@@ -26,7 +26,7 @@ Transmit is disabled on both of these bands.
 
 The Band Plan menu allows configuration of individual band slots directly from the radio. While this menu is open, the **Extra Info** field displays information related to the currently selected slot number.
 
-Band slots may also be configured using the RMS application which offers greater control and options.  
+Band slots may also be configured using the RMS application.  
 See: [RMS → Band Plan](https://github.com/nicsure/RMS880/wiki/Band-Plan-Tab)
 
 ---
