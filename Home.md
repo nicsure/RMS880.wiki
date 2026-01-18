@@ -16,9 +16,9 @@ Any sections that are not clickable have not been written yet. They will be comp
   - Exclusions
   - Smart List
 * [DTMF](https://github.com/nicsure/RMS880/wiki/DTMF-Tab)
-* GPS/APRS
-  - Waypoints
-  - Beacons
+* [GPS/APRS](https://github.com/nicsure/RMS880/wiki/GPS-APRS-Tab)
+  - [Waypoints](https://github.com/nicsure/RMS880/wiki/GPS-APRS-Tab#waypoints-tab)
+  - [Beacons](https://github.com/nicsure/RMS880/wiki/GPS-APRS-Tab#beacons-tab)
 * [Settings](https://github.com/nicsure/RMS880/wiki/Settings-Tab)
 * [Codeplug](https://github.com/nicsure/RMS880/wiki/Codeplug-Tab)
 * [Power](https://github.com/nicsure/RMS880/wiki/Power-Tab)
