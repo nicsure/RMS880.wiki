@@ -12,7 +12,7 @@ This process is usually familiar to Linux users but can be less intuitive for ma
 
 At present, the **ARM64 (Apple Silicon)** builds of the RMS for macOS are **not functional**. Users should instead use the **x64** version, which works correctly under Rosetta.
 
-ARM64 builds continue to be compiled and released in the hope that the issue can be identified—either by an experienced user or through future fixes in **Avalonia**, the application framework used by the RMS.
+ARM64 builds continue to be compiled and released in the hope that the issue can be identified, either by an experienced user or through future fixes in **Avalonia**, the application framework used by the RMS.
 
 ---
 
