@@ -14,7 +14,8 @@ Received weather data is also saved, it can be viewed using [Key Functions → W
 ### Waypoints
 See [Radio → GPS Waypoints](https://github.com/nicsure/RMS880/wiki/GPS-Waypoints) for a full description of GPS waypoints.  
 Waypoint 99 is a special slot, it defines the default spoofed location loaded on startup when GPS is disabled or when using a non-GPS radio.  
-Any selected waypoint can be used as a spoofed location by selecting [Waypoint Browser Functions → Spoof GPS](https://github.com/nicsure/RMS880/wiki/GPS-Waypoints#lp-red--spoof-gps) in the Waypoint browser.
+Any selected waypoint can be used as a spoofed location by selecting [Waypoint Browser Functions → Spoof GPS](https://github.com/nicsure/RMS880/wiki/GPS-Waypoints#lp-red--spoof-gps) in the Waypoint browser.  
+For configuration using the RMS see [RMS → GPS/APRS → Waypoints](https://github.com/nicsure/RMS880/wiki/GPS-APRS-Tab#waypoints-tab)
 
 ---
 
