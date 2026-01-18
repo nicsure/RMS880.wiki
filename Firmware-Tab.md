@@ -2,6 +2,8 @@
 
 The **Firmware** tab provides tools for updating the radio’s firmware, as well as backing up and restoring the radio’s internal storage memory.
 
+A video guide on performing firmware flashing and storage backup operations can be viewed here: [Video Guide](https://www.patreon.com/posts/137941085?collection=1537808)
+
 ---
 
 # Firmware Flashing
