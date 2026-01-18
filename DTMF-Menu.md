@@ -76,7 +76,7 @@ The **Extra Info** field indicates whether the selected slot is currently assign
 DTMF presets may also be configured using the RMS application.
 
 - **See:**  
-  - `RMS → DTMF`  
+  - [RMS → DTMF](https://github.com/nicsure/RMS880/wiki/DTMF-Tab)  
   - [Key Functions → DTMF Presets](https://github.com/nicsure/RMS880/wiki/Radio-Mode#dtmf-presets)
 
 ---
