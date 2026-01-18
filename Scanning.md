@@ -111,5 +111,5 @@ While a scan is running the following keys perform scanning-specific functions.
 
 ## Frequency Counter / Fast Frequency Scan
 
-A special scanning mode designed to find very string signals quickly.  
+A special scanning mode designed to find very strong signals over a wide frequency range very quickly.  
 See: [Operating Modes → Radio → Frequency Counter](https://github.com/nicsure/RMS880/wiki/Radio-Mode#frequency-counter)
