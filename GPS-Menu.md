@@ -15,7 +15,7 @@ Select one of the 99 available waypoint slots to save to. The **Extra Info** fie
 - **See:**
   - [Operating Modes → GPS → Waypoints](https://github.com/nicsure/RMS880/wiki/GPS-Waypoints)
   - [Operating Modes → GPS → Navigation](https://github.com/nicsure/RMS880/wiki/GPS-Mode#navigation-environment)
-  - `RMS → GPS/APRS → Waypoints`
+  - [RMS → GPS/APRS → Waypoints](https://github.com/nicsure/RMS880/wiki/GPS-APRS-Tab#waypoints-tab)
 
 ---
 
@@ -27,7 +27,7 @@ Select one of the 99 waypoint slots to load from. The **Extra Info** field indic
 - **See:**
   - [Operating Modes → GPS → Waypoints](https://github.com/nicsure/RMS880/wiki/GPS-Waypoints)
   - [Operating Modes → GPS → Navigation](https://github.com/nicsure/RMS880/wiki/GPS-Mode#navigation-environment)
-  - `RMS → GPS/APRS → Waypoints`
+  - [RMS → GPS/APRS → Waypoints](https://github.com/nicsure/RMS880/wiki/GPS-APRS-Tab#waypoints-tab)
 
 ---
 
@@ -38,7 +38,7 @@ Select one of the 99 waypoint slots to erase. The **Extra Info** field indicates
 
 - **See:**
   - [Operating Modes → GPS → Waypoints](https://github.com/nicsure/RMS880/wiki/GPS-Waypoints)
-  - `RMS → GPS/APRS → Waypoints`
+  - [RMS → GPS/APRS → Waypoints](https://github.com/nicsure/RMS880/wiki/GPS-APRS-Tab#waypoints-tab)
 
 ---
 
