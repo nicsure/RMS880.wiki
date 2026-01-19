@@ -215,5 +215,5 @@ Allows customization of the channel name.
 
 See:
 - [Radio → T9 Text Entry](https://github.com/nicsure/RMS880/wiki/T9-Text-Entry)
-- `RMS → UI`
+- [RMS → UI](https://github.com/nicsure/RMS880/wiki/UI-Tab)
 - [RMS → Channels](https://github.com/nicsure/RMS880/wiki/Channel-Tab)
