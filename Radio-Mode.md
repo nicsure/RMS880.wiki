@@ -349,3 +349,17 @@ See: [Main Menu → Channel → Modulation](https://github.com/nicsure/RMS880/wi
 Default Key: None  
 Cycle the modulation between **FM → AM → DSB** in that order.  
 See: [Main Menu → Channel → Modulation](https://github.com/nicsure/RMS880/wiki/Channel-Menu#modulation)
+
+## Freq Mode
+Default Key: None
+Switches the active VFO directly into Frequency Mode.
+
+## Channel Mode
+Default Key: None  
+Switches the active VFO directly into Channel Mode.  
+Note: _At least one pre programmed channel must exist to enter Channel Mode._
+
+## Group Mode
+Default Key: None  
+Switches the active VFO directly into Channel Mode.  
+Note: _At least one pre programmed channel must be a member of any group to enter Group Mode._
