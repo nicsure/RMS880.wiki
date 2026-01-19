@@ -8,7 +8,7 @@ The clock can be set in the following ways:
 
 - **GPS**  
   If GPS is enabled, a successful GPS lock will automatically set the clock.  
-  See `Radio > Operating Modes → GPS`
+  See [Radio > Operating Modes → GPS](https://github.com/nicsure/RMS880/wiki/GPS-Mode)
 
 - **FM Broadcast (RDS)**  
   When in Tuner mode, tuning to an FM broadcast station that supports **RDS** will automatically set the clock.  
