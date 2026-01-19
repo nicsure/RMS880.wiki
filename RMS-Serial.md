@@ -4,7 +4,7 @@ Communication between the **RMS** and the radio occurs over a **serial programmi
 Although the RT-880 includes a USB-C port, a standard USB-C to USB-A cable **only supports battery charging** and **cannot be used for data communication**.
 
 A **USB cable specifically designed for the RT-880** is required. These are available from Radtel and various online marketplaces.  
-Search for: [RT-880 Programming Cable](https://www.google.com/search?q=rt880+programming+cable).
+Search for: [RT-880 Programming Cable](https://www.google.com/search?q=rt-880+programming+cable).
 
 It is recommended to use cables with **quality chipsets**, such as **CH340**.  
 Avoid cheaper cables using **Prolific** chipsets, as they are often unreliable.
