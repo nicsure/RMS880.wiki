@@ -19,9 +19,3 @@ The following keys have **fixed functionality** and cannot be reassigned:
 - SP-#  
 
 ---
-
-## Codeplug Inclusion
-
-User Key assignments are included when creating or loading a **Codeplug**, allowing key configurations to be backed up, shared, or transferred along with other radio settings.
-
-See: `RMS → Codeplug`
