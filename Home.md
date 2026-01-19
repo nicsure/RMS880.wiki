@@ -11,10 +11,10 @@ Any sections that are not clickable have not been written yet. They will be comp
 * [Groups](https://github.com/nicsure/RMS880/wiki/Groups-Tab)
 * [User Keys](https://github.com/nicsure/RMS880/wiki/User-Keys-Tab)
 * [Band Plan](https://github.com/nicsure/RMS880/wiki/Band-Plan-Tab)
-* Scanning
-  - Presets
-  - Exclusions
-  - Smart List
+* [Scanning](https://github.com/nicsure/RMS880/wiki/Scanning-Tab)
+  - [Presets](https://github.com/nicsure/RMS880/wiki/Scanning-Tab#presets-tab)
+  - [Exclusions](https://github.com/nicsure/RMS880/wiki/Scanning-Tab#exclusions-tab)
+  - [Smart List](https://github.com/nicsure/RMS880/wiki/Scanning-Tab#smart-list-tab)
 * [DTMF](https://github.com/nicsure/RMS880/wiki/DTMF-Tab)
 * [GPS/APRS](https://github.com/nicsure/RMS880/wiki/GPS-APRS-Tab)
   - [Waypoints](https://github.com/nicsure/RMS880/wiki/GPS-APRS-Tab#waypoints-tab)
