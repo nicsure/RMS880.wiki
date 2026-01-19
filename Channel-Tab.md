@@ -127,7 +127,7 @@ When **multiple channels** are selected, the `%` symbol may be used for automati
   → Starts numbering at 15 instead of 1
 
 See:
-- `RMS → UI`
+- [RMS → UI](https://github.com/nicsure/RMS880/wiki/UI-Tab)
 - [Main Menu → CMS → Channel Name](https://github.com/nicsure/RMS880/wiki/CMS-Menu#channel-name)
 
 ---
@@ -189,7 +189,7 @@ Dual-purpose setting:
 - **Tuner channels:** WFM, AM, USB, LSB, CW
 
 See:
-- `RMS → Band Plan`
+- [RMS → Band Plan](https://github.com/nicsure/RMS880/wiki/Band-Plan-Tab)
 
 ---
 
@@ -202,7 +202,7 @@ Dual-purpose setting:
 - **Tuner channels:** 1–6 kHz
 
 See:
-- `RMS → Band Plan`
+- [RMS → Band Plan](https://github.com/nicsure/RMS880/wiki/Band-Plan-Tab)
 
 ---
 
