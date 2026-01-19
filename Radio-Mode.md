@@ -361,5 +361,5 @@ Note: _At least one pre programmed channel must exist to enter Channel Mode._
 
 ## Group Mode
 Default Key: None  
-Switches the active VFO directly into Channel Mode.  
+Switches the active VFO directly into Group Mode.  
 Note: _At least one pre programmed channel must be a member of any group to enter Group Mode._
