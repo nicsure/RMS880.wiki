@@ -11,4 +11,4 @@ See: [Main Menu → CMS → Group Name](https://github.com/nicsure/RMS880/wiki/C
 
 Group name settings are included when creating or loading a **Codeplug**, allowing them to be backed up, shared, or transferred together with other radio configuration data.
 
-See: `RMS → Codeplug`
+See: [RMS → Codeplug](https://github.com/nicsure/RMS880/wiki/Codeplug-Tab)
