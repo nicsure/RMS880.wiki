@@ -150,7 +150,7 @@ When enabled:
 This can significantly increase scan hits over large frequency ranges, but as the list grows, overall scan speed will decrease.
 
 See:
-- `RMS → Scanning → Smart List`
+- [RMS → Scanning → Smart List](https://github.com/nicsure/RMS880/wiki/Scanning-Tab#smart-list-tab)
 - [Radio → Scanning → Smart Scan](https://github.com/nicsure/RMS880/wiki/Scanning#smart-scan)
 
 ---
@@ -197,7 +197,7 @@ Saves the current VFO scan settings as a **scan preset**.
 - The menu’s *Extra Info* field indicates whether a slot is **Free** or **In Use**
 
 See:  
-`RMS → Scanning → Presets`
+[RMS → Scanning → Presets](https://github.com/nicsure/RMS880/wiki/Scanning-Tab#presets-tab)
 
 ---
 
