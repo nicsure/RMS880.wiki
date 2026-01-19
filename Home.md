@@ -25,7 +25,7 @@ Any sections that are not clickable have not been written yet. They will be comp
 * [Calibration](https://github.com/nicsure/RMS880/wiki/Calibration-Tab)
 * [Remote](https://github.com/nicsure/RMS880/wiki/Remote-Tab)
 * [Fonts](https://github.com/nicsure/RMS880/wiki/Fonts-Tab)
-* UI
+* [UI](https://github.com/nicsure/RMS880/wiki/UI-Tab)
 * [Startup](https://github.com/nicsure/RMS880/wiki/Startup-Tab)
 * [Firmware](https://github.com/nicsure/RMS880/wiki/Firmware-Tab)
 * [MacOS & Linux](https://github.com/nicsure/RMS880/wiki/Non-Windows-Users)
