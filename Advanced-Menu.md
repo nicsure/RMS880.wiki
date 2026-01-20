@@ -209,3 +209,6 @@ Defines how the UI behaves when a channel name is too long to fit entirely on th
 - **Examples**
   - A value of **1** causes scrolling for any channel name that does not fully fit on the display.  
   - A value of **3** causes scrolling only when the channel name is **three or more characters** longer than the available space.
+#### See
+- [RMS → UI](https://github.com/nicsure/RMS880/wiki/UI-Tab)
+- [Main Menu → Channel → Channel Name](https://github.com/nicsure/RMS880/wiki/Channel-Menu#channel-name)
