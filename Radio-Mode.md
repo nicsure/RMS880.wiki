@@ -26,6 +26,19 @@ See: [Radio → Channel Groups](https://github.com/nicsure/RMS880/wiki/Channel-G
 
 ---
 
+## Channel Names
+
+When operating in **Channel Mode** or **Group Mode**, the channel’s configured name is displayed on the VFO.  
+Each channel supports a name of up to **30 characters**, however the amount of text that can be shown on screen depends on the selected font and UI layout.
+
+If a channel name exceeds the available display space, the text may be **scrolled horizontally** to allow the full name to be read. Scrolling behavior is configurable and can be adjusted or disabled entirely.
+
+See:
+- [Main Menu → Advanced → Name Scroll](https://github.com/nicsure/RMS880/wiki/Advanced-Menu#name-scroll)
+- [RMS → UI](https://github.com/nicsure/RMS880/wiki/UI-Tab)
+
+---
+
 ## Signal Meter
 
 The signal meter displays the strength of incoming signals. It consists of a graphical bar and a numeric **S-unit** readout, as well as more precise **dBm values** for both the signal level and the signal floor.
