@@ -206,14 +206,12 @@ When active an `S` icon will appear on the display.
 
 **Channel and Group modes only.**
 
-Allows customization of the channel name.
+Allows customization of the channel name. Because the maximum channel length of 30 characters cannot fit in the menu in a single line, the text is split into two lines of 15 characters.
 
 - Maximum name length: **30 characters**
-- On-radio editing limit: **24 characters**
-- Default on-screen visibility: **15 characters**
-- Visibility can be increased by selecting a smaller font in the UI settings
 
 See:
+- [Main Menu → Advanced → Name Scroll](https://github.com/nicsure/RMS880/wiki/Advanced-Menu#name-scroll)
 - [Radio → T9 Text Entry](https://github.com/nicsure/RMS880/wiki/T9-Text-Entry)
 - [RMS → UI](https://github.com/nicsure/RMS880/wiki/UI-Tab)
 - [RMS → Channels](https://github.com/nicsure/RMS880/wiki/Channel-Tab)
