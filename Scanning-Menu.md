@@ -92,7 +92,8 @@ Controls whether the scan exclusion list persists.
   The exclusion list is cleared at the start of each new scan.
 
 See:  
-[Radio → Scanning → Exclusions](https://github.com/nicsure/RMS880/wiki/Scanning#scanning-exclusions)
+- [Radio → Scanning → Exclusions](https://github.com/nicsure/RMS880/wiki/Scanning#scanning-exclusions)
+- [RMS → Scanning → Exclusions Tab](https://github.com/nicsure/RMS880/wiki/Scanning-Tab#exclusions-tab)
 
 ---
 
