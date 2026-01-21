@@ -89,7 +89,8 @@ Some elements, such as **VFO Box** and **User Rects** do require explicit width 
 
 Defines the default foreground and background colors for the element.
 
-- Setting a color to **Alpha** makes it transparent
+- Setting a color to **Alpha** makes it transparent.
+  - Note: Transparency is a bit of a misnomer, it merely means to use the same color as the the VFO's background color.
 - These colors are used when no color function is defined or when the radio state does not match a defined function (for example, inactive VFOs)
 - To change, click the color example box to open a color editing dialog. 
 
