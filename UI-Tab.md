@@ -26,6 +26,8 @@ The colors **RX Idle**, **RX Open**, and **TX** define the state colors for the 
 
 Any UI element whose foreground or background color is set to **VFO State** will automatically use the appropriate color based on the current radio state.
 
+To change a color, click on the example color box to open a color editor dialog.
+
 ---
 
 # Preview
