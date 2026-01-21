@@ -19,6 +19,8 @@ Regardless of the setting configured in
 [Main Menu → APRS → Hear Tones](https://github.com/nicsure/RMS880/wiki/APRS-Menu#hear-tones),  
 **no audible tones** are produced while operating in KISS Mode.
 
+The LCD backlight may be turned off to preserve battery charge by pressing `#`
+
 ---
 
 # Packet Handling
