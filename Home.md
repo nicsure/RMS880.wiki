@@ -39,7 +39,7 @@ Any sections that are not clickable have not been written yet. They will be comp
   - [Scope](https://github.com/nicsure/RMS880/wiki/Spectrum-Scope-Mode)  
   - [GPS](https://github.com/nicsure/RMS880/wiki/GPS-Mode)  
   - [Cross Band Repeater](https://github.com/nicsure/RMS880/wiki/Radio-Mode#xb-repeater)  
-  - [KISS](https://github.com/nicsure/RMS880/wiki/APRS-Menu#kiss-mode)  
+  - [KISS](https://github.com/nicsure/RMS880/wiki/KISS-Mode)  
 ### Main Menu
   - [Channel](https://github.com/nicsure/RMS880/wiki/Channel-Menu)  
   - [CMS](https://github.com/nicsure/RMS880/wiki/CMS-Menu)  
