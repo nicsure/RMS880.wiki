@@ -79,6 +79,7 @@ Ignored frequencies are added automatically when the user presses `#` on the rad
 Selecting a slot allows the frequency to be edited, created, or cleared using the controls on the right.
 
 - Setting a slot’s frequency to **0** disables it and frees the slot for reuse
+- [Main Menu → Scanning → Save Ignores](https://github.com/nicsure/RMS880/wiki/Scanning-Menu#save-ignores) must be set to `On` for this tab to function.
 
 ---
 
