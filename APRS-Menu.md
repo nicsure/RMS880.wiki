@@ -157,6 +157,8 @@ Software-level phase hysteresis for APRS decoding.
 
 ### KISS Mode
 Enables KISS mode (virtual TNC) over the serial interface. Press RED to return to Radio Mode.  
+See:
+- [Operating Modes → KISS](https://github.com/nicsure/RMS880/wiki/KISS-Mode)
 
 ### Persist & Slot Time
 KISS-mode settings:  
