@@ -114,7 +114,6 @@ Sets the battery level displayed in the preview.
 
 The battery element respects the **battery-level color functions** when rendering.
 
----
 
 ### VFO Status
 
