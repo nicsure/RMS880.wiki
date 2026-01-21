@@ -205,7 +205,7 @@ Defines how the UI behaves when a channel name is too long to fit entirely on th
   - **0 (Disabled)**  
   No scrolling occurs. Channel names that exceed the available space are simply truncated.
   - **1–20**  
-  Enables scrolling when the channel name exceeds the available display space by at least the specified number of characters. If the name is shorter than this threshold, scrolling does not occur.
+  Enables scrolling when the channel name exceeds the available display space by at least the specified number of characters. If the name is shorter than this threshold, scrolling does not occur, and the name will just be truncated (if needed).
 - **Examples**
   - A value of **1** causes scrolling for _**any**_ channel name that does not fully fit on the display.  
   - A value of **3** causes scrolling only when the channel name is **three or more characters** longer than the available space.
