@@ -6,7 +6,7 @@ The process of designing or editing the radio’s interface is referred to as **
 
 Several example skins are included in the `extras.zip` file available from the RMS release page.
 
-Skinning is not an easy task. It can be very time consuming, fiddly and tedious so be warned before diving into this rabbit hole.
+Skinning is not an easy task. It can be very time consuming, fiddly and tedious, so be warned before diving into this rabbit hole.
 
 ---
 
