@@ -91,6 +91,7 @@ Defines the default foreground and background colors for the element.
 
 - Setting a color to **Alpha** makes it transparent
 - These colors are used when no color function is defined or when the radio state does not match a defined function (for example, inactive VFOs)
+- To change, click the color example box to open a color editing dialog. 
 
 ### Justification
 
