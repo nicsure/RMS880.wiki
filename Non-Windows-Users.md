@@ -14,6 +14,8 @@ At present, the **ARM64 (Apple Silicon)** builds of the RMS for macOS are **not 
 
 ARM64 builds continue to be compiled and released in the hope that the issue can be identified, either by an experienced user or through future fixes in **Avalonia**, the application framework used by the RMS.
 
+Again, I can't afford to drop £1,000 on a new ARM based Mac to investigate this, so it is what it is I'm afraid.
+
 ---
 
 ## macOS Baud Rate Limitation
