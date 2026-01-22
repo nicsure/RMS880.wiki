@@ -61,7 +61,7 @@ Instructs the HOST to draw a text string.
 | Variable | Null-terminated ASCII text |
 | 1 byte (unsigned) | Additive packet checksum |
 
-* **Fonts**
+* **Fonts**  
   Different font sizes and symbols must be implemented. All fonts are monospaced. They are numbered as follows:
   - 0 : 8x8 ASCII Font
   - 1 : 8x16 ASCII Font
@@ -72,6 +72,7 @@ Instructs the HOST to draw a text string.
   - 6 : 16x16 Symbol Font
     - See table below
 
+### Symbol Font
 | ASCII Code | Symbol |
 |---|---|
 | 32 | Regular Space |
