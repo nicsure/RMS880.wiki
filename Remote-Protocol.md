@@ -2,7 +2,7 @@
 
 Remote Mode uses a **datagram-based packet protocol**. Communication is **unacknowledged** (except for PING), meaning packets are not guaranteed to arrive and are not retried.
 
-The radio's display is `240 x 320` pixels in a portrait orientation.
+The radio's display is 320x240 pixels.
 
 Once Remote Mode is active:
 
@@ -19,9 +19,6 @@ Once Remote Mode is active:
 Begins a remote control session.
 
 **Bytes:** `0xAA, 0x51`
-
-Note: It is advisable to perform a BAUD rate change to a faster speed before starting a remote session.
-- See: `Technical Information → Serial Protocol → Change BAUD`
 
 ## PING (Bidirectional)
 
@@ -55,7 +52,7 @@ Instructs the HOST to draw a text string.
 | Field | Description |
 |---|---|
 | `0x55` | Packet signature |
-| `0x01` | Packet type |
+| `0x02` | Packet type |
 | 1 byte (unsigned) | X coordinate |
 | 2 bytes (unsigned, little-endian) | Y coordinate |
 | 1 byte (unsigned) | Font number * |
@@ -113,7 +110,7 @@ Instructs the HOST to draw a filled rectangle.
 | Field | Description |
 |---|---|
 | `0x55` | Packet signature |
-| `0x02` | Packet type |
+| `0x01` | Packet type |
 | 1 byte (unsigned) | X coordinate |
 | 2 bytes (unsigned, little-endian) | Y coordinate |
 | 1 byte (unsigned) | Rectangle width |
@@ -168,3 +165,9 @@ These single-byte packets simulate keypad and button events on the radio.
 | `0x13` | PTT pressed |
 | `0xFE` | PTT released (explicit) |
 | `0xFF` | Any key released (except PTT) |
+
+---
+
+# Packet Checksums
+
+The last byte of all display packets sent by the radio is a checksum. The checksum is calculated by adding each byte of the packet from 0x55 to the byte just before the checksum byte (including the null terminator on text packets). The sum is an 8-bit additive checksum, so it wraps at 0xFF. The host should calculate this checksum and check it matches the checksum byte sent at the end of the packet.
