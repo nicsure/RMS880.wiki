@@ -131,8 +131,8 @@ Updates the graphical representation of the radio’s status LED.
 
 * LED Status Values
   - `0x00` : LED off (black)
-  - `0x01` : Green LED
-  - `0x02` : Red LED
+  - `0x01` : Red LED
+  - `0x02` : Green LED
   - `0x03` : Green + Red (yellow)
 
 ---
