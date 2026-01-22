@@ -165,5 +165,5 @@ KISS-mode settings:
 
 - **Persist:** Randomized transmission probability, 1–255  
   - **Default:** 128  
-- **Slot Time:** Delay in tenths of a second before retry if `Persist` fails  
-  - **Default:** 10 ds
+- **Slot Time:** Delay in hundredths of a second before retry if `Persist` fails  
+  - **Default:** 10 centiseconds
