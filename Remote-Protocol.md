@@ -139,14 +139,14 @@ Updates the graphical representation of the radio’s status LED.
 
 # Key Input Packets (HOST → RADIO)
 
-These single-byte packets simulate keypad and button events on the radio. The HOST should send pressed packets when the user presses a control and release packets when the user releases the control.
+These single-byte packets simulate keypad and button events on the radio. The HOST should send pressed packets when the user presses a control and release packets when the user releases the control. PTT has its own release event packet (0xFE), every other key shares a release event packet (0xFF)
 
 | Value | Action |
 |---|---|
 | `0x00` | Keypad 1 pressed |
 | `0x01` | Keypad 4 pressed |
 | `0x02` | Keypad 7 pressed |
-| `0x03` | Keypad `*` pressed |
+| `0x03` | `*` pressed |
 | `0x04` | Keypad 2 pressed |
 | `0x05` | Keypad 5 pressed |
 | `0x06` | Keypad 8 pressed |
@@ -163,8 +163,8 @@ These single-byte packets simulate keypad and button events on the radio. The HO
 | `0x11` | Side button S2 pressed |
 | `0x12` | Emergency button pressed |
 | `0x13` | PTT pressed |
-| `0xFE` | PTT released (explicit) |
-| `0xFF` | Any key released (except PTT) |
+| `0xFE` | PTT released |
+| `0xFF` | Any other key released (except PTT) |
 
 ---
 
