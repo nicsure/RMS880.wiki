@@ -2,6 +2,8 @@
 
 Remote Mode uses a **datagram-based packet protocol**. Communication is **unacknowledged** (except for PING), meaning packets are not guaranteed to arrive and are not retried.
 
+The radio's display is `240 x 320` pixels in a portrait orientation.
+
 Once Remote Mode is active:
 
 - The radio **no longer responds** to normal serial commands
