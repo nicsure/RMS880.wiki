@@ -15,8 +15,8 @@ When KISS Mode is active, the radio’s display switches to a simplified layout 
 - _Settings Values_
   - **TX-Delay** in milliseconds
   - **Persist** probability (0-255)
-  - *Slot-Time* delay in milliseconds
-  - *TX Power* level
+  - **Slot-Time** delay in milliseconds
+  - **TX Power** level
 - Debug Messages
 
 ---
