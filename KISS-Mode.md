@@ -35,7 +35,7 @@ Initially these settings inherit radio mode values
 They can later be adjusted by the HOST using KISS commands.
 
 ### TX Power
-The transmit power level can be changed by pressing the `UP` and `DOWN` buttons on the keypad.
+Inherits the power level of the currently active VFO when KISS mode starts. The level can be changed by pressing the `UP` and `DOWN` buttons on the keypad.
 
 ### Backlight
 The LCD backlight may be turned off to preserve battery charge by pressing `#`
@@ -54,8 +54,6 @@ Regardless of the setting configured in
 
 - Incoming **AX.25 packets** received on the working frequency are decoded by the radio and forwarded to the host system using standard **KISS encoding**
 - The host system may send **KISS-encoded AX.25 packets** to the radio, which are then transmitted on the working frequency
-
-The **transmit power level** used in KISS Mode is inherited from the VFO’s [TX Power](https://github.com/nicsure/RMS880/wiki/Channel-Menu#tx-power) setting at the moment KISS Mode is entered.
 
 ---
 
