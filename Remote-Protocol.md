@@ -172,10 +172,10 @@ These single-byte packets simulate keypad and button events on the radio. The HO
 
 # Packet Checksums
 
-The last byte of all display packets sent by the radio is a checksum. The checksum is calculated by adding each byte of the packet from 0x55 to the byte just before the checksum byte. The sum is an 8-bit additive checksum, so it wraps at 0xFF. The host should calculate this checksum and check it matches the checksum byte sent at the end of the packet.
+The last byte of all display packets sent by the radio is a checksum. The checksum is calculated by adding every byte of the packet other than the checksum byte itself. The sum is an 8-bit additive checksum, so it wraps at 0xFF. The host should calculate this checksum and check it matches the checksum byte sent at the end of the packet.
 
 ### **For Example:**  
-Here's a Text Packet that draws the `Battery Charging` icon.
+Here's the Text Packet that draws the `Battery Charging` icon.
 
 | Field | Description |
 |---|---|
