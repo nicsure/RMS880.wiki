@@ -59,4 +59,5 @@ Regardless of the setting configured in
 
 # Exiting KISS Mode
 
-To exit KISS Mode and return to normal radio operation, press the **RED** key on the radio.
+To exit KISS Mode and return to normal radio operation, press the **RED** key on the radio.  
+THe HOST may also terminate KISS mode by sending the _"Exit"_ KISS command.
