@@ -171,3 +171,22 @@ These single-byte packets simulate keypad and button events on the radio.
 # Packet Checksums
 
 The last byte of all display packets sent by the radio is a checksum. The checksum is calculated by adding each byte of the packet from 0x55 to the byte just before the checksum byte (including the null terminator on text packets). The sum is an 8-bit additive checksum, so it wraps at 0xFF. The host should calculate this checksum and check it matches the checksum byte sent at the end of the packet.
+
+For Example:  
+Here's a Text Packet that draws the `Battery Charging` icon.
+
+| Field | Description |
+|---|---|
+| `0x55` | Packet signature = 85 |
+| `0x02` | Packet type = 2 |
+| `0xB7`| X coordinate = 183 |
+| `0x27` `0x00` | Y coordinate = 39, 0 |
+| `0x06` | Font number = 6 |
+| `0x00` `0x00` | Background color black = 0, 0 |
+| `0x1F` `0x00` | Foreground color blue = 31, 0 |
+| `0x34` `0x00` | Charging icon  = 52, 0 |
+| `0x8E` | checksum = 142 |
+
+If we manually check this, add them all together
+0x55 + 0x02 + 0xB7 + 0x27 + 0x06 + 0x1F + 0x34 = 0x18E
+0x18E % 0x100 = 0x8E : CORRECT
