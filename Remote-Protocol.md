@@ -18,7 +18,8 @@ Begins a remote control session.
 
 **Bytes:** `0xAA, 0x51`
 
-
+Note: It is advisable to perform a BAUD rate change to a faster speed before starting a remote session.
+- See: `Technical Information → Serial Protocol → Change BAUD`
 
 ## PING (Bidirectional)
 
