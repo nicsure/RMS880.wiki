@@ -140,6 +140,26 @@ Updates the graphical representation of the radio’s status LED.
 
 ---
 
+# Keypad
+
+Implementations should provide controls to mirror the radio's physical keypad. Ideally these controls should be arranged in a similar way to the radio itself.
+
+| Side Buttons | 1st Column | 2nd Column | 3rd Column |
+|---|---|---|---|
+| PTT | Emerg | Up | |
+| PTT | Green | Down | Red |
+| PTT |  |  |  |
+| S1 | 1 | 2 | 3 |
+| S1 | 4 | 5 | 6 |
+| S2 | 7 | 8 | 9 |
+| S2 | `*` | 0 | `#` |
+
+Note that PTT spans three rows and S1,S2 span two rows.
+
+Communicating key press and release events is detailed below.
+
+---
+
 # Key Input Packets (HOST → RADIO)
 
 These single-byte packets simulate keypad and button events on the radio. The HOST should send pressed packets when the user presses a control and release packets when the user releases the control. PTT has its own release event packet (0xFE), every other key shares a release event packet (0xFF)
