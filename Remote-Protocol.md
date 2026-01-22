@@ -139,26 +139,26 @@ Updates the graphical representation of the radio’s status LED.
 
 # Key Input Packets (HOST → RADIO)
 
-These single-byte packets simulate keypad and button events on the radio.
+These single-byte packets simulate keypad and button events on the radio. The HOST should send pressed packets when the user presses a control and release packets when the user releases the control.
 
 | Value | Action |
 |---|---|
-| `0x00` | Keypad 0 pressed |
-| `0x01` | Keypad 1 pressed |
-| `0x02` | Keypad 2 pressed |
-| `0x03` | Keypad 3 pressed |
-| `0x04` | Keypad 4 pressed |
+| `0x00` | Keypad 1 pressed |
+| `0x01` | Keypad 4 pressed |
+| `0x02` | Keypad 7 pressed |
+| `0x03` | Keypad `*` pressed |
+| `0x04` | Keypad 2 pressed |
 | `0x05` | Keypad 5 pressed |
-| `0x06` | Keypad 6 pressed |
-| `0x07` | Keypad 7 pressed |
-| `0x08` | Keypad 8 pressed |
-| `0x09` | Keypad 9 pressed |
-| `0x0A` | GREEN pressed |
-| `0x0B` | UP pressed |
-| `0x0C` | DOWN pressed |
-| `0x0D` | RED pressed |
-| `0x0E` | `*` pressed |
-| `0x0F` | `#` pressed |
+| `0x06` | Keypad 8 pressed |
+| `0x07` | Keypad 0 pressed |
+| `0x08` | Keypad 3 pressed |
+| `0x09` | Keypad 6 pressed |
+| `0x0A` | Keypad 9 pressed |
+| `0x0B` | `#` pressed |
+| `0x0C` | GREEN pressed |
+| `0x0D` | UP pressed |
+| `0x0E` | DOWN pressed |
+| `0x0F` | RED pressed |
 | `0x10` | Side button S1 pressed |
 | `0x11` | Side button S2 pressed |
 | `0x12` | Emergency button pressed |
