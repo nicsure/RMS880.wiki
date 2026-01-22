@@ -74,32 +74,33 @@ Instructs the HOST to draw a text string.
 
 | ASCII Code | Symbol |
 |---|---|
-| 32 | Padlock |
-| 33 | PTT-ID Icon |
-| 34 | VOX Icon |
-| 35 | Scanning Icon |
-| 36 | Pause Icon |
-| 37 | UP Chevron |
-| 38 | Key Icon |
-| 39 | Circular Arrow |
-| 40 | UP Arrow |
-| 41 | DOWN Arrow |
-| 42 | LEFT Arrow |
-| 43 | RIGHT Arrow |
-| 44 | Minus Symbol ( - ) |
-| 45 | Plus Symbol ( + ) |
-| 46 | Warning Triangle |
-| 47 | Cross Band Repeater Icon (XB) |
-| 48 | Crescent Moon |
-| 49 | Rain Cloud |
-| 50 | Music Note |
-| 51 | Charging Icon (Lightning Bolt) |
-| 52 | Filled Circle |
-| 53 | GPS Not Locked Icon |
-| 54 | GPS Locked Icon |
-| 55 | APRS Icon |
-| 56 | APRS Icon With Beacon |
-| 57 | Mute Icon |
+| 32 | Regular Space |
+| 33 | Padlock |
+| 34 | PTT-ID Icon |
+| 35 | VOX Icon |
+| 36 | Scanning Icon |
+| 37 | Pause Icon |
+| 38 | UP Chevron |
+| 39 | Key Icon |
+| 40 | Circular Arrow |
+| 41 | UP Arrow |
+| 42 | DOWN Arrow |
+| 43 | LEFT Arrow |
+| 44 | RIGHT Arrow |
+| 45 | Minus Symbol ( - ) |
+| 46 | Plus Symbol ( + ) |
+| 47 | Warning Triangle |
+| 48 | Cross Band Repeater Icon (XB) |
+| 49 | Crescent Moon |
+| 50 | Rain Cloud |
+| 51 | Music Note |
+| 52 | Charging Icon (Lightning Bolt) |
+| 53 | Filled Circle |
+| 54 | GPS Not Locked Icon |
+| 55 | GPS Locked Icon |
+| 56 | APRS Icon |
+| 57 | APRS Icon With Beacon |
+| 58 | Mute Icon |
 
 
 
@@ -172,7 +173,7 @@ These single-byte packets simulate keypad and button events on the radio. The HO
 
 The last byte of all display packets sent by the radio is a checksum. The checksum is calculated by adding each byte of the packet from 0x55 to the byte just before the checksum byte. The sum is an 8-bit additive checksum, so it wraps at 0xFF. The host should calculate this checksum and check it matches the checksum byte sent at the end of the packet.
 
-For Example:  
+### **For Example:**  
 Here's a Text Packet that draws the `Battery Charging` icon.
 
 | Field | Description |
