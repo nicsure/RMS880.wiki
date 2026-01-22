@@ -192,3 +192,5 @@ Here's the Text Packet that draws the `Battery Charging` icon.
 If we manually check this, add them all together  
 0x55 + 0x02 + 0xB7 + 0x27 + 0x06 + 0x1F + 0x34 = 0x18E  
 0x18E % 0x100 = 0x8E : CORRECT
+
+Implementations of this protocol should use the above sample packet data to test the checksum functionality is correct.
