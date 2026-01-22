@@ -56,10 +56,52 @@ Instructs the HOST to draw a text string.
 | `0x01` | Packet type |
 | 1 byte (unsigned) | X coordinate |
 | 2 bytes (unsigned, little-endian) | Y coordinate |
+| 1 byte (unsigned) | Font number * |
 | 2 bytes (unsigned, little-endian) | Background color (RGB565) |
 | 2 bytes (unsigned, little-endian) | Foreground color (RGB565) |
 | Variable | Null-terminated ASCII text |
 | 1 byte (unsigned) | Additive packet checksum |
+
+* **Fonts**
+  Different font sizes and symbols must be implemented. All fonts are monospaced. They are numbered as follows:
+  - 0 : 8x8 ASCII Font
+  - 1 : 8x16 ASCII Font
+  - 2 : 16x16 ASCII Font
+  - 3 : 16x24 ASCII Font
+  - 4 : 24x24 ASCII Font
+  - 5 : 24x32 ASCII Font
+  - 6 : 16x16 Symbol Font
+    - See table below
+
+| ASCII Code | Symbol |
+|---|---|
+| 32 | Padlock |
+| 33 | PTT-ID Icon |
+| 34 | VOX Icon |
+| 35 | Scanning Icon |
+| 36 | Pause Icon |
+| 37 | UP Chevron |
+| 38 | Key Icon |
+| 39 | Circular Arrow |
+| 40 | UP Arrow |
+| 41 | DOWN Arrow |
+| 42 | LEFT Arrow |
+| 43 | RIGHT Arrow |
+| 44 | Minus Symbol ( - ) |
+| 45 | Plus Symbol ( + ) |
+| 46 | Warning Triangle |
+| 47 | Cross Band Repeater Icon (XB) |
+| 48 | Crescent Moon |
+| 49 | Rain Cloud |
+| 50 | Music Note |
+| 51 | Charging Icon (Lightning Bolt) |
+| 52 | Filled Circle |
+| 53 | GPS Not Locked Icon |
+| 54 | GPS Locked Icon |
+| 55 | APRS Icon |
+| 56 | APRS Icon With Beacon |
+| 57 | Mute Icon |
+
 
 
 ## RECT Packet
