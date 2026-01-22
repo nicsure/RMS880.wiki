@@ -61,3 +61,10 @@ Regardless of the setting configured in
 
 To exit KISS Mode and return to normal radio operation, press the **RED** key on the radio.  
 THe HOST may also terminate KISS mode by sending the _"Exit"_ KISS command.
+
+---
+
+# More Information
+
+For a technical description of the KISS protocol see the `PDF` link below  
+[Kiss-TNC PDF](https://nicsure.github.io/RMS880/kiss-tnc.pdf)
