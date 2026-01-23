@@ -198,7 +198,7 @@ Requests the contents of the radio’s **Smart Scan frequency memory**.
 Starts a Remote Mode session. A baud-rate change is typically performed before issuing this command.  
 This command is **not acknowledged**.
 
-See: `Technical Data → Remote Protocol`
+See: [Technical Data → Remote Protocol](https://github.com/nicsure/RMS880/wiki/Remote-Protocol)
 
 ### Host → Radio
 
