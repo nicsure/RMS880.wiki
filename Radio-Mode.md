@@ -376,3 +376,18 @@ Note: _At least one pre programmed channel must exist to enter Channel Mode._
 Default Key: None  
 Switches the active VFO directly into Group Mode.  
 Note: _At least one pre programmed channel must be a member of any group to enter Group Mode._
+
+## KISS Mode
+Default Key: None
+Switches the radio into KISS mode.
+See: [Operating Modes → KISS](https://github.com/nicsure/RMS880/wiki/KISS-Mode)
+
+## Scan MGroups (Multiple Group Scan)
+Default Key: None  
+Starts a **Group Mode scan** that can operate across multiple groups simultaneously. Unlike the standard group scan, which scans only a single group, this function allows you to scan **up to four groups at once**.  
+When started, you will be prompted to enter up to **four group letters (A–Z)**. The scanner will then cycle through each selected group in turn.  
+This feature is useful for monitoring several related channel groups without needing to merge them into a single group.
+- Notes
+  - Channels may belong to **more than one group**.
+  - If the selected groups share common channels, those channels will be scanned **more frequently**, as they appear in multiple group cycles.
+
