@@ -79,9 +79,9 @@ Used when a scan is initiated in **Group Mode** (default: `LP-3`).
 ## Multi Group Scanning
 
 Started by the User Key function [Radio → Scan MGroups](https://github.com/nicsure/RMS880/wiki/Radio-Mode#scan-mgroups-multiple-group-scan).  
-The scan toggles between up to four groups entered by the user.  
-The `*` and `0` keys used to change groups during a group scan do not function in multi group scan.  
-When stopping a scan, the VFO will switch to channel mode. This is because you may not stop the scan on the right group for the [Scan Return](https://github.com/nicsure/RMS880/wiki/Scanning-Menu#scan-return) channel.
+- The scan toggles between up to four groups entered by the user.  
+- The `*` and `0` keys used to change groups during a group scan do not function in multi group scan.  
+- When stopping a scan, the VFO will switch to channel mode. This is because you may not stop the scan on the right group for the [Scan Return](https://github.com/nicsure/RMS880/wiki/Scanning-Menu#scan-return) channel.
 
 ---
 
