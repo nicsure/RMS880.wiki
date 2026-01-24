@@ -378,9 +378,10 @@ Switches the active VFO directly into Group Mode.
 Note: _At least one pre programmed channel must be a member of any group to enter Group Mode._
 
 ## KISS Mode
-Default Key: None
-Switches the radio into KISS mode.
-See: [Operating Modes → KISS](https://github.com/nicsure/RMS880/wiki/KISS-Mode)
+Default Key: None  
+Switches the radio into KISS mode.  
+See:
+- [Operating Modes → KISS](https://github.com/nicsure/RMS880/wiki/KISS-Mode)
 
 ## Scan MGroups (Multiple Group Scan)
 Default Key: None  
