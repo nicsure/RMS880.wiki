@@ -84,7 +84,6 @@ Started by the User Key function `Scan MGroups`.
 - When stopping a scan, the VFO will switch to channel mode. This is because you might not stop the scan on the right group for the channel `Scan Return` will set.
 
 See:
-- [Radio → T9 Text Entry](https://github.com/nicsure/RMS880/wiki/T9-Text-Entry)
 - [Radio → Scan MGroups](https://github.com/nicsure/RMS880/wiki/Radio-Mode#scan-mgroups-multiple-group-scan)
 - [Main Menu → Scanning → Scan Return](https://github.com/nicsure/RMS880/wiki/Scanning-Menu#scan-return)
 
