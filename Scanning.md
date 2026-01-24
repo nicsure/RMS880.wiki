@@ -115,6 +115,7 @@ While a scan is running the following keys perform scanning-specific functions.
 - The radio uses a **mechanical relay** to switch in the **HF band (<70 MHz)**.  
 - Rapid switching between HF and non-HF channels during a scan can **stress the relay**.  
 - To protect the relay, **Channel and Group Mode scans will only scan channels that match the band of the VFO** when the scan is started.
+- When group scanning, you cannot switch to a group that only contains channels that are in the other band.
 
 ---
 
