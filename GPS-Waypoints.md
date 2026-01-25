@@ -80,6 +80,11 @@ Flips the longitude sign between positive and negative
 
 ### LP-RED — Spoof GPS
 
-Sets the selected waypoint as the **spoofed GPS location**.
-
+Sets the selected waypoint as the **spoofed GPS location**.  
 [Main Menu → GPS → Enabled](https://github.com/nicsure/RMS880/wiki/GPS-Menu#enabled) must be set to `Off` for this function to operate.
+
+The spoofed location will remain set until:
+- GPS is re-enabled
+- Another location is spoofed
+- The radio is powered off.
+
