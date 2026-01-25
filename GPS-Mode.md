@@ -152,9 +152,14 @@ See:
 
 ### LP-3 — MHL Position
 
-Opens a text input field to enter a Maidenhead Locator string to be used as a **spoofed GPS position**.
+Opens a text input field to enter a Maidenhead Locator string to be used as a **spoofed GPS position**.  
 
 [Main Menu → GPS → Enabled](https://github.com/nicsure/RMS880/wiki/GPS-Menu#enabled) must be set to `Off` for this function to work.
+
+The spoofed location will remain set until:
+- GPS is re-enabled
+- Another location is spoofed
+- The radio is powered off.
 
 See: [Radio → T9 Text Entry](https://github.com/nicsure/RMS880/wiki/T9-Text-Entry)
 
