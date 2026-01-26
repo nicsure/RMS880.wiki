@@ -153,3 +153,15 @@ Defines which events will wake the LCD when it has timed out.
 | All         | Wake on all events                                          |
 
 **Default:** All
+
+---
+
+## S-Meter Perm
+
+- **Values:** `On`, `Off`  
+- **Default:** `Off`
+
+When set to `On`, the signal meter is displayed **permanently**, rather than only appearing when the squelch is open.
+
+Because the dBm readout shares the same screen position as the clock, enabling this option **disables the clock display** on the main radio screen. The clock is not lost, however—it will still be shown whenever the **Main Menu** is opened.
+
