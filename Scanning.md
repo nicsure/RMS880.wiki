@@ -58,6 +58,21 @@ Smart scan is not recommended to be used with [Monitor Time](https://github.com/
 - Results in **more hits** but can **slow overall scan speed** as memory builds.  
 - See: [Main Menu → Scanning → Smart Scan](https://github.com/nicsure/RMS880/wiki/Scanning-Menu#smart-scan)
 
+
+## Why does the frequency mode scan start lower than the start frequency I configured?
+
+When performing a **frequency (VFO) mode scan** with **Ultra Scan** enabled, the scanner must first establish a reliable **noise floor** so it can correctly identify potential signals.
+
+Ultra Scan does this by maintaining a **rolling minimum** of the noise levels from the **last 16 scanned frequencies**. This keeps the noise floor local and relevant to the part of the spectrum currently being scanned, which greatly improves detection accuracy and speed.
+
+However, this approach has a small side effect:  
+at the very beginning of a scan, the noise floor has not yet been fully initialized or localized. The first 16 frequencies would otherwise be evaluated using incomplete or inaccurate noise data.
+
+To avoid this, the scanner automatically **shifts the effective start frequency downward by 16 steps**. This gives Ultra Scan enough data to establish a proper noise baseline *before* reaching your configured start frequency.
+
+As a result, the scan appears to begin slightly below the start frequency you set—but by the time it reaches your configured range, the noise floor is fully settled and signal detection is accurate.
+
+
 ---
 
 ## Channel Scanning
