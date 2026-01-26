@@ -70,7 +70,7 @@ at the very beginning of a scan, the noise floor has not yet been fully initiali
 
 To avoid this, the scanner automatically **shifts the effective start frequency downward by 16 steps**. This gives Ultra Scan enough data to establish a proper noise baseline *before* reaching your configured start frequency.
 
-As a result, the scan appears to begin slightly below the start frequency you set—but by the time it reaches your configured range, the noise floor is fully settled and signal detection is accurate.
+As a result, the scan appears to begin slightly below the start frequency you set, but by the time it reaches your configured range, the noise floor is fully settled and signal detection is accurate.
 
 
 ---
