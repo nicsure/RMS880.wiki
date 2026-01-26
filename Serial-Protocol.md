@@ -143,7 +143,7 @@ These commands allow the host to access the radio’s flash storage. Sequential 
 
 ## Finalize Write
 
-Commits all previously written data to flash storage.
+Commits all previously written data to flash storage. This should be called after you've sent all write packets for the operation.
 
 ### Host → Radio
 
@@ -158,7 +158,7 @@ The radio acknowledges with the same packet.
 
 ## Reboot Radio
 
-Reboots the radio. Required after writing storage so changes take effect.  
+Reboots the radio. Required after writing storage and finalizing so changes take effect.  
 This command is **not acknowledged**.
 
 ### Host → Radio
