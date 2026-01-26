@@ -163,5 +163,7 @@ Defines which events will wake the LCD when it has timed out.
 
 When set to `On`, the signal meter is displayed **permanently**, rather than only appearing when the squelch is open.
 
-Because the dBm readout shares the same screen position as the clock, enabling this option **disables the clock display** on the main radio screen. The clock is not lost, it will still be shown whenever the **Main Menu** is opened.
+Because the dBm readout shares the same screen position as the clock, enabling this option **disables the clock display** on the main radio screen. The clock is not lost, it will still be shown whenever the **Main Menu** is opened providing the clock display is enabled.
+
+See: [Main Menu → Time → Enabled](https://github.com/nicsure/RMS880/wiki/Time-Menu#enabled)
 
