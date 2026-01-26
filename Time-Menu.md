@@ -69,6 +69,6 @@ Selects how the time is displayed on the screen.
 ## Enabled
 
 Turns the clock display **on or off**.  
-Note: When [Main Menu Display S-Meter Perm](https://github.com/nicsure/RMS880/wiki/Display-Menu#s-meter-perm) is `On` the clock is not shown on the main radio display, instead it is shown under the `Main Menu` when it is open.
+Note: When [Main Menu → Display → S-Meter Perm](https://github.com/nicsure/RMS880/wiki/Display-Menu#s-meter-perm) is `On`, the clock is not shown on the main radio display, instead it is shown under the `Main Menu` when it is open.
 
-- When **Enabled** is off, no time or weekday information is shown on the display.
+- When **Enabled** is `Off`, no time or weekday information is shown on the display or under the `Main Menu`.
