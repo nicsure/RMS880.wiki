@@ -73,7 +73,7 @@ As a result, the scan appears to begin slightly below the start frequency you se
 
 ---
 
-## Channel Scanning
+# Channel Scanning
 
 Used when a scan is initiated in **Channel Mode** (default: `LP-3`).  
 
@@ -81,7 +81,7 @@ Used when a scan is initiated in **Channel Mode** (default: `LP-3`).
 
 ---
 
-## Group Scanning
+# Group Scanning
 
 Used when a scan is initiated in **Group Mode** (default: `LP-3`).  
 
@@ -89,7 +89,7 @@ Used when a scan is initiated in **Group Mode** (default: `LP-3`).
 
 ---
 
-## Multi Group Scanning
+# Multi Group Scanning
 
 Started by the User Key function `Scan MGroups`.  
 - The scan toggles between up to four groups entered by the user.  
@@ -102,7 +102,7 @@ See:
 
 ---
 
-## Scanning Controls
+# Scanning Controls
 
 While a scan is running the following keys perform scanning-specific functions.
 
@@ -116,7 +116,7 @@ While a scan is running the following keys perform scanning-specific functions.
 
 ---
 
-## Scanning Exclusions
+# Scanning Exclusions
 
 - A list of **excluded frequencies** can be maintained to ignore nuisance signals.  
 - The list can be set to:
@@ -127,7 +127,7 @@ While a scan is running the following keys perform scanning-specific functions.
 
 ---
 
-## Scanning Limitations
+# Scanning Limitations
 
 - The radio uses a **mechanical relay** to switch in the **HF band (<70 MHz)**.  
 - Rapid switching between HF and non-HF channels during a scan can **stress the relay**.  
@@ -136,7 +136,7 @@ While a scan is running the following keys perform scanning-specific functions.
 
 ---
 
-## Frequency Counter / Fast Frequency Scan
+# Frequency Counter / Fast Frequency Scan
 
 A special scanning mode designed to find very strong signals over a wide frequency range very quickly.  
 See: [Operating Modes → Radio → Frequency Counter](https://github.com/nicsure/RMS880/wiki/Radio-Mode#frequency-counter)
