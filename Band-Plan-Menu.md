@@ -62,7 +62,7 @@ This value is **not inclusive**.
 Defines a maximum transmit power limit for the selected band.  
 Setting the value to `N/T` disables transmit entirely for that band.
 
-- **Values:** `N/T`, `ZERO`, `VLO`, `LOW`, `MID`, `HIGH`, `VHI`  
+- **Values:** `N/T`, `ZERO`, `VLOW`, `LOW`, `MID`, `HIGH`, `VHI`  
 - **See:** [Main Menu → Channel → TX Power](https://github.com/nicsure/RMS880/wiki/Channel-Menu#tx-power)
 
 ---
