@@ -14,42 +14,39 @@ See: [Main Menu → Scanning](https://github.com/nicsure/RMS880/wiki/Scanning-Me
 
 ---
 
-## VFO Scanning
+# VFO/Frequency Scanning
 
-VFO Scanning is used when a scan is initiated in **Frequency Mode**. The frequencies scanned depend on the function used:
+VFO/Frequency Scanning is used when a scan is initiated in **Frequency Mode**. A continuous range of frequencies is scanned. The frequencies scanned depend on the function used to start the scan:
+- See [Main Menu → User Keys](https://github.com/nicsure/RMS880/wiki/User-Keys-Menu)
 
-- **Scan (Menu)** – Default key: `LP-3`  
-- **Scan (VFO)** – Default key: `LP-4`  
-- **Scan Presets** – Default key: `LP-1`
-
-See [Main Menu → User Keys](https://github.com/nicsure/RMS880/wiki/User-Keys-Menu)
-
-### Scan (Menu)
-
+## Scan (Menu) – Default key: `LP-3` 
 Scans a range of frequencies defined in the **Main Menu**.  
 - [Main Menu → Scanning → VFO Start](https://github.com/nicsure/RMS880/wiki/Scanning-Menu#vfo-start) defines the frequency the scan starts from in MHz.
-- [Main Menu → Scanning → VFO Range](https://github.com/nicsure/RMS880/wiki/Scanning-Menu#vfo-range) defines the range of the scan in MHz. The scan will run up to VFO Start + VFO Range
+- [Main Menu → Scanning → VFO Range](https://github.com/nicsure/RMS880/wiki/Scanning-Menu#vfo-range) defines the range of the scan in MHz. The scan will run up to: VFO Start + VFO Range
 - [Main Menu → Scanning → VFO Step](https://github.com/nicsure/RMS880/wiki/Scanning-Menu#vfo-step) sets in kHz the gap between scanned frequencies.
 - [Main Menu → Scanning → VFO Modul](https://github.com/nicsure/RMS880/wiki/Scanning-Menu#vfo-modulation) sets the modulation mode of the scan, FM, AM or DSB or Automatic for whatever the band plan defines.
 - [Main Menu → Scanning → VFO Bandw](https://github.com/nicsure/RMS880/wiki/Scanning-Menu#vfo-bandwidth) sets the receive bandwidth of the scan, Wide, Narrow or Automatic for whatever the band plan defines.
+  - Note: See [Main Menu → Band Plan](https://github.com/nicsure/RMS880/wiki/Band-Plan-Menu) and [RMS → Band Plan](https://github.com/nicsure/RMS880/wiki/Band-Plan-Tab) for more information on the above automatic settings. 
 
-Note: See [Main Menu → Band Plan](https://github.com/nicsure/RMS880/wiki/Band-Plan-Menu) and [RMS → Band Plan](https://github.com/nicsure/RMS880/wiki/Band-Plan-Tab) for more information on the above automatic settings. 
-
-### Scan (VFO)
+## Scan (VFO) – Default key: `LP-4`  
 
 Uses the **current VFO’s frequency, modulation, bandwidth and step size** instead of the menu-defined scan parameters. The scan range is however still defined by [Main Menu → Scanning → VFO Range](https://github.com/nicsure/RMS880/wiki/Scanning-Menu#vfo-range).
 
-### Scan Presets
+## Scan Presets – Default key: `LP-1`
 
 Scans a **pre-configured frequency range** selected from a menu.  
 - See: [Operating Modes → Radio → Scan Presets](https://github.com/nicsure/RMS880/wiki/Radio-Mode#scan-presets)
 
-### Ultra Scan
+---
+
+## Ultra Scan
 
 An acceleration system for VFO scanning that can **increase scan speed by up to 10×**.  
 - See: [Main Menu → Scanning → Ultra Scan Level](https://github.com/nicsure/RMS880/wiki/Scanning-Menu#ultra-scan-level)
 
-### Smart Scan
+---
+
+## Smart Scan
 
 Remembers previously active frequencies and revisits them periodically.
 
@@ -58,6 +55,7 @@ Smart scan is not recommended to be used with [Monitor Time](https://github.com/
 - Results in **more hits** but can **slow overall scan speed** as memory builds.  
 - See: [Main Menu → Scanning → Smart Scan](https://github.com/nicsure/RMS880/wiki/Scanning-Menu#smart-scan)
 
+---
 
 ## Why does the frequency mode scan start lower than the start frequency I configured?
 
