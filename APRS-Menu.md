@@ -71,7 +71,9 @@ Controls which VFO APRS operates on.
 | VFO-A | APRS operates exclusively on VFO-A* |
 | VFO-B | APRS operates exclusively on VFO-B* |
 | VFO-C | APRS operates exclusively on VFO-C* |
-| 999 | APRS operates transparently on channel 999 |
+| | [Multiwatch](https://github.com/nicsure/RMS880/wiki/VFO-Menu#multiwatch) needs to be enabled for the exclusive VFO modes |
+| 999 | APRS operates transparently on channel 999  |
+| | [Multiwatch](https://github.com/nicsure/RMS880/wiki/VFO-Menu#multiwatch) is NOT required for 999 mode |
 
 \*Except for `Beacon TX` and [TX Controls → Manual APRS Beacon](https://github.com/nicsure/RMS880/wiki/Radio-Mode#side-key-s1--manual-aprs-beacon).  
 
