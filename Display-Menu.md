@@ -21,7 +21,8 @@ Sets the visual appearance of the on-screen battery indicator.
 
 ## Timeout
 
-Defines the period of inactivity (in seconds) before the LCD backlight turns off or dims, depending on the **Dimmed Level** setting.
+Defines the period of inactivity (in seconds) before the LCD backlight turns off or dims, depending on the **Dimmed Level** setting.  
+The keypad backlight also turns off when timed out.
 
 - **Values:** 0 (Disabled) to 999 seconds  
 - **Default:** Disabled
