@@ -63,7 +63,7 @@ AX.25 secondary station identifier for APRS.
 - **Default:** 7 (Human)
 
 ### Enabled
-Controls which VFO APRS operates on.  
+Controls if APRS is enabled or not and how APRS operation behaves.  
 | Value | Description |
 |-------|-------------|
 | Off | APRS disabled |
