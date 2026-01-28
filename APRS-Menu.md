@@ -71,10 +71,14 @@ Controls which VFO APRS operates on.
 | VFO-A | APRS operates exclusively on VFO-A* |
 | VFO-B | APRS operates exclusively on VFO-B* |
 | VFO-C | APRS operates exclusively on VFO-C* |
+| 999 | APRS operates transparently on channel 999 |
 
 \*Except for `Beacon TX` and [TX Controls → Manual APRS Beacon](https://github.com/nicsure/RMS880/wiki/Radio-Mode#side-key-s1--manual-aprs-beacon).  
 
-> Operating APRS on a dedicated VFO is recommended. An APRS icon will appear on the main display when enabled, with a dot in the middle if automatic beacons are configured. If a VFO is assigned to APRS the VFO will also display the same icon. 
+> Operating APRS on a dedicated VFO or 999 is recommended. An APRS icon will appear on the main display when enabled, with a dot in the middle if automatic beacons are configured. If a VFO is assigned to APRS the VFO will also display the same icon.
+
+
+
 
 - **Default:** Off
 
