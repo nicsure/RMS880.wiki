@@ -17,6 +17,10 @@ When **one channel** is selected, all of its settings are displayed in the contr
 
 When **multiple channels** are selected, only settings that are **common to all selected channels** are shown. Any setting that differs between channels will appear blank. Editing a setting will set all selected channels at once.
 
+### Channel 999
+This is a special channel reserved for APRS use. Setup this channel with your APRS operating frequency.  
+See: [Main Menu → APRS → Enabled](https://github.com/nicsure/RMS880/wiki/APRS-Menu#enabled) 
+
 ---
 
 ## CHIRP Import and Export
