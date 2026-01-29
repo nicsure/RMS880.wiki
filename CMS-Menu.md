@@ -1,6 +1,10 @@
 # CMS (Channel Management System) Menu
 
 The Channel Management System (CMS) menu provides tools for creating, deleting, naming, and organizing channels and channel groups.
+### Channel 999
+This can be a special channel reserved for APRS use.  
+This is the channel to configure with your APRS operating frequency.  
+See: [Main Menu → APRS → Enabled](https://github.com/nicsure/RMS880/wiki/APRS-Menu#enabled)
 
 ---
 
