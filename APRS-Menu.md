@@ -84,7 +84,7 @@ Controls if APRS is enabled or not and how APRS operation behaves.
 | Current VFO & No Automatic Beacons | Compass Icon appears in main icon area. No VFO icon |
 | Current VFO & Automatic Beacons | Compass Icon with central dot appears in main icon area. No VFO icon |
 | Specific VFO & No Automatic Beacons | Compass Icon appears in main icon area and on the selected VFO |
-| Specific VFO & No Automatic Beacons | Compass Icon with central dot appears in main icon area and on the selected VFO (without the dot) |
+| Specific VFO & Automatic Beacons | Compass Icon with central dot appears in main icon area and on the selected VFO (without the dot) |
 | Specific VFO | If `Hear Tones` is set to `Off` a Speaker Mute icon will also appear in the selected VFO |
 | 999 & No Automatic Beacons | 999 Icon appears in main icon area |
 | 999 & Automatic Beacons | 999 Icon with outward arrows appears in main icon area |
