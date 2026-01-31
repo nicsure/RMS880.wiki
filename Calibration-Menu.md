@@ -69,9 +69,10 @@ To calibrate:
 
 ## Low Alarm
 
-When enabled, an audible alert will sound **every 60 seconds** if the battery level is below the threshold defined by **Batt Low**, also when PTT is pressed.
-
+When enabled, an audible alert will sound **every 60 seconds** if the battery level is below the threshold defined by **Batt Low**.
 If the battery level falls below **Batt Flat**, the audible alert will sound for **twice the normal duration**, providing a more urgent warning that the battery is critically low.
+
+- This alarm also sounds if PTT is pressed while the battery is in a low state, however the PTT alarm sounds regardless of if this setting is enabled or not.
 
 ---
 
