@@ -44,7 +44,7 @@ This is typically the point where:
 
 To calibrate:
 
-1. Allow the battery to discharge to this low state
+1. Allow the battery to discharge to this flat state
 2. Note the **ADC** value shown in the *Extra Info* field
 3. Set **Batt Flat** to match that ADC value
 
