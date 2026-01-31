@@ -123,6 +123,16 @@ ASCII symbol used in APRS beacons to define station icon. Only standard symbols 
 
 ### Status
 Sets station status encoded in APRS beacons.  
+| Value | Status Message |
+|---|---|
+| 0 | Emergency |
+| 1 | Priority |
+| 2 | Special |
+| 3 | Committed |
+| 4 | Returning | 
+| 5 | In Service |
+| 6 | En Route |
+| 7 | Off Duty |
 - **Range:** 0–7  
 - **Default:** 7 (Off Duty)
 
