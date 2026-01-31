@@ -55,6 +55,22 @@ A **circular arrow** icon is displayed when MultiWatch is active.
 
 **Default value:** `Off`
 
+### Multiwatch Suspension
+Certain conditions will cause Multiwatch to temporarily stop functioning. When suspended, the icon changes to indicate this state.  
+This happens when:
+
+- A user interaction occurs (not PTT) or a signal is received.
+
+  - Multiwatch resumes after the period of time defined in [MW Pause](https://github.com/nicsure/RMS880/wiki/VFO-Menu#mw-pause-multiwatch-pause)
+
+- The radio is placed into transmit mode.
+
+  - Once transmission is over, Multiwatch resumes when:
+
+    - The user presses a key.
+
+    -After 30 seconds of no signal reception.
+
 ---
 
 ## MW Pause (MultiWatch Pause)
