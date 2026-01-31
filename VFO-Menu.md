@@ -69,7 +69,7 @@ This happens when:
 
     - The user presses a key.
 
-    -After 30 seconds of no signal reception.
+    - After 30 seconds of no signal reception.
 
 ---
 
