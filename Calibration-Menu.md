@@ -50,6 +50,31 @@ To calibrate:
 
 ---
 
+## Batt Low
+
+Defines the ADC threshold at which the battery is considered **low**.
+
+This level typically corresponds to the point where:
+
+- The radio can still transmit  
+- However, available battery capacity is nearly exhausted
+
+To calibrate:
+
+1. Allow the battery to discharge until it reaches the desired *low* state.
+2. Note the **ADC value** shown in the **Extra Info** field.
+3. Set **Batt Low** to match that ADC value.
+
+---
+
+## Low Alarm
+
+When enabled, an audible alert will sound **every 60 seconds** if the battery level is below the threshold defined by **Batt Low**, also when PTT is pressed.
+
+If the battery level falls below **Batt Flat**, the audible alert will sound for **twice the normal duration**, providing a more urgent warning that the battery is critically low.
+
+---
+
 ## XTAL 671
 
 Compensates for manufacturing tolerances in the radio’s base crystal oscillator.
