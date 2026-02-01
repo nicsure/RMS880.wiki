@@ -77,5 +77,5 @@ Any sections that are not clickable have not been written yet. They will be comp
 ## Technical Information
 * [Serial Protocol](https://github.com/nicsure/RMS880/wiki/Serial-Protocol)
 * [Remote Protocol](https://github.com/nicsure/RMS880/wiki/Remote-Protocol)
-* Flash Storage Layout
+* [Flash Storage Layout](https://github.com/nicsure/RMS880/wiki/Storage-Layout)
   - Data Structures
