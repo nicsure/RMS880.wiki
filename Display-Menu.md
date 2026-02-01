@@ -40,7 +40,13 @@ When the LCD is turned off, this setting controls whether the radio periodically
 
 ## Heartbeat Style
 
-Selects which LEDs are used for the heartbeat indication.
+Selects which LEDs are used for the heartbeat indication.  
+If set to flash the RX/TX LED, the following behaviour applies
+| Battery Level | LED Colour |
+|---|---|
+| Over 80% | GREEN |
+| Below 80%, Above [Batt Low](https://github.com/nicsure/RMS880/wiki/Calibration-Menu#batt-low) | YELLOW |
+| Below [Batt Low](https://github.com/nicsure/RMS880/wiki/Calibration-Menu#batt-low) | RED |
 
 - **Values:** Keypad LED, RX/TX LEDs, Both  
 - **Default:** Keypad LED
