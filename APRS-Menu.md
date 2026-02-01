@@ -67,7 +67,7 @@ Controls if APRS is enabled or not and how APRS operation behaves.
 | Value | Description |
 |-------|-------------|
 | Off | APRS disabled |
-| Active VFO | APRS uses the current active VFO (mainly for testing) |
+| Active VFO | APRS uses the current active VFO (not recommended for use, mainly for testing, prevents side buttons working) |
 | VFO-A | APRS operates exclusively on VFO-A* |
 | VFO-B | APRS operates exclusively on VFO-B* |
 | VFO-C | APRS operates exclusively on VFO-C* |
