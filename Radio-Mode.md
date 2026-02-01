@@ -397,3 +397,9 @@ This feature is useful for monitoring several related channel groups without nee
 See:
 - [Radio → Scanning → Multi Group Scanning](https://github.com/nicsure/RMS880/wiki/Scanning#multi-group-scanning)
 - [Radio → T9 Text Entry](https://github.com/nicsure/RMS880/wiki/T9-Text-Entry)
+
+## APRS On/Off
+Default Key: None
+Enables and Disables APRS operation with a single toggling function. When re-enabling, the function will restore the same mode that was active when APRS was previously disabled using this function.
+See:
+- [Main Menu → APRS → Enabled](https://github.com/nicsure/RMS880/wiki/APRS-Menu#enabled)
