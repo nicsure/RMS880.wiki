@@ -91,6 +91,7 @@ Controls which VFO remains active after a detected signal from MultiWatch is los
 
 - **Off**  
   The radio returns to the previously active VFO after the delay defined by **MW Pause**.
+    - Note: if any user interaction occurs before this time elapses, the selection will remain on the detected VFO.
 
 **Default value:** `Off`
 
