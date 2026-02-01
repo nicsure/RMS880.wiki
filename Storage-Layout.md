@@ -1,4 +1,4 @@
-# Flash Memory Map
+# Storage Flash Memory Map
 
 | Section Name     | Start Address (Hex) | Size (Hex) |
 |------------------|---------------------|------------|
