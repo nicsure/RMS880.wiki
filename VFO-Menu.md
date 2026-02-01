@@ -147,14 +147,20 @@ When active a `Music Note` icon is shown on the display.
 - **Off** disables the roger beep
 - Values from **1 to 9999** define the beep pattern
 
-The pattern consists of a sequence of short tones:
-- Each digit represents a tone
+The pattern consists of a sequence of short tones (musical notes):
+- Each digit represents a musical note.
+  - 0 - B4
+  - 1 - C5
+  - 2 - D5
+  - ..
+  - 8 - C6
+  - 9 - D6
 - Tones are played in **reverse order**
 
 **Examples:**
-- `1234` → `F E D C`
-- `562` → `D A G`
-- `2` → `D`
+- `1234` → `F5 E5 D5 C5`
+- `582` → `D5 C6 G5`
+- `9` → `D6`
 
 **Default value:** `Off`
 
