@@ -140,6 +140,7 @@ CTCSS generally requires accuracy within **~1 kHz**, and DCS within **~500 Hz**,
 7. Calculate frequency drift:
    - Drift = (Midpoint − Target) × 100,000  
    Example: (450.00035 − 450.00000) × 100,000 = 35
+     - Note: The resulting value may be negative.
 
 8. Calculate XTAL 671 value:
    - (Drift × 671) / Target Frequency  
