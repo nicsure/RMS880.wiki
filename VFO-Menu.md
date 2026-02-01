@@ -46,6 +46,7 @@ Behavior:
 - After the signal ends, the radio either:
   - Remains on the detected VFO, or
   - Returns to the previously active VFO after the time defined by **MW Pause**
+    - Note: if any user interaction occurs before this time elapses, the selection will remain on the detected VFO.
 
 This behaviour is controlled by **MW Keep VFO**.
 
