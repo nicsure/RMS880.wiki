@@ -23,7 +23,7 @@ typedef struct __attribute__((packed))
     u8 txPower; // 21
     u8 reversed; // 22 Bool
     u8 pttID; // 23
-    u16 magic; // 24
+    u16 magic; // 24 - If valid, channel is active, if invalid channel is inactive.
     u8 scrambler; // 26
     u8 reserved[5]; // 27
     char name[CHANNAME_MAX_LENGTH]; // 32
