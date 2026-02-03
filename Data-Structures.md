@@ -2,6 +2,8 @@
 
 ```c
 
+#define CHANNAME_MAX_LENGTH 30
+
 typedef struct __attribute__((packed))
 {
     u32 rxFrequency; // 0
