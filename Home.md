@@ -78,4 +78,4 @@ Any sections that are not clickable have not been written yet. They will be comp
 * [Serial Protocol](https://github.com/nicsure/RMS880/wiki/Serial-Protocol)
 * [Remote Protocol](https://github.com/nicsure/RMS880/wiki/Remote-Protocol)
 * [Flash Storage Layout](https://github.com/nicsure/RMS880/wiki/Storage-Layout)
-  - Data Structures
+  - [Data Structures](https://github.com/nicsure/RMS880/wiki/Data-Structures)
