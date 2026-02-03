@@ -1,3 +1,29 @@
+## `channelInfo` Structure Definition
+
+```c
+
+typedef struct __attribute__((packed))
+{
+    u32 rxFrequency; // 0
+    u32 txFrequency; // 4
+    u32 groups; // 8
+    u16 rxSubtone; // 12
+    u16 txSubtone; // 14
+    s16 clarifier; // 16
+    u8 modulation; // 18
+    u8 bandwidth; // 19
+    u8 busyLock; // 20
+    u8 txPower; // 21
+    u8 reversed; // 22
+    u8 pttID; // 23
+    u16 magic; // 24
+    u8 scrambler; // 26
+    u8 reserved[5]; // 27
+    char name[CHANNAME_MAX_LENGTH]; // 32
+} channelInfo;
+```
+---
+
 ## `settingsInfo` Structure Definition
 
 ```c
