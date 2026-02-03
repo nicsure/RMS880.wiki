@@ -1,3 +1,5 @@
+# All values are little endian
+
 ## `channelInfo` Structure Definition
 
 ```c
