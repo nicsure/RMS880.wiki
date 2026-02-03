@@ -223,3 +223,20 @@ typedef struct __attribute__((packed, aligned(4)))
 
     u16 last;
 } settingsInfo;
+```
+
+## `tunerBandInfo` struct
+
+```c
+typedef struct __attribute__((packed, aligned(4)))
+{
+    u32 freq;
+    u32 step;
+    s16 bfo;
+    u8 mode;
+    struct {
+        u8 bw: 7;
+        u8 plfilt: 1;
+    } bwConfig;
+} tunerBandInfo;
+```
