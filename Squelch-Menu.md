@@ -26,7 +26,7 @@ Controls the primary signal-strength requirement for opening squelch.
 - `0 (Off)`  
   Disables squelch entirely; the speaker remains unmuted at all times.
 - `1`  
-  Special *noise-only* mode. This is the most sensitive setting, but also the most prone to false openings.
+  Special *noise-only* mode. This is the most sensitive setting, but also the most prone to false openings and closings.
 - `2–9`  
   Correspond to S-levels:
   - `2` → Minimum of **S1**
