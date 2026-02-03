@@ -7,16 +7,16 @@
 typedef struct __attribute__((packed))
 {
     u32 rxFrequency; // 0
-    u32 txFrequency; // 4
-    u32 groups; // 8
-    u16 rxSubtone; // 12
-    u16 txSubtone; // 14
+    u32 txFrequency; // 4 - 10Hz units
+    u32 groups; // 8 - each 8 bits represents a group number 1-26 or 0 (slot not filled)
+    u16 rxSubtone; // 12 -- 0.1 Hz units for CTCSS
+    u16 txSubtone; // 14 -- DCS code | 0x8000 ( | 0x4000 as well for inverted codes)
     s16 clarifier; // 16
-    u8 modulation; // 18
-    u8 bandwidth; // 19
-    u8 busyLock; // 20
+    u8 modulation; // 18 - 0 FM, 1 AM, 2 DSB, 3 Auto
+    u8 bandwidth; // 19 - 0 Wide, 1 Narrow
+    u8 busyLock; // 20 Bool
     u8 txPower; // 21
-    u8 reversed; // 22
+    u8 reversed; // 22 Bool
     u8 pttID; // 23
     u16 magic; // 24
     u8 scrambler; // 26
