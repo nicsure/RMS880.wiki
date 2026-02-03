@@ -22,6 +22,10 @@ typedef struct __attribute__((packed))
     char name[CHANNAME_MAX_LENGTH]; // 32
 } channelInfo;
 ```
+
+There are a total of 1002 of these structs stacked in the CHANNEL section of the flash memory. The first three are the VFOs and the rest are the 999 channels.
+
+
 ---
 
 ## `settingsInfo` Structure Definition
