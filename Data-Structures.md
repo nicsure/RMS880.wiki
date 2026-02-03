@@ -1,5 +1,8 @@
 # All values are little endian
 
+# Current Magic Value Is: 0xABC6
+  - Note: Magic values are subject to change, but I try not to do this if I can help it.
+
 ## `channelInfo` Structure Definition
 
 ```c
