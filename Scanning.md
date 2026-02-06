@@ -108,7 +108,8 @@ While a scan is running the following keys perform scanning-specific functions.
 
 | Control | Function |
 |---------|---------|
-| `UP` / `DOWN` | Change scan direction. During monitoring, stops the monitor and continues the scan. |
+| `UP` / `DOWN` | Change scan direction. During monitoring, skips the monitor and continues the scan. |
+| | Note: When skipping, the monitored frequency is **temporarily** ignored. This prevents the same active frequency being immediately detected again. |
 | `#` | Place the current or last detected frequency into the **ignore (exclusion) list**. |
 | `RED` | Stop the scan immediately. |
 | `*` / `0` | Group scan only, change group during scanning (single group scan only) |
