@@ -1,3 +1,15 @@
+# RMS Overview
+
+The **RMS (Radio Management System)** is the companion desktop application for the radio firmware. It provides a powerful and user-friendly way to configure, manage, and back up virtually every aspect of the radio without needing to navigate menus on the device itself.
+
+Using the RMS, you can configure channels, groups, scanning behavior, band plans, APRS/GPS features, power output, UI skins, key mappings, and more. Changes are made on the computer and then written to the radio over a serial connection, making complex configuration tasks faster, clearer, and far less error-prone than performing them directly on the radio.
+
+RMS versions are tightly coupled to firmware versions. Unless explicitly stated otherwise in a release post, users should always download and use the **matching RMS version** that corresponds to the firmware installed on the radio. Mismatched versions may result in missing features or incorrect behaviour.
+
+Download links for the RMS are provided alongside firmware releases and are available for **Microsoft Windows**, **Linux**, and **macOS**.
+
+---
+
 # RMS Operation Overview
 
 The RMS is organized into a series of tabs, with each tab responsible for configuring a specific aspect of radio operation. You can work with each tab independently, adjusting only the settings you are interested in.
