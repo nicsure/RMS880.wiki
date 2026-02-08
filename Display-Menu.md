@@ -31,7 +31,10 @@ The keypad backlight also turns off when timed out.
 
 ## Heartbeat
 
-When the LCD is turned off, this setting controls whether the radio periodically flashes an LED to indicate that it is still powered on.
+When the LCD is turned off, this setting controls whether the radio periodically flashes an LED to indicate that it is still powered on. The LED will flash different colours to indicate battery level:
+- Green - Over 80% charged
+- Yellow - Mid level.
+- Red - Low level.
 
 - **Values:** 0 (Off) to 500 seconds  
 - **Default:** 10 seconds
