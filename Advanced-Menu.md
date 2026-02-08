@@ -228,3 +228,28 @@ See:
 - [Radio → T9 Text Entry](https://github.com/nicsure/RMS880/wiki/T9-Text-Entry)
 
 ---
+
+## Battery Save
+
+To conserve battery power, the radio can periodically place the RF chip into a low-power state and put the main processor to sleep. While asleep, the radio temporarily reduces activity, then wakes up at regular intervals to check squelch status, perform MultiWatch cycles, and respond to user input.
+
+The duration of this low-power sleep interval is controlled by this setting. Longer sleep periods result in improved battery life, but may make the radio feel slightly less responsive when reacting to incoming signals or user interaction.
+
+### Values
+- **0.00** – Disabled  
+- **0.01 to 2.00 seconds** – Increasing power-save aggressiveness  
+- **Default:** Disabled
+
+### Activation Conditions
+
+Battery Save only becomes active when **all** of the following conditions are met:
+
+- The radio is operating in **normal Radio Mode**
+- **Squelch is closed**
+- The **LCD has timed out** and is turned off
+- The radio is **not transmitting**
+
+When any of these conditions change, the radio immediately exits low-power mode and resumes full operation.
+
+See
+- [Main Menu → Display → Timeout](https://github.com/nicsure/RMS880/wiki/Display-Menu#timeout)
