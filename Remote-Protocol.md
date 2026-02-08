@@ -148,13 +148,12 @@ Implementations should provide controls to mirror the radio's physical keypad. I
 |---|---|---|---|
 | PTT | Emerg | Up | |
 | PTT | Green | Down | Red |
-| PTT |  |  |  |
 | S1 | 1 | 2 | 3 |
 | S1 | 4 | 5 | 6 |
 | S2 | 7 | 8 | 9 |
 | S2 | `*` | 0 | `#` |
 
-Note that PTT spans three rows and S1,S2 span two rows.
+Note that PTT, S1 & S2 span two rows.
 
 Communicating key press and release events is detailed below.
 
