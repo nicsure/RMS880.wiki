@@ -170,7 +170,8 @@ Dual-purpose setting:
 
 ### RX Tone / TX Tone
 
-Configures receive and transmit squelch subtones.
+Configures receive and transmit squelch subtones.  
+If RX Tone is set to the custom value `105.0` this enables [NOAA Tone Detection](https://github.com/nicsure/RMS880/wiki/NOAA) for the channel.
 
 - Supports **CTCSS** and **DCS**
 - Standard and non-standard tones may be entered manually
