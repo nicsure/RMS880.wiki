@@ -212,3 +212,19 @@ Defines how the UI behaves when a channel name is too long to fit entirely on th
 #### See
 - [RMS → UI](https://github.com/nicsure/RMS880/wiki/UI-Tab)
 - [Main Menu → Channel → Channel Name](https://github.com/nicsure/RMS880/wiki/Channel-Menu#channel-name)
+
+---
+
+## T9 Advance
+
+Defines the delay, in seconds, after the last key press during **T9 text entry** before the cursor automatically advances to the next character position.
+
+When set to **Disabled**, the cursor will **not** advance automatically and must be moved manually by the user.
+
+- **Values:** 0.0 seconds (Disabled) to 2.0 seconds  
+- **Default:** Disabled
+
+See:
+- [Radio → T9 Text Entry](https://github.com/nicsure/RMS880/wiki/T9-Text-Entry)
+
+---
