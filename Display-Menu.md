@@ -27,6 +27,9 @@ The keypad backlight also turns off when timed out.
 - **Values:** 0 (Disabled) to 999 seconds  
 - **Default:** Disabled
 
+When the LCD is turned off, battery saving features are enabled if configured:
+- [Main Menu → Advanced → Battery Save](https://github.com/nicsure/RMS880/wiki/Advanced-Menu#battery-save)
+
 ---
 
 ## Heartbeat
