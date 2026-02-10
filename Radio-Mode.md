@@ -112,6 +112,7 @@ Functions the same as Channel Mode. If the entered channel is not a member of th
 Selects the previous or next group.
 
 ---
+
 # Transmit Controls
 
 While **PTT** is engaged, additional keys become available to perform transmit-specific functions.
@@ -156,6 +157,7 @@ See:
 
 
 ---
+
 # Key Functions and the Function Menu
 Key Functions are accessed via LP-GREEN, which opens a dedicated menu containing radio-mode–specific functions.  
 Each function in this menu may also be assigned directly to a key press and customized by the user.  
@@ -400,6 +402,6 @@ See:
 
 ## APRS On/Off
 Default Key: None  
-Enables and Disables APRS operation with a single toggling function. When re-enabling, the function will restore the same mode that was active when APRS was previously disabled using this function.  
+Enables and Disables APRS & GPS operation with a single toggling function. When re-enabling, the function will restore the same APRS mode that was active when APRS was previously disabled using this function.  
 See:
 - [Main Menu → APRS → Enabled](https://github.com/nicsure/RMS880/wiki/APRS-Menu#enabled)
