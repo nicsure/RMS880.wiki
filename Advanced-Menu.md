@@ -222,6 +222,7 @@ Defines the delay, in seconds, after the last key press during **T9 text entry**
 When set to **Disabled**, the cursor will **not** advance automatically and must be moved manually by the user.
 
 - **Values:** 0.0 seconds (Disabled) to 2.0 seconds  
+- **Recommended:** 0.75 seconds
 - **Default:** Disabled
 
 See:
