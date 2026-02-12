@@ -94,6 +94,10 @@ Defines the default foreground and background colors for the element.
 - These colors are used when no color function is defined or when the radio state does not match a defined function (for example, inactive VFOs)
 - To change, click the color example box to open a color editing dialog. 
 
+### FG Color Function & BG Color Function
+
+Causes the element's background or foreground color to change based on a particular radio state. Use the pulldown list to select the particular radio state to associate with the element. The colors for each individual state can be edited using the color palette on the left hand side of the tab.
+
 ### Justification
 
 For text-based elements, defines whether the text is **left-justified** or **right-justified**.
