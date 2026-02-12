@@ -267,3 +267,6 @@ This can help reduce power consumption slightly or prevent unwanted light in low
 
 - **Values:** `On`, `Off`  
 - **Default:** `On`
+
+See also:
+- [Main Menu → Display → Timeout](https://github.com/nicsure/RMS880/wiki/Display-Menu#timeout)
