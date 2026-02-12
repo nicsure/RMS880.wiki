@@ -254,3 +254,16 @@ When any of these conditions change, the radio immediately exits low-power mode 
 
 See
 - [Main Menu → Display → Timeout](https://github.com/nicsure/RMS880/wiki/Display-Menu#timeout)
+
+---
+
+## Keypad LED
+
+Controls whether the keypad backlight LED is enabled.
+
+By default, the keypad illuminates in sync with the LCD backlight. When this setting is changed to `Off`, the keypad LED will remain off at all times, regardless of the LCD state.
+
+This can help reduce power consumption slightly or prevent unwanted light in low-visibility environments.
+
+- **Values:** `On`, `Off`  
+- **Default:** `On`
