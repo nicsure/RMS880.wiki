@@ -234,7 +234,7 @@ See:
 
 To conserve battery power, the radio can periodically place the RF chip into a low-power state and put the main processor to sleep. While asleep, the radio temporarily reduces activity, then wakes up at regular intervals to check squelch status, perform MultiWatch cycles, and respond to user input.
 
-The duration of this low-power sleep interval is controlled by this setting. Longer sleep periods result in improved battery life, but may make the radio feel slightly less responsive when reacting to incoming signals or user interaction.
+The duration of this low-power sleep interval is controlled by this setting. Longer sleep periods result in improved battery life, but may make the radio feel less responsive when reacting to incoming signals or user interaction.
 
 ### Values
 - **0.00** – Disabled  
