@@ -329,6 +329,7 @@ Displays a list of received APRS beacons.
 * Use UP/DOWN to browse
 * Press RED to exit
 * Press GREEN to set the beacon location as the current GPS navigation target.
+
 See: [Radio → APRS](https://github.com/nicsure/RMS880/wiki/APRS-Menu)
 
 ## Weather
