@@ -72,3 +72,6 @@ To restore a previously saved flash image:
 
 You may now flash the **stock firmware** back onto the radio (see *Firmware Flashing* above).  
 Once complete, the radio will be fully restored to its factory state.
+
+If you did not take a backup image, you can download ones that I have taken from new radios here:
+- [Flash Backup Images](https://www.patreon.com/posts/141763099?collection=1727030)
