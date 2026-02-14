@@ -129,6 +129,9 @@ When set on `Clone` in addition to displaying the detected tone, the active VFO 
 *Vales:* `Off`, `On`, `Clone`  
 **Default value:** `Off`
 
+See:
+- [Main Menu → Channel → TX Subtones](https://github.com/nicsure/RMS880/wiki/Channel-Menu#tx-ctcss)
+
 ---
 
 ## Key Frequency
