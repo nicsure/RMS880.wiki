@@ -124,7 +124,9 @@ Defines how long, in seconds, a VOX-triggered transmission continues after the u
 ## Tone Monitor
 
 When enabled, any received signal containing a **CTCSS tone or DCS code** will display the detected tone/code on the screen.
+When set on `Clone` in addition to displaying the detected tone, the active VFO will automatically set its TX Tone to match.
 
+*Vales:* `Off`, `On`, `Clone`  
 **Default value:** `Off`
 
 ---
