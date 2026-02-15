@@ -126,6 +126,8 @@ Defines how long, in seconds, a VOX-triggered transmission continues after the u
 When enabled, any received signal containing a **CTCSS tone or DCS code** will display the detected tone/code on the screen.
 When set on `Clone` in addition to displaying the detected tone, the active VFO will automatically set its TX Tone to match.
 
+Please use `Clone` sparingly as it will overwrite your TX subtone settings for whatever channel you're tuned to. You'll be scratching your head as to why all your channels have different CTCSS/DCS settings from what you originally programmed.
+
 *Vales:* `Off`, `On`, `Clone`  
 **Default value:** `Off`
 
