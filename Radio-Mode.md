@@ -261,7 +261,7 @@ A crescent moon icon is displayed in Night mode.
 ## Frequency Counter
 Default Key: LP-7  
 Also known as a Fast Frequency Scanner on other radios. Rapidly scans for strong signals and locks onto them quickly. The scan is limited to the band (HF or non-HF) on which it is initiated.  
-Use in combination with [Main Menu → VFO → Tone Monitor](https://github.com/nicsure/RMS880/wiki/VFO-Menu#tone-monitor) to also detect CTCSS and DCS tones.
+[Main Menu → VFO → Tone Monitor](https://github.com/nicsure/RMS880/wiki/VFO-Menu#tone-monitor) will be temporarily set to 'Clone' if it not already set.
 
 This function may only be started in `Frequency Mode`  
 See: [Radio → VFO Modes](https://github.com/nicsure/RMS880/wiki/Radio-Mode#vfo-modes)
