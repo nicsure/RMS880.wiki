@@ -133,6 +133,7 @@ Please use `Clone` sparingly as it will overwrite your TX subtone settings for w
 
 See:
 - [Main Menu → Channel → TX Subtones](https://github.com/nicsure/RMS880/wiki/Channel-Menu#tx-ctcss)
+- [Main Menu → Advanced → Tone Monitor Time](https://github.com/nicsure/RMS880/wiki/Advanced-Menu#tone-monitor-time)
 
 ---
 
