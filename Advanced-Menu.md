@@ -71,8 +71,6 @@ When enabled, this setting disables the chip’s AGC in AM mode and replaces it 
 
 The radio chip used in the RT-880 is the Beken BK4819. This chip is only capable of FM transmission.
 
-Despite this being common knowledge, I find myself having to explain this regularly and after the 1,000th time it starts to get tedious; so I'm including this information here.
-
 The radio attempts a very crude AM transmission emulation using frequency offset and over-modulated FM. While intelligible to a receiving station, audio quality is poor and adjacent-channel interference is likely.
 
 This feature is **not recommended** for practical operation.
