@@ -115,38 +115,41 @@ CTCSS generally requires accuracy within **~1 kHz**, and DCS within **~500 Hz**,
 ---
 
 ### Step-by-Step Calibration
-1. Acquire a trusted signal source, this can be from another radio, a signal generator or a broadcast source such as a repeater. This signal source must be sending a valid CTCSS or DCS.
 
-2. Configure the VFO:
+1. Ensure [Main Menu → Advanced → Hunt STones](https://github.com/nicsure/RMS880/wiki/Advanced-Menu#hunt-stones) is turned off.
+
+2. Acquire a trusted signal source, this can be from another radio, a signal generator or a broadcast source such as a repeater. This signal source must be sending a valid CTCSS or DCS.
+
+3. Configure the VFO:
    - Set **RX CTCSS** or **RX DCS** to match the test signal
    - Set [Main Menu → VFO → Step](https://github.com/nicsure/RMS880/wiki/VFO-Menu#step) to **0.01 kHz**
    - Tune to the target frequency  
      Example: **450.00000 MHz**
 
-3. Using `UP/DOWN`, adjust the frequency until squelch opens reliably.
+4. Using `UP/DOWN`, adjust the frequency until squelch opens reliably.
 
-4. Find the **lower limit**:
+5. Find the **lower limit**:
    - Step **down** until squelch no longer opens  
    Example: `450.00020 MHz`
 
-5. Find the **upper limit**:
+6. Find the **upper limit**:
    - Step **up** until squelch no longer opens  
    Example: `450.00050 MHz`
 
-6. Calculate the midpoint frequency:
+7. Calculate the midpoint frequency:
    - (Lower + Upper) / 2  
    Example: (450.00020 + 450.00050) / 2 = 450.00035 MHz
 
-7. Calculate frequency drift:
+8. Calculate frequency drift:
    - Drift = (Midpoint − Target) × 100,000  
    Example: (450.00035 − 450.00000) × 100,000 = 35
      - Note: The resulting value may be negative.
 
-8. Calculate XTAL 671 value:
+9. Calculate XTAL 671 value:
    - (Drift × 671) / Target Frequency  
    Example: (35 × 671) / 450 = 52.19 → 52
 
-9. Set **XTAL 671** to **52**
+10. Set **XTAL 671** to **52**
 
 ---
 
