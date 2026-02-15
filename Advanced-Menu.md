@@ -270,3 +270,16 @@ This can help reduce power consumption slightly or prevent unwanted light in low
 
 See also:
 - [Main Menu → Display → Timeout](https://github.com/nicsure/RMS880/wiki/Display-Menu#timeout)
+
+---
+
+## Hunt STones
+
+Enables a more aggressive AFC (Automatic Frequency Control) system to help recover and correctly decode incoming **CTCSS tones** and **DCS codes** when the radio is slightly off frequency.
+
+This enhanced AFC operates at the firmware level and can compensate for noticeable frequency error, improving tone decoding reliability, particularly on radios that have not been fully calibrated or when receiving slightly off-frequency transmitters.
+
+Because this AFC system actively adjusts reception to “hunt” for the correct center frequency, it may very briefly make the radio feel slightly less responsive while it locks in. In practice, this effect is rarely noticeable and typically only occurs momentarily while the frequency correction is being established.
+
+- **Values:** `On`, `Off`  
+- **Default:** `On`
