@@ -53,6 +53,9 @@ Sets the **CTCSS tone** used during transmission (commonly for repeater access).
 
 When enabled, a **`CT`** indicator appears on the VFO display.
 
+See:
+- [Main Menu → VFO → Tone Monitor](https://github.com/nicsure/RMS880/wiki/VFO-Menu#tone-monitor)
+
 ---
 
 ## TX DCS
@@ -65,6 +68,9 @@ Sets the **DCS code** used during transmission.
 - Press `#` to toggle between **normal** and **inverted** polarity
 
 When enabled, a **`DT`** indicator appears on the VFO display.
+
+See:
+- [Main Menu → VFO → Tone Monitor](https://github.com/nicsure/RMS880/wiki/VFO-Menu#tone-monitor)
 
 ---
 
@@ -85,6 +91,7 @@ See:
 - [Radio → NOAA](https://github.com/nicsure/RMS880/wiki/NOAA)
 - [Main Menu → VFO → Tone Monitor](https://github.com/nicsure/RMS880/wiki/VFO-Menu#tone-monitor)
 - [Main Menu → Calibration → XTAL 671](https://github.com/nicsure/RMS880/wiki/Calibration-Menu#xtal-671)
+
 ---
 
 ## RX DCS
