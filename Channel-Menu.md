@@ -55,6 +55,19 @@ When enabled, a **`CT`** indicator appears on the VFO display.
 
 ---
 
+## TX DCS
+
+Sets the **DCS code** used during transmission.
+
+- Range: **D001N to D777I**
+- Exact values (including non-standard codes) may be entered manually
+- Standard codes can be browsed using `UP/DOWN`
+- Press `#` to toggle between **normal** and **inverted** polarity
+
+When enabled, a **`DT`** indicator appears on the VFO display.
+
+---
+
 ## RX CTCSS
 
 Sets the **CTCSS tone required for reception**.
@@ -72,19 +85,6 @@ See:
 - [Radio → NOAA](https://github.com/nicsure/RMS880/wiki/NOAA)
 - [Main Menu → VFO → Tone Monitor](https://github.com/nicsure/RMS880/wiki/VFO-Menu#tone-monitor)
 - [Main Menu → Calibration → XTAL 671](https://github.com/nicsure/RMS880/wiki/Calibration-Menu#xtal-671)
----
-
-## TX DCS
-
-Sets the **DCS code** used during transmission.
-
-- Range: **D001N to D777I**
-- Exact values (including non-standard codes) may be entered manually
-- Standard codes can be browsed using `UP/DOWN`
-- Press `#` to toggle between **normal** and **inverted** polarity
-
-When enabled, a **`DT`** indicator appears on the VFO display.
-
 ---
 
 ## RX DCS
