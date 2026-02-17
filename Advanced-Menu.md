@@ -277,7 +277,7 @@ See also:
 
 ## Hunt STones
 
-Enables a more aggressive AFC (Automatic Frequency Control) system to help recover and correctly decode incoming **CTCSS tones** and **DCS codes** when the radio is slightly off frequency.
+Enables a more aggressive AFC (Automatic Frequency Control) system to help recover and correctly decode incoming **CTCSS tones** and **DCS codes** when the radio or transmitting station is too far off frequency for decoding to occur normally.
 
 This enhanced AFC operates at the firmware level and can compensate for noticeable frequency error, improving tone decoding reliability, particularly on radios that have not been fully calibrated or when receiving slightly off-frequency transmitters.
 
