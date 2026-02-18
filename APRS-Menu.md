@@ -23,10 +23,14 @@ For configuration using the RMS see [RMS → GPS/APRS → Waypoints](https://git
 
 The APRS menu controls transmission, reception, and decoding behaviour for APRS packets.  
 
+---
+
 ### Deviation
 Sets the volume (loudness) of transmitted APRS FSK tones. This overrides [Main Menu → Advanced → TX Deviation](https://github.com/nicsure/RMS880/wiki/Advanced-Menu#tx-deviation).  
 - **Range:** 0 to 126  
 - **Default:** 64
+
+---
 
 ### Beacon Time
 Interval between automatic APRS beacon transmissions of the current location.  
@@ -34,33 +38,47 @@ Interval between automatic APRS beacon transmissions of the current location.
 - **Default:** Disabled  
 - **See:** [Operating Modes → GPS](https://github.com/nicsure/RMS880/wiki/GPS-Mode)
 
+---
+
 ### Beacon Distance
 Minimum distance travelled when GPS is enabled, before a new APRS beacon is sent.  
 - **Range:** 0 (Disabled) to 9999 meters  
 - **Default:** Disabled  
 - **See:** [Operating Modes → GPS](https://github.com/nicsure/RMS880/wiki/GPS-Mode)
 
+---
+
 ### Beacon TX
 Sends an APRS beacon at the start or end of a normal PTT transmission, or both. This operates on the current transmit VFO, not the dedicated APRS VFO.  
 - **Values:** Off, BoT (Beginning of Transmission), EoT (End of Transmission), Both  
 - **Default:** Off
 
+---
+
 ### Beacon Comment
 Custom comment string transmitted with APRS beacons. Up to 24 characters.  
 - **See:** [Radio → T9 Text Entry](https://github.com/nicsure/RMS880/wiki/T9-Text-Entry)
+
+---
 
 ### Beacon RX Override
 When `On` and a VFO is assigned to APRS, scheduled APRS beacons can interrupt an active reception to transmit.  
 - **Default:** Off
 
+---
+
 ### Callsign
 Set your amateur radio callsign for APRS transmission.  
 - **See:** [Radio → T9 Text Entry](https://github.com/nicsure/RMS880/wiki/T9-Text-Entry)
+
+---
 
 ### SSID
 AX.25 secondary station identifier for APRS.  
 - **Range:** 0–15  
 - **Default:** 7 (Human)
+
+---
 
 ### Enabled
 Controls if APRS is enabled or not and how APRS operation behaves.  
@@ -89,9 +107,9 @@ Controls if APRS is enabled or not and how APRS operation behaves.
 | 999 & No Automatic Beacons | 999 Icon appears in main icon area. No VFO icon |
 | 999 & Automatic Beacons | 999 Icon with outward arrows appears in main icon area. No VFO icon |
 
-
-
 - **Default:** Off
+
+---
 
 ### Hear Tones
 Controls whether transmitted and received APRS FSK tones are audible.  
@@ -99,6 +117,8 @@ Controls whether transmitted and received APRS FSK tones are audible.
 |-------|-------------|
 | On | Tones audible; APRS VFO not muted |
 | Off | Tones muted; APRS VFO muted with mute icon |
+
+---
 
 ### Decode
 Controls whether received APRS packets are decoded.  
@@ -111,15 +131,21 @@ Controls whether received APRS packets are decoded.
 - **See:** [Key Functions → APRS Beacons](https://github.com/nicsure/RMS880/wiki/Radio-Mode#beacons)  
 - **Default:** Off
 
+---
+
 ### Popup Time
 Duration for which a popup is displayed when `Decode` is set to `Popup`.  
 - **Range:** 0.0 (indefinite) to 99.9 seconds  
 - **Default:** 3.0 seconds
 
+---
+
 ### Symbol
 ASCII symbol used in APRS beacons to define station icon. Only standard symbols supported.  
 - **See:** [APRS Symbols](https://www.aprs.org/symbols.html)  
 - **Default:** `[` (person running)
+
+---
 
 ### Status
 Sets station status encoded in APRS beacons.  
@@ -136,6 +162,8 @@ Sets station status encoded in APRS beacons.
 - **Range:** 0–7  
 - **Default:** 7 (Off Duty)
 
+---
+
 ### Digipeaters
 Configures AX.25 digipeater paths.  
 | Value | Description |
@@ -145,15 +173,21 @@ Configures AX.25 digipeater paths.
 | WIDE2-2 | Uses WIDE1-1 and WIDE2-2 |
 | Custom | Custom callsign and SSID via `Custom Digipeater` and `AX25 DP SSID` |
 
+---
+
 ### Custom Digipeater
 Callsign used when `Digipeaters` = `Custom`.  
 - **See:** [Radio → T9 Text Entry](https://github.com/nicsure/RMS880/wiki/T9-Text-Entry)
 Default: AR0ISS (The international space station)
 
+---
+
 ### AX25 DP SSID
 SSID used for the custom digipeater.  
 - **Range:** 0–15  
 - **Default:** 0
+
+---
 
 ### Ambiguity
 Defines location precision in transmitted APRS beacons.  
@@ -165,25 +199,46 @@ Defines location precision in transmitted APRS beacons.
 
 - **Default:** 20 m
 
+---
+
 ### Filters
 Overrides [Main Menu → Advanced → AF Filters](https://github.com/nicsure/RMS880/wiki/Advanced-Menu#af-filters) for APRS VFO and 999 reception. Recommended: Low Pass Only.  
 Note: A VFO must be assigned to APRS or APRS 999 mode be in use for this to function  
 - **Default:** Low Pass Only
+
+---
 
 ### Noise Filter
 Extra low-pass filtering for received APRS signals.  
 - **Range:** None, 1–3 (increasingly aggressive)  
 - **Default:** 2
 
+---
+
 ### Noise Reject
 Software-level phase hysteresis for APRS decoding.  
 - **Range:** None, 1 (less), 2 (more)  
 - **Default:** 1
 
+---
+
+### Ignore Own
+
+Prevents the APRS decoder from recording and displaying your own transmitted packets when they are repeated back by digipeaters.
+
+When APRS is in use, your transmitted beacon may be repeated by nearby digipeater stations and received again by your radio. With this setting enabled, those repeated copies of your own packets will be ignored and not added to the received beacon list. This helps keep the beacon log clean and focused on other stations.
+
+- **Values:** `On`, `Off`  
+- **Default:** `On`
+
+---
+
 ### KISS Mode
 Enables KISS mode (TTNC) over the serial interface.
 See:
 - [Operating Modes → KISS](https://github.com/nicsure/RMS880/wiki/KISS-Mode)
+
+---
 
 ### Persist & Slot Time
 KISS-mode settings:  
