@@ -229,7 +229,7 @@ Prevents the APRS decoder from recording and displaying your own transmitted pac
 When APRS is in use, your transmitted beacon may be repeated by nearby digipeater stations and received again by your radio. With this setting enabled, those repeated copies of your own packets will be ignored and not added to the received beacon list. This helps keep the beacon log clean and focused on other stations.
 
 - **Values:** `On`, `Off`  
-- **Default:** `On`
+- **Default:** `Off`
 
 ---
 
