@@ -143,7 +143,7 @@ Changes how the preview represents different VFO operating modes:
 
 Defines the maximum number of characters that the **Channel Name** element can display.
 
-This is particularly important when using **right justification**, as the available space depends on the element’s horizontal position and font width.
+This is particularly important when using **right justification**, as the available space depends on the element’s horizontal position and font width. It is also crucial for the correct operation of [scrolling channel names](https://github.com/nicsure/RMS880/wiki/Advanced-Menu#name-scroll).
 
 ### Menu Open
 
