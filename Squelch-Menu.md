@@ -10,7 +10,7 @@ nicFW squelch operates based on **two independent factors**:
 For squelch to **open**, the signal strength must rise above a configured threshold *and* the noise level must fall below its threshold.  
 For squelch to **close**, the signal must drop back below its threshold and the noise level must rise again.
 
-While the **Squelch Menu** is open, the menu’s *Extra Info* field displays real-time numerical values for the current channel or frequency’s **RSSI** and **ExNoise** levels. These live readings can be used to determine optimal values for several squelch parameters.
+While the **Squelch Menu** is open, the menu’s *Extra Info* field displays real-time numerical values for the current channel or frequency’s **RSSI** and **ExNoise** levels. These live readings can be used to determine optimal values for several squelch parameters and [Signal Floor](https://github.com/nicsure/RMS880/wiki/Calibration-Tab#rssi-floors) calibration.
 
 ---
 
