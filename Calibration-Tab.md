@@ -63,4 +63,4 @@ Accurate floor calibration ensures that:
 - S-meter readings align with expected signal strengths  
 - S-levels remain consistent across different frequency bands  
 
-The radio will display the current received signal level in the same units when the Squelch menu is open. This can be useful for quick reference.
+The radio will display the current received signal level in the same units when the Calibration menu is open. This can be useful for quick reference.
