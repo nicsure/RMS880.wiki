@@ -162,9 +162,9 @@ Allows the user to browse the Smart Scan frequency memory list.
 
 Each slot contains a remembered frequency along with its **Heat** value (activity score).
 
-When browsing:
-- The selected slot’s **frequency** and **heat value** are shown in the **Extra Info** field.
-- If a slot is empty, the display will show **"NOT SET"**.
+When browsing:  
+The selected slot’s **frequency** and **heat value** are shown in the **Extra Info** field.  
+If a slot is empty, the display will show **"NOT SET"**.
 
 - **Values:** `0–49`  
 - **Default:** N/A  
