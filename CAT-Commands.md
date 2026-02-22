@@ -1,0 +1,128 @@
+
+# CAT Commands
+
+**CAT (Computer Aided Transceiver)** allows a radio to be remotely controlled by a host machine over a serial connection using structured command/response messages.
+
+This is distinct from the **Remote** tab of the RMS, which functions as a screen and keypad mirroring system. CAT operates using a command-driven control paradigm instead.
+
+Commands are sent in plain text at **38,400 baud** over the standard programming interface and must be terminated with a `<CR>` (carriage return, ASCII 13).
+
+> ⚠️ Note: The list below documents all currently available CAT commands.  
+> Additional commands may be introduced in future revisions based on user requests.
+
+---
+
+## RX Frequency
+
+**Command Format:**  
+`F [MMMM.HHKKK]`
+
+Sets or queries the currently active VFO's **receive frequency**.
+
+### Setting the RX Frequency
+
+- If the VFO is in **Channel** or **Group** mode, the selected pre-programmed channel’s RX frequency will be permanently updated to the specified value.
+- The **TX frequency automatically follows** the RX frequency and preserves any configured offset.
+- The frequency **must** be supplied in the exact format shown.
+- Leading and trailing zeros are required.
+
+**Example:**
+
+```
+F 0435.54600
+```
+
+Sets the VFO receive frequency to **435.54600 MHz**.
+
+### Querying the RX Frequency
+
+To query the active VFO receive frequency, send:
+
+```
+F
+```
+
+The radio will return the current receive frequency in the same format used for setting.
+
+---
+
+## TX Frequency
+
+**Command Format:**  
+`T [MMMM.HHKKK]`
+
+Sets or queries the currently active VFO's **transmit frequency**.
+
+### Setting the TX Frequency
+
+- If the VFO is in **Channel** or **Group** mode, the selected pre-programmed channel’s TX frequency will be permanently updated.
+- The frequency **must** be supplied in the exact format shown.
+- Leading and trailing zeros are required.
+
+**Example:**
+
+```
+T 0443.12350
+```
+
+Sets the VFO transmit frequency to **443.12350 MHz**.
+
+### Querying the TX Frequency
+
+To query the active VFO transmit frequency, send:
+
+```
+T
+```
+
+The radio will return the current transmit frequency in the same format used for setting.
+
+---
+
+## Active VFO
+
+**Command Format:**  
+`V [1,2,3 or A,B,C]`
+
+Sets or queries the currently active VFO.
+
+### Setting the Active VFO
+
+The active VFO may be selected using either numeric or letter identifiers:
+
+- `1` or `A` → VFO-A  
+- `2` or `B` → VFO-B  
+- `3` or `C` → VFO-C  
+
+**Examples:**
+
+```
+V 2
+```
+
+Switches to **VFO-B**.
+
+```
+V A
+```
+
+Switches to **VFO-A**.
+
+### Querying the Active VFO
+
+To query the currently active VFO, send:
+
+```
+V
+```
+
+**Example response:**
+
+```
+V 3
+```
+
+Indicates that **VFO-C** is currently active.
+
+
+
