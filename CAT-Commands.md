@@ -15,7 +15,7 @@ Commands are sent in plain text at **38,400 baud** over the standard programming
 ## RX Frequency
 
 **Command Format:**  
-`F [MMMM.HHKKK]`
+`F [MMMM.KKKHH]`
 
 Sets or queries the currently active VFO's **receive frequency**.
 
@@ -49,7 +49,7 @@ The radio will return the current receive frequency in the same format used for 
 ## TX Frequency
 
 **Command Format:**  
-`T [MMMM.HHKKK]`
+`T [MMMM.KKKHH]`
 
 Sets or queries the currently active VFO's **transmit frequency**.
 
