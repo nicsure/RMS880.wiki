@@ -161,7 +161,7 @@ Popups can be dismissed by the user before the time limit by pressing any kay.
 ---
 
 ### Symbol
-ASCII symbol used in APRS beacons to define station icon. Only standard symbols are supported.  
+ASCII symbol used in APRS beacons to define station icon. Only standard/primary symbols are supported.  
 - **See:** [APRS Symbols](https://www.aprs.org/symbols.html)  
 - **Default:** `[` (🏃 - Person running)
 
