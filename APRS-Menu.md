@@ -78,6 +78,25 @@ AX.25 secondary station identifier for APRS.
 - **Range:** 0–15  
 - **Default:** 7 (Human)
 
+| Value | Identifier |
+|---|---|
+| 0 | Primary |
+| 1 | Vehicle |
+| 2 | Mobile |
+| 3 | Camper |
+| 4 | Home |
+| 5 | Portable |
+| 6 | Special |
+| 7 | Human |
+| 8 | BBS |
+| 9 | I-Gate |
+| 10 | Weather |
+| 11 | Satellite |
+| 12 | Digipeater |
+| 13 | Experiment |
+| 14 | Truck |
+| 15 | Emergency |
+
 ---
 
 ### Enabled
