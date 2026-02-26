@@ -62,7 +62,7 @@ Custom comment string transmitted with APRS beacons. Up to 24 characters.
 ---
 
 ### Beacon RX Override
-When `On` and a VFO is assigned to APRS or 999, scheduled APRS beacons can interrupt an active reception to transmit.  
+When `On` and `APRS Enabled` is set to a VFO or `999` , scheduled APRS beacons can interrupt an active reception to transmit.  
 - **Default:** Off
 
 ---
