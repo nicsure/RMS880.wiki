@@ -222,7 +222,8 @@ Defines location precision in transmitted APRS beacons.
 ---
 
 ### Filters
-Overrides [Main Menu → Advanced → AF Filters](https://github.com/nicsure/RMS880/wiki/Advanced-Menu#af-filters) for APRS VFO and 999 reception.  Recommended: Low Pass Only.  
+Overrides [Main Menu → Advanced → AF Filters](https://github.com/nicsure/RMS880/wiki/Advanced-Menu#af-filters) for APRS VFO and 999 reception.  
+Recommended: Low Pass Only.  
 _Note: A VFO must be assigned to APRS or APRS 999 mode be in use for this to function_  
 - **Default:** Low Pass Only
 
