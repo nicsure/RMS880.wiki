@@ -154,6 +154,7 @@ Controls whether received APRS packets are decoded.
 
 ### Popup Time
 Duration for which a popup is displayed when `Decode` is set to `Popup`.  
+Popups can be dismissed by the user before the time limit by pressing any kay.
 - **Range:** 0.0 (indefinite) to 99.9 seconds  
 - **Default:** 3.0 seconds
 
