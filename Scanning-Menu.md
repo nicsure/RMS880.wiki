@@ -196,7 +196,7 @@ Defines how long, in seconds, the scanner will monitor a detected signal.
 - Monitoring ends when:
   - This time expires (if non zero)
   - The signal drops
-  - The user manually resumes scanning with `UP`
+  - The user manually resumes scanning with `UP` or `DOWN`
   - The user adds the detected frequency to the exclusions by pressing `#`
 
 ---
