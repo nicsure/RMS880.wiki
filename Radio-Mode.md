@@ -415,5 +415,5 @@ See:
 - [Main Menu → Advanced → Keypad LED](https://github.com/nicsure/RMS880/wiki/Advanced-Menu#keypad-led)
 
 ## Beacon NOW
-Default Key: None
-Immediately sends an APRS beacon on the assigned APRS VFO or Channel 999.
+Default Key: None  
+Immediately sends an APRS beacon on the assigned APRS VFO or Channel 999.  
