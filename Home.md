@@ -1,7 +1,5 @@
 # Welcome to the nicFW880 Documentation Wiki
 
-Any sections that are not clickable have not been written yet. They will be completed soon.
-
 ---
 
 ## RMS
