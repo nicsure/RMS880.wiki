@@ -141,9 +141,9 @@ Changes how the preview represents different VFO operating modes:
 
 ### Channel Name Length
 
-Defines the maximum number of characters that the **Channel Name** element can display.
+Defines the maximum number of characters that the **Channel Name** element can display without overlapping other elements or running off the right of the screen. 
 
-This is particularly important when using **right justification**, as the available space depends on the element’s horizontal position and font width. It is also crucial for the correct operation of [scrolling channel names](https://github.com/nicsure/RMS880/wiki/Advanced-Menu#name-scroll).
+This is particularly important when using **right justification**. It is also crucial for the correct operation of [scrolling channel names](https://github.com/nicsure/RMS880/wiki/Advanced-Menu#name-scroll).
 
 ### Menu Open
 
