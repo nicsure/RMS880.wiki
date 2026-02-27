@@ -407,3 +407,8 @@ Default Key: None
 Enables and Disables APRS & GPS operation with a single toggling function. When re-enabling, the function will restore the same APRS mode that was active when APRS was previously disabled using this function.  
 See:
 - [Main Menu → APRS → Enabled](https://github.com/nicsure/RMS880/wiki/APRS-Menu#enabled)
+
+## Keypad LED
+Default Key: None  
+Essentially a shortcut for [Main Menu → Advanced → Keypad LED](https://github.com/nicsure/RMS880/wiki/Advanced-Menu#keypad-led)  
+Enables/Disables the keypad backlight.
