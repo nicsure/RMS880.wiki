@@ -1,16 +1,41 @@
-
 # CAT Commands
+
+## Overview
 
 **CAT (Computer Aided Transceiver)** allows a radio to be remotely controlled by a host machine over a serial connection using structured command/response messages.
 
 This is distinct from the **Remote** tab of the RMS, which functions as a screen and keypad mirroring system. CAT operates using a command-driven control paradigm instead.
 
-Commands are sent in plain text at **38,400 baud** over the standard programming interface and must be terminated with a `<CR>` (carriage return, ASCII 13).
+## Connection and framing
+
+Commands are sent as plain text at **38,400 baud** over the standard programming interface and **must** be terminated with a `<CR>` (carriage return, ASCII 13).
+
+## Responses and prompt
+
+Each command returns a text response that is one of the following:
+
+- an **error**
+- an **acknowledgement**
+- a **reply** to a query
+
+Responses are terminated with `<CR><LF>` (ASCII 13, 10) and followed by the command prompt:
+
+`cmd: `
+
+Each command described below documents its expected responses.
+
+## Communication check
+
+Sending a single `<CR>` with no command returns only the prompt:
+
+`cmd: `
+
+Implementations are encouraged to do this to confirm valid communication before sending commands.
+
+---
 
 > ⚠️ Note: The list below documents all currently available CAT commands.  
 > Additional commands may be introduced in future revisions based on user requests.
-
----
 
 ## RX Frequency
 
@@ -25,6 +50,7 @@ Sets or queries the currently active VFO's **receive frequency**.
 - The **TX frequency automatically follows** the RX frequency and preserves any configured offset.
 - The frequency **must** be supplied in the exact format shown.
 - Leading and trailing zeros are required.
+- Invalid input will return a "Invalid Frequency" reply.
 
 **Example:**
 
@@ -58,6 +84,7 @@ Sets or queries the currently active VFO's **transmit frequency**.
 - If the VFO is in **Channel** or **Group** mode, the selected pre-programmed channel’s TX frequency will be permanently updated.
 - The frequency **must** be supplied in the exact format shown.
 - Leading and trailing zeros are required.
+- Invalid input will return a "Invalid Frequency" reply.
 
 **Example:**
 
