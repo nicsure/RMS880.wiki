@@ -417,3 +417,7 @@ See:
 ## Beacon NOW
 Default Key: None  
 Immediately sends an APRS beacon on the assigned APRS VFO or Channel 999.  
+
+## Wipe Beacons
+Default Key: None  
+Erases all previously received APRS beacons from the radio's memory.  
