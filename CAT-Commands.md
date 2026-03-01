@@ -43,8 +43,10 @@ Implementations are encouraged to do this to confirm valid communication before 
 - `F [MMMM.KKKHH]`
 
 **Command Responses:**
-- `F MMMM.KKKHH` To indicate the actual frequency that was tuned or the reply to a query. Sometimes it can be changed by frequency limits.
-- `E Invalid Frequency` If the frequency was incorrectly formatted or outside the valid range of 18 to 1300 MHz
+- `F MMMM.KKKHH`  
+To indicate the actual frequency that was tuned or the reply to a query. Sometimes it can be changed by frequency limits.
+- `E Invalid Frequency`  
+If the frequency was incorrectly formatted or outside the valid range of 18 to 1300 MHz
 
 Sets or queries the currently active VFO's **receive frequency**.
 
@@ -54,7 +56,6 @@ Sets or queries the currently active VFO's **receive frequency**.
 - The **TX frequency automatically follows** the RX frequency and preserves any configured offset.
 - The frequency **must** be supplied in the exact format shown.
 - Leading and trailing zeros are required.
-- Invalid input will return a "Invalid Frequency" reply.
 
 **Example:**
 
@@ -80,8 +81,10 @@ F
 - `T [MMMM.KKKHH]`
 
 **Command Responses:**
-- `T MMMM.KKKHH` To indicate the actual frequency that was tuned or the reply to a query. Sometimes it can be changed by frequency limits.
-- `E Invalid Frequency` If the frequency was incorrectly formatted or outside the valid range of 18 to 1300 MHz
+- `T MMMM.KKKHH`  
+To indicate the actual frequency that was tuned or the reply to a query. Sometimes it can be changed by frequency limits.
+- `E Invalid Frequency`  
+If the frequency was incorrectly formatted or outside the valid range of 18 to 1300 MHz
 
 Sets or queries the currently active VFO's **transmit frequency**.
 
@@ -90,7 +93,6 @@ Sets or queries the currently active VFO's **transmit frequency**.
 - If the VFO is in **Channel** or **Group** mode, the selected pre-programmed channel’s TX frequency will be permanently updated.
 - The frequency **must** be supplied in the exact format shown.
 - Leading and trailing zeros are required.
-- Invalid input will return a "Invalid Frequency" reply.
 
 **Example:**
 
@@ -116,8 +118,10 @@ T
 - `V [1,2,3 or A,B,C]`
 
 **Command Responses:**
-- `V X` Where X is the VFO actually switched to or the reply to a query. Sometimes the system may not allow a switch to a particular VFO.
-- `E Invalid VFO` If the VFO number was incorrectly formatted or outside the valid range of 1 to 3
+- `V X`  
+Where X is the VFO actually switched to or the reply to a query. Sometimes the system may not allow a switch to a particular VFO.
+- `E Invalid VFO`  
+If the VFO number was incorrectly formatted or outside the valid range of 1 to 3
 
 Sets or queries the currently active VFO.
 
@@ -159,8 +163,10 @@ V
 `M [0,1,2 or V,C,G]`
 
 **Command Responses:**
-- `M X` Where X is the actual mode switched to (0, 1 or 2) or the response to a query.
-- `E Invalid Mode` If the mode was incorrectly formatted or outside the valid range of 0 to 2.
+- `M X`  
+Where X is the actual mode switched to (0, 1 or 2) or the response to a query.
+- `E Invalid Mode`  
+If the mode was incorrectly formatted or outside the valid range of 0 to 2.
 
 Sets or queries the operating mode of the currently active VFO.
 
@@ -202,13 +208,15 @@ M
 - `C [001 to 999]`
 
 **Command Responses:**
-- `C XXX` Where XXX is the actual channel switched to (001 to 999) or the response to a query.
-- `E Invalid Channel Number` If the channel number was incorrectly formatted or outside the valid range of 001 to 999.
-- `E Invalid Mode` If the active VFO is in Frequency Mode.
+- `C XXX`  
+Where XXX is the actual channel switched to (001 to 999) or the response to a query.
+- `E Invalid Channel Number`  
+If the channel number was incorrectly formatted or outside the valid range of 001 to 999.
+- `E Invalid Mode`  
+If the active VFO is in Frequency Mode.
 
 Sets or queries the channel number of the currently active VFO.  
 This command functions only when the VFO is in Channel Mode or Group Mode.  
-If the VFO is in Frequency Mode, the response will be the error message `Invalid Mode`.  
 If the specified channel number is not programmed, the nearest valid channel will be selected.  
 When in Group Mode, the specified channel must belong to the currently selected group; otherwise, the nearest channel within that group will be selected.
 
@@ -246,9 +254,14 @@ C
 - `G [A to Z]`
 
 **Command Responses:**
-- `G X` Where X is the actual group switched to (A to Z) or the response to a query.
-- `E Invalid Group` If the group letter was incorrectly formatted or outside the valid range of A to Z.
-- `E Invalid Mode` If the active VFO is in Frequency or Channel Mode.
+- `G X`  
+Where X is the actual group switched to (A to Z) or the response to a query.
+- `C X`  
+Where X is the channel within the group that was switched to (001 to 999).
+- `E Invalid Group`  
+If the group letter was incorrectly formatted or outside the valid range of A to Z.
+- `E Invalid Mode`  
+If the active VFO is in Frequency or Channel Mode.
 
 Sets or queries the group of the currently active VFO.  
 This command functions only when the VFO is operating in Group Mode.  
