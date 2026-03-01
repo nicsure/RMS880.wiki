@@ -151,5 +151,51 @@ V 3
 
 Indicates that **VFO-C** is currently active.
 
+---
+
+## Active VFO Mode
+
+**Command Format:**  
+`M [0,1,2 or V,C,G]`
+
+Sets or queries the operating mode of the currently active VFO.
+
+### Setting the mode
+
+The active VFO's mode may be set using either numeric or letter identifiers:
+
+- `0` or `V` → Frequency Mode  
+- `1` or `C` → Channel Mode  
+- `2` or `G` → Group Mode
+
+**Examples:**
+
+```
+M 2
+```
+
+Sets the active VFO to Group Mode.
+
+```
+M V
+```
+
+Sets the active VFO to Frequency Mode.
+
+### Querying the Active VFO's Mode
+
+To query the currently active VFO's operating mode, send:
+
+```
+M
+```
+
+**Example response:**
+
+```
+M 1
+```
+
+Indicates that the active VFO is currently in Channel Mode.
 
 
