@@ -244,3 +244,43 @@ C 094
 ```
 
 Indicates that the active VFO is currently set to Channel 94.
+
+---
+
+## Active VFO Group
+
+**Command Format:**  
+`G [A to Z]`
+
+Sets or queries the group of the currently active VFO.  
+This command functions only when the VFO is operating in Group Mode.  
+If the VFO is in Frequency Mode or Channel Mode, the response will be the error message `Invalid Mode`.  
+If the specified group letter is not programmed, the nearest valid group will be selected.
+
+### Setting the Group Letter
+
+The active VFO’s group may be set using a single letter from `A` to `Z`.
+
+**Example:**
+
+```
+G H
+```
+
+Sets the active VFO to Group H.
+
+### Querying the Active VFO's Group
+
+To query the currently active VFO’s group, send:
+
+```
+G
+```
+
+**Example response:**
+
+```
+G B
+```
+
+Indicates that the active VFO is currently set to Group B.
