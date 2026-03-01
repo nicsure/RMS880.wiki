@@ -198,4 +198,49 @@ M 1
 
 Indicates that the active VFO is currently in Channel Mode.
 
+---
 
+## Active VFO Channel Number
+
+**Command Format:**  
+`C [001 to 999]`
+
+Sets or queries the channel number of the currently active VFO.  
+This command functions only when the VFO is in Channel Mode or Group Mode.  
+If the VFO is in Frequency Mode, the response will be the error message `Invalid Mode`.  
+If the specified channel number is not programmed, the nearest valid channel will be selected.  
+When in Group Mode, the specified channel must belong to the currently selected group; otherwise, the nearest channel within that group will be selected.
+
+### Setting the Channel Number
+
+The active VFO’s channel may be set using a three-digit number with leading zeros.
+
+**Examples:**
+
+```
+C 007
+```
+
+Sets the active VFO to Channel 7.
+
+```
+C 172
+```
+
+Sets the active VFO to Channel 172.
+
+### Querying the Active VFO's Channel
+
+To query the currently active VFO’s channel number, send:
+
+```
+C
+```
+
+**Example response:**
+
+```
+C 094
+```
+
+Indicates that the active VFO is currently set to Channel 94.
