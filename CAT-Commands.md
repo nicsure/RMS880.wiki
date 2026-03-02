@@ -256,8 +256,8 @@ C
 **Command Responses:**
 - `G X`  
 Where X is the actual group switched to (A to Z) or the response to a query.
-- `C X`  
-Where X is the channel within the group that was switched to (001 to 999).
+- `C XXX`  
+Where XXX is the channel within the group that was switched to (001 to 999).
 - `E Invalid Group`  
 If the group letter was incorrectly formatted or outside the valid range of A to Z.
 - `E Invalid Mode`  
