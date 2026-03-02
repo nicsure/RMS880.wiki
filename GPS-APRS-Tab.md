@@ -85,5 +85,7 @@ The **Beacons** tab displays APRS beacons received by the radio.
 
 Beacons can be selected and **copied into the Waypoints tab**, allowing received APRS locations to be saved as navigation targets.
 
+Beacons are not editable, you may only read them from the radio. You can however erase them all from the radio by pressing the `Wipe` button.
+
 For more information on APRS beacons, see:
 - [APRS → Beacons](https://github.com/nicsure/RMS880/wiki/APRS-Menu#waypoints)
