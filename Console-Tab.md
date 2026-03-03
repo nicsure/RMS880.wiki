@@ -6,6 +6,8 @@ This tab is primarily intended for developers and advanced users who wish to tes
 
 Ensure the correct Serial Port is selected before starting a console session.
 
+While a console session is active you may not switch tabs until you end the session.
+
 ---
 
 ## Text Console
@@ -33,3 +35,5 @@ The console window will display data received from the radio in the same hexadec
 The developer may occasionally request that you activate this console and report any output for debugging purposes.
 
 To terminate the session, click the `Hex Console` button again. The orange border will disappear, and the input box will be deactivated.
+
+---
