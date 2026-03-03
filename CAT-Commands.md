@@ -288,3 +288,20 @@ G
 ```
 
 ---
+
+## PTT
+
+**Command Format:**  
+- `X [1 or 0]`
+
+**Command Responses:**
+- `X Y`  
+Where Y is the actual PTT state.
+- `E Invalid PTT State`  
+If a value other than 0 or 1 was supplied
+- `E Invalid PTT Syntax`  
+If the command was malformed
+
+Triggers (1) and releases (0) the main PTT key.
+- Important Note:  
+The radio transmits significant RF energy, this can interfere with the USB Serial cable and cause it to malfunction or fail. It can also destroy nearby electronics. So if you transmit and then everything stops working THIS IS WHY! DO NOT POST ABOUT IT.
