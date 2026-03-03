@@ -28,6 +28,8 @@ Example: `94 A7 2B AF`
 
 The console window will display data received from the radio in the same hexadecimal format.
 
+- See [Technical Info → Serial Protocol](https://github.com/nicsure/RMS880/wiki/Serial-Protocol)
+
 The developer may occasionally request that you activate this console and report any output for debugging purposes.
 
 To terminate the session, click the `Hex Console` button again. The orange border will disappear, and the input box will be deactivated.
