@@ -304,5 +304,5 @@ If the command was malformed
 
 Triggers (`X 1`) and Releases (`X 0`) the main PTT key.
 - **Important Note:**  
-The radio transmits significant RF energy, this can interfere with the USB Serial cable and cause it to malfunction or fail. It can also destroy nearby electronics. So if you transmit and then everything stops working THIS IS WHY! DO NOT POST ABOUT IT, it's YOUR problem, NOT mine.
+The radio transmits significant RF energy, this can interfere with the USB Serial cable and cause it to malfunction or fail. It can also destroy nearby electronics. So if you transmit and then everything stops working THIS IS WHY!
 
