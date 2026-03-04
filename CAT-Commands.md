@@ -306,3 +306,38 @@ Triggers (`X 1`) and Releases (`X 0`) the main PTT key.
 - **Important Note:**  
 The radio transmits significant RF energy, this can interfere with the USB Serial cable and cause it to malfunction or fail. It can also destroy nearby electronics. So if you transmit and then everything stops working THIS IS WHY!
 
+---
+
+## Key Press
+
+**Command Format:**  
+- `P [0-9,G,R,U,D,*,#,S,T,E,X]`
+
+**Command Responses:**
+- `P Y`  
+Where Y is the actual key state.
+- `E Invalid Key State`  
+If a value other than those allowed was supplied.
+- `E Invalid Key Syntax`  
+If the command was malformed.
+
+Triggers and Releases any of the keypad buttons.  
+Short and Long presses are the duty of the implementing system with respect to timing.
+
+Note regarding Multi-PTT:
+- Use `P S` and `P T` to engage Multi-PTT on VFO-B and VFO-C.
+- Use `P X` to release Multi-PTT on VFO-B and VFO-C.
+
+| Value | Key |
+|---|---|
+| 0 to 9 | 0 to 9|
+| G | GREEN |
+| R | RED |
+| U | UP |
+| D | DOWN |
+| * | STAR/ASTERISK |
+| # | HASH/POUND |
+| S | S1 |
+| T | S2 |
+| E | EMG |
+| X | RELEASE KEY |
