@@ -266,6 +266,7 @@ Sets or queries the modulation mode of the currently active VFO.
 ### Setting the modulation
 
 The active VFO’s modulation may be set using a single number from `0` to `3`.
+
 |---|---|
 | Value | Modulation |
 | 0 | FM |
