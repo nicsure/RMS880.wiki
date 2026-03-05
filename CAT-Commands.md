@@ -248,6 +248,52 @@ C
 
 ---
 
+## Active VFO Modulation
+
+**Command Format:**  
+- `Q [0 to 3]`
+
+**Command Responses:**
+- `Q X`  
+Where X is the actual modulation switched to (0 to 2) or the response to a query.
+- `E Invalid Modulation Mode`  
+If the input was incorrectly formatted or outside the valid range of 0 to 3.
+- `E Invalid Modulation`  
+If the input was malformed.
+
+Sets or queries the modulation mode of the currently active VFO.  
+
+### Setting the modulation
+
+The active VFO’s modulation may be set using a single number from `0` to `3`.
+|---|---|
+| Value | Modulation |
+| 0 | FM |
+| 1 | AM |
+! 2 | DSB |
+| 3 | Automatic |
+
+* Note: When set to 3 (Automatic) the radio will select the modulation defined in the Band Plan for the RX Frequency. Queries and replies will report this modulation (0 to 2).
+
+**Examples:**
+
+```
+Q 0
+```
+
+Sets the active VFO to FM.
+
+
+### Querying the Active VFO's modulation
+
+To query the currently active VFO’s modulation, send:
+
+```
+Q
+```
+
+---
+
 ## Active VFO Group
 
 **Command Format:**  
