@@ -271,7 +271,7 @@ The active VFO’s modulation may be set using a single number from `0` to `3`.
 |---|---|
 | 0 | FM |
 | 1 | AM |
-! 2 | DSB |
+| 2 | DSB |
 | 3 | Automatic |
 
 * Note: When set to 3 (Automatic) the radio will select the modulation defined in the Band Plan for the RX Frequency.  
