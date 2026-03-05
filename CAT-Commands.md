@@ -276,7 +276,7 @@ The active VFO’s modulation may be set using a single number from `0` to `3`.
 
 * Note: When set to 3 (Automatic) the radio will select the modulation defined in the Band Plan for the RX Frequency.  
 Queries and replies will report this modulation (0 to 2).  
-See: [Main Menu → Band Plan](https://github.com/nicsure/RMS880/wiki/Band-Plan-Menu)
+See: [Main Menu → Band Plan](https://github.com/nicsure/RMS880/wiki/Band-Plan-Menu) & [RMS → Band Plan](https://github.com/nicsure/RMS880/wiki/Band-Plan-Tab)
 
 **Examples:**
 
