@@ -297,6 +297,54 @@ Q
 
 ---
 
+## Active VFO Bandwidth
+
+**Command Format:**  
+- `B [W, N, A]`
+
+**Command Responses:**
+- `B X`  
+Where X is the actual bandwidth switched to (W or N) or the response to a query.
+- `E Invalid Bandwidth`  
+If the input was incorrectly formatted or outside the valid values (W, N, A)
+- `E Invalid Bandwidth`  
+If the input was malformed.
+
+Sets or queries the bandwidth of the currently active VFO.  
+
+### Setting the bandwidth
+
+The active VFO’s bandwidth may be set using a single letter.
+
+| Value | Bandwidth |
+|---|---|
+| W | Wide |
+| N | Narrow |
+| A | Automatic |
+
+* Note: When set to A (Automatic) the radio will select the bandwidth defined in the Band Plan for the RX Frequency.  
+Queries and replies will report this bandwidth (W or N).  
+See: [Main Menu → Band Plan](https://github.com/nicsure/RMS880/wiki/Band-Plan-Menu) & [RMS → Band Plan](https://github.com/nicsure/RMS880/wiki/Band-Plan-Tab)
+
+**Examples:**
+
+```
+B W
+```
+
+Sets the active VFO to Wide bandwidth.
+
+
+### Querying the Active VFO's bandwidth
+
+To query the currently active VFO’s bandwidth, send:
+
+```
+B
+```
+
+---
+
 ## Active VFO Group
 
 **Command Format:**  
