@@ -305,9 +305,9 @@ Q
 **Command Responses:**
 - `B X`  
 Where X is the actual bandwidth switched to (W or N) or the response to a query.
-- `E Invalid Bandwidth`  
+- `E Invalid Bandwidth Value`  
 If the input was incorrectly formatted or outside the valid values (W, N, A)
-- `E Invalid Bandwidth`  
+- `E Invalid Bandwidth Syntax`  
 If the input was malformed.
 
 Sets or queries the bandwidth of the currently active VFO.  
