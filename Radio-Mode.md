@@ -286,7 +286,7 @@ Default Key: LP-1
 Displays a menu of pre-configured Frequency Mode scan presets.  
 * Use UP/DOWN to browse presets
 * Press RED to exit without starting a scan  
-See: **RMS → Scanning** and [Main Menu → Scanning](https://github.com/nicsure/RMS880/wiki/Scanning-Menu)
+See: [RMS → Scanning](https://github.com/nicsure/RMS880/wiki/Scanning-Tab#presets-tab) and [Main Menu → Scanning](https://github.com/nicsure/RMS880/wiki/Scanning-Menu)
 
 ## DTMF Presets
 Default Key: SP-S2  
