@@ -489,3 +489,20 @@ Short and Long presses are the duty of the implementing system with respect to t
 | T | S2 |
 | E | EMG |
 | X | RELEASE KEY |
+
+---
+
+## Squelch
+
+**Command Format:**  
+- `S`
+
+**Command Responses:**
+- `S X`  
+Where X is the current squelch state  
+0 = Closed  
+1 = Open 
+
+Queries the current state of the radio's squelch.  
+
+---
