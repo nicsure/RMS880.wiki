@@ -530,7 +530,7 @@ Queries the current signal and external noise levels being received by the radio
 
 **This command DOES NOT send any responses.**
 
-Enables (`E 1`) or disables (`E 0`) responses from other commands.
+Enables (`E 1`) or disables (`E 0`) responses from other commands and the command prompt.
 
 > WARNING!!  
 > When disabled there will be no command acknowledgments or replies from queries. This means that the host system will not be informed if a command could not be executed properly such as error messages relating to mode mismatches or when attempting to select a non-existent channel or group.
