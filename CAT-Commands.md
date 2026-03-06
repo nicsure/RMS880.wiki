@@ -345,6 +345,57 @@ B
 
 ---
 
+## Active VFO TX Power
+
+**Command Format:**  
+- `Y [0 to 6]`
+
+**Command Responses:**
+- `Y X`  
+Where X is the actual TX Power switched to (0 to 6) or the response to a query.
+- `E Invalid TX Power Value`  
+If the input was incorrectly formatted or outside the valid range (0 to 6)
+- `E Invalid TX Power Syntax`  
+If the input was malformed.
+
+Sets or queries the transmit power of the currently active VFO.  
+
+### Setting the power
+
+The active VFO’s transmit power may be set using a number from 0 to 6.
+
+| Value | Power |
+|---|---|
+| 0 | Transmit Disabled |
+| 1 | Zero Power |
+| 2 | Very Low |
+| 3 | Low |
+| 4 | Medium |
+| 5 | High |
+| 6 | Very High |
+
+* Note: TX Power can be overridden by the Band Plan, replies and queries will report the overridden value.  
+See: [Main Menu → Band Plan](https://github.com/nicsure/RMS880/wiki/Band-Plan-Menu) & [RMS → Band Plan](https://github.com/nicsure/RMS880/wiki/Band-Plan-Tab)
+
+**Examples:**
+
+```
+Y 5
+```
+
+Sets the active VFO TX Power to High.
+
+
+### Querying the Active VFO's TX Power
+
+To query the currently active VFO’s transmit power, send:
+
+```
+Y
+```
+
+---
+
 ## Active VFO Group
 
 **Command Format:**  
