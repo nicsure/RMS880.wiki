@@ -25,8 +25,8 @@
 * [Fonts](https://github.com/nicsure/RMS880/wiki/Fonts-Tab)
 * [UI](https://github.com/nicsure/RMS880/wiki/UI-Tab)
 * [Startup](https://github.com/nicsure/RMS880/wiki/Startup-Tab)
-* [Firmware](https://github.com/nicsure/RMS880/wiki/Firmware-Tab)
 * [Console](https://github.com/nicsure/RMS880/wiki/Console-Tab)
+* [Firmware](https://github.com/nicsure/RMS880/wiki/Firmware-Tab)
 * [MacOS & Linux](https://github.com/nicsure/RMS880/wiki/Non-Windows-Users)
 
 ---
