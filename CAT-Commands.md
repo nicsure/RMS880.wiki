@@ -40,15 +40,15 @@ Implementations are encouraged to do this to confirm valid communication before 
 ## RX Frequency
 
 **Command Format:**  
-- `F [MMMM.KKKHH]`
+- `F [MMMMKKKHHH]`
 
 **Command Responses:**
-- `F MMMM.KKKHH`  
+- `F MMMMKKKHHH`  
 To indicate the actual frequency that was tuned or the reply to a query. Sometimes it can be changed by frequency limits.
 - `E Invalid Frequency`  
 If the frequency was incorrectly formatted or outside the valid range of 18 to 1300 MHz
 
-Sets or queries the currently active VFO's **receive frequency**.
+Sets or queries the currently active VFO's **receive frequency** in Hz.
 
 ### Setting the RX Frequency
 
@@ -60,10 +60,10 @@ Sets or queries the currently active VFO's **receive frequency**.
 **Example:**
 
 ```
-F 0435.54600
+F 0435546000
 ```
 
-Sets the VFO receive frequency to **435.54600 MHz**.
+Sets the VFO receive frequency to **435.546 MHz**.
 
 ### Querying the RX Frequency
 
@@ -78,15 +78,15 @@ F
 ## TX Frequency
 
 **Command Format:**  
-- `T [MMMM.KKKHH]`
+- `T [MMMMKKKHHH]`
 
 **Command Responses:**
-- `T MMMM.KKKHH`  
+- `T MMMMKKKHHH`  
 To indicate the actual frequency that was tuned or the reply to a query. Sometimes it can be changed by frequency limits.
 - `E Invalid Frequency`  
 If the frequency was incorrectly formatted or outside the valid range of 18 to 1300 MHz
 
-Sets or queries the currently active VFO's **transmit frequency**.
+Sets or queries the currently active VFO's **transmit frequency** in Hz.
 
 ### Setting the TX Frequency
 
@@ -97,10 +97,10 @@ Sets or queries the currently active VFO's **transmit frequency**.
 **Example:**
 
 ```
-T 0443.12350
+T 0443123500
 ```
 
-Sets the VFO transmit frequency to **443.12350 MHz**.
+Sets the VFO transmit frequency to **443.1235 MHz**.
 
 ### Querying the TX Frequency
 
