@@ -506,3 +506,19 @@ Where X is the current squelch state
 Queries the current state of the radio's squelch.  
 
 ---
+
+## Signal & ExNoise
+
+**Command Format:**  
+- `D`
+
+**Command Responses:**
+- `D XXX YYY`  
+Where XXX is the current signal level and YYY is the external noise level.  
+Values are 3 digits with leading zeros.  
+Units are in the BK4819's register format.  
+* Divide by 2 and subtract 160 to convert to dBm
+
+Queries the current signal and external noise levels being received by the radio.  
+
+---
