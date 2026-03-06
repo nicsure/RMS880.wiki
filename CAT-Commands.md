@@ -472,9 +472,9 @@ If the command was malformed.
 Triggers and Releases any of the keypad buttons.  
 Short and Long presses are the duty of the implementing system with respect to timing.
 
-Note regarding Multi-PTT:
-- Use `P S` and `P T` to engage Multi-PTT on VFO-B and VFO-C.
-- Use `P X` to release Multi-PTT on VFO-B and VFO-C.
+> Note regarding Multi-PTT:
+> - Use `P S` and `P T` to engage Multi-PTT on VFO-B and VFO-C.
+> - Use `P X` to release Multi-PTT on VFO-B and VFO-C.
 
 | Value | Key |
 |---|---|
