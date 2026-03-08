@@ -192,16 +192,24 @@ Forces the squelch open regardless of received signals or tones. While active, t
 
 ## Multiwatch
 Default Key: SP-9  
+Values: `Off`, `On`, `Group`
+
+Toggles between Off, On and Group settings for Multi Watch.  
 When enabled, the radio continuously monitors all three VFOs. Upon receiving a signal, the radio switches to the active VFO.
 After the signal ends, the radio either:
 * Remains on the detected VFO, or
 * Returns to the previously active VFO  
+* This behaviour is controlled by [Menu → VFO → MW Keep VFO](https://github.com/nicsure/RMS880/wiki/VFO-Menu#mw-keep-vfo).  
 
-This behaviour is controlled by [Menu → VFO → MW Keep VFO](https://github.com/nicsure/RMS880/wiki/VFO-Menu#mw-keep-vfo).  
+If the VFO being checked is in [Group Mode](https://github.com/nicsure/RMS880/wiki/Radio-Mode#vfo-modes) and Multiwatch is set to `Group` then all channels in the VFO's selected group will also be watched.
+- This function is best used with smaller groups. Since each channel in the group must be scanned individually, larger groups will increase the scan cycle time and may significantly impact signal detection latency.
 
 Multiwatch only monitors VFOs that are of the same HF or non-HF band. I.e. if the active VFO is set to a frequency over 70 MHz then only VFOs that are also over 70 MHz will be monitored. Similarly if the active VFO is less than 70 MHz only other VFOs that are also less than 70 MHz will be monitored.  
 
-A circular arrow icon is shown when Multiwatch is active.
+A circular arrow icon is shown when Multiwatch is active.  
+If this setting is set to `Group` then the icon will have a letter `G` inside it.
+
+
 
 ## Key Lock
 Default Key: LP-*  
