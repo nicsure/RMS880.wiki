@@ -192,7 +192,6 @@ Forces the squelch open regardless of received signals or tones. While active, t
 
 ## Multiwatch
 Default Key: SP-9  
-Values: `Off`, `On`, `Group`
 
 Toggles between Off, On and Group settings for Multi Watch.  
 When enabled, the radio continuously monitors all three VFOs. Upon receiving a signal, the radio switches to the active VFO.
