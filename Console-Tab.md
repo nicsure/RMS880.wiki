@@ -13,7 +13,7 @@ While a console session is active you may not switch tabs until you end the sess
 ## Text Console
 
 To start a Text Console session, click the `Text Console` button. The border of the text console window will turn orange, and the text input box below will become active. You may then enter commands into the input box. The console window will display any text returned by the radio.
-- See: [Technical Info → CAT Commands](https://github.com/nicsure/RMS880/wiki/Console-Tab)
+- See: [Technical Info → CAT Commands](https://github.com/nicsure/RMS880/wiki/CAT-Commands)
 
 The developer may occasionally request that you activate this console and report any output for debugging purposes.
 
