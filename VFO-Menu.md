@@ -80,7 +80,7 @@ This happens when:
 
 ## G-Watch VFOs (MultiWatch Group Mode VFOs)
 
-Values: `A Only`, `A and B`, `All`
+Values: `A Only`, `A and B`, `All`  
 Default: `All`
 
 Selects which VFOs will perform group watch operations when **MultiWatch** is set to `Group` mode.
