@@ -18,7 +18,7 @@ To set this value correctly:
 1. Fully charge the battery
 2. Adjust this value until the battery voltage shown in the *Extra Info* field reads **8.4 V**
 
-This value is typically around **970**, but may vary slightly between radios.
+This value is typically around **1400**, but may vary slightly between radios.
 
 ---
 
