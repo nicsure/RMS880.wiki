@@ -38,7 +38,7 @@ Adjusts the sensitivity of the radio’s microphone.
 ---
 
 ## MultiWatch
-**Values:** `Off`, `On`, `Group`
+**Values:** `Off`, `On`, `Group`  
 **Default value:** `Off`
 
 When enabled, the radio continuously monitors all three VFOs.
