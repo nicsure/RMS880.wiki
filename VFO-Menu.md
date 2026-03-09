@@ -59,7 +59,7 @@ A **circular arrow** icon is displayed when MultiWatch is active.
 If this setting is set to `Group` then the icon will have a letter `G` inside it.
 
 ### Multiwatch Suspension
-Certain conditions will cause Multiwatch to temporarily stop functioning. When suspended, the icon changes to indicate this state.  
+Certain conditions will cause Multiwatch to temporarily stop functioning. When suspended, the icon changes (_a greyed-out circular arrow with a line through it_) to indicate this state.  
 This happens when:
 
 - A user interaction occurs (not PTT) or a signal is received.
