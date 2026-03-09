@@ -78,9 +78,18 @@ This happens when:
 
 ---
 
+## G-Watch VFOs (MultiWatch Group Mode VFOs)
+
+Values: `A Only`, `A and B`, `All`
+Default: `All`
+
+Selects which VFOs will perform group watch operations when **MultiWatch** is set to `Group` mode.
+
+---
+
 ## MW Pause (MultiWatch Pause)
 
-Defines the delay, in seconds, after a signal loss or user interaction before MultiWatch resumes scanning all VFOs.
+Defines the delay, in seconds, after a signal loss or user interaction before **MultiWatch** resumes scanning all VFOs.
 
 **Default value:** `2.0 seconds`
 
@@ -88,7 +97,7 @@ Defines the delay, in seconds, after a signal loss or user interaction before Mu
 
 ## MW Keep VFO
 
-Controls which VFO remains active after a detected signal from MultiWatch is lost.
+Controls which VFO remains active after a detected signal from **MultiWatch** is lost.
 
 - **On**  
   The detected VFO remains active after the signal ends.
