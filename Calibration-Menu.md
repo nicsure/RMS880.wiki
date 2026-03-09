@@ -32,6 +32,8 @@ To calibrate:
 2. Note the **ADC** value shown in the *Extra Info* field
 3. Set **Batt Full** to match that ADC value
 
+This value is typically around **1400**, but may vary slightly between radios.
+
 ---
 
 ## Batt Flat
@@ -47,6 +49,8 @@ To calibrate:
 1. Allow the battery to discharge to this flat state
 2. Note the **ADC** value shown in the *Extra Info* field
 3. Set **Batt Flat** to match that ADC value
+
+This value is typically around **1000**, but may vary significantly between radios.
 
 ---
 
@@ -64,6 +68,8 @@ To calibrate:
 1. Allow the battery to discharge until it reaches the desired *low* state.
 2. Note the **ADC value** shown in the **Extra Info** field.
 3. Set **Batt Low** to match that ADC value.
+
+This value is typically around **1050**, but may vary significantly between radios.
 
 ---
 
