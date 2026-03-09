@@ -49,7 +49,7 @@ Behaviour:
   - Remains on the detected VFO, or
   - Returns to the previously active VFO after the time defined by **MW Pause**
     - Note: if any user interaction occurs before this time elapses, the selection will remain on the detected VFO.
-  - This behaviour is controlled by **MW Keep VFO**.
+    - This behaviour is controlled by **MW Keep VFO**.
   - If the VFO being checked is in [Group Mode](https://github.com/nicsure/RMS880/wiki/Radio-Mode#vfo-modes), **Multiwatch** is set to `Group` and **G-Watch VFOs** permits the VFO to operate in Group-Watch mode, then all channels in the VFO's selected group will also be watched.
     - This function is best used with smaller groups. Since each channel in the group must be scanned individually, larger groups will increase the scan cycle time and may significantly impact signal detection latency.
 
