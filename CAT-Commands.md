@@ -18,9 +18,9 @@ Each command returns a text response that is one of the following:
 - an **acknowledgement**
 - a **reply** to a query
 
-Responses are terminated with `<CR><LF>` (ASCII 13, 10) and followed by the command prompt:
+Responses are terminated with `<CR><LF>` (ASCII 13, 10) and followed by the command prompt (if `E 2` is active):
 
-`cmd: `
+`cmd:`
 
 Each command described below documents its expected responses.
 
