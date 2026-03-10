@@ -2,6 +2,10 @@
 
 ### Radio mode is the default state of the radio when first powered on, the classic “Walkie-Talkie” experience.
 
+The radio mode operates utilising a Radio System on Chip, the Beken BK4819. This chip has many capabilities and it is advised you skim the [Datasheet](https://alfaexploit.com/files/BK4819.pdf).
+
+The frequency range of the radio in this operating mode is from **18 MHz** to **1300 MHz** , however there is a "Dead Spot" from 630 MHz to 756 MHz that the chip cannot receive or transmit on.
+
 While Radio mode shares many similarities with other radio models and firmware, providing a familiar environment, there are some notable differences in how nicFW operates that may feel unfamiliar at first.
 
 ## Positions (VFOs)
