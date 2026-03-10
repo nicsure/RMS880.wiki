@@ -15,7 +15,7 @@ Each VFO can operate in its own independent mode.
 ### VFO Modes
 * Frequency Mode  
 In Frequency Mode, any valid frequency can be manually entered and used. This mode provides full flexibility for direct frequency operation.
-- Valid frequencies are between **18 MHz** to **1300 MHz**
+  - Valid frequencies are between **18 MHz** to **1300 MHz**
 
 * Channel Mode  
 The radio can store up to 999 pre-programmed channels. Channel Mode provides access to these stored channels for quick selection and operation.  
