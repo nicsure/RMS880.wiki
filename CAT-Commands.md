@@ -8,7 +8,7 @@ This is distinct from the **Remote** tab of the RMS, which functions as a screen
 
 ## Connection and framing
 
-Commands are sent as plain text at **38,400 baud** over the standard programming interface and **must** be terminated with a `<CR>` (carriage return, ASCII 13).
+Commands are sent as plain text at **38,400 baud** over the standard programming interface and **must** be terminated with _**ONLY**_ a `<CR>` (carriage return, ASCII 13).
 
 ## Responses and prompt
 
