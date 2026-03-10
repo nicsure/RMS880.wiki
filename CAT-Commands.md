@@ -526,12 +526,15 @@ Queries the current signal and external noise levels being received by the radio
 ## Command Replies
 
 **Command Format:**
-- `E [1 or 0]`
+- `E [0, 1 or 2]`
+- **Default:** `2`
 
-**This command DOES NOT send any responses.**
+**This command DOES NOT send any replies.**
 
-Enables (`E 1`) or disables (`E 0`) responses from other commands and the command prompt.
+Selects how the radio responds to commands.
 
-> WARNING!!  
-> When disabled there will be no command acknowledgments or replies from queries. This means that the host system will not be informed if a command could not be executed properly such as error messages relating to mode mismatches or when attempting to select a non-existent channel or group.
-
+| Value | Result |
+|---|---|
+| 2 | The radio sends replies, queries and errors to commands and also sends the `cmd:` prompt |
+| 1 | The radio sends only replies, queries and errors to commands, but the `cmd:` prompt is NOT sent |
+| 0 | The radio will send NOTHING back to the host at all, no errors, no replies, nothing. |
