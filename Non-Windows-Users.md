@@ -8,16 +8,12 @@ This process is usually familiar to Linux users but can be less intuitive for ma
 
 ---
 
-## Apple Silicon (ARM64) Note
+## Regarding macOS specifically
 
-At present, the **ARM64 (Apple Silicon)** builds of the RMS for macOS are **not functional**. Users should instead use the **x64** version, which works correctly under Rosetta.
-
-ARM64 builds continue to be compiled and released in the hope that the issue can be identified, either by an experienced user or through future fixes in **Avalonia**, the application framework used by the RMS.
-
-Again, I can't afford to drop £1,000 on a new ARM based Mac to investigate this, so it is what it is I'm afraid.
-
----
-
-## macOS Baud Rate Limitation
+At present, the **ARM64 (Apple Silicon)** builds of the RMS for macOS are **not functional**. Users should instead use the **x64** version, which works correctly under Rosetta. ARM64 builds continue to be compiled and released in the hope that the issue can be identified, either by an experienced user or through future fixes in **Avalonia**, the application framework used by the RMS.
 
 For reasons that are still under investigation, macOS versions of the RMS currently operate **only at 38,400 baud**. Higher selectable baud rates are not functional on macOS at this time.
+
+I can't afford to drop £1,000+ on a new ARM based Mac for just testing the RMS, because I CERTAINLY wouldn't use it for anything else. To be quite frank I HATE everything to do with Apple, the company, its products, everything. That's not hyperbole either, those are my genuine feelings. So I'm afraid any kind of macOS specific problems I'm unable to help with. 
+
+
