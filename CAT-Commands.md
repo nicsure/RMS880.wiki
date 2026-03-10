@@ -26,7 +26,7 @@ Each command described below documents its expected responses.
 
 ## Communication check
 
-Sending a single `<CR>` with no command returns only the prompt:
+Sending a single `<CR>` with no command returns only the prompt (providing `E 2` is active):
 
 `cmd: `
 
