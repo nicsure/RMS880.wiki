@@ -85,6 +85,18 @@ Selects which VFOs will perform group watch operations when **MultiWatch** is se
 
 ---
 
+## G-Watch Fast
+
+**Values:** `On`, `Off`
+
+Controls the scan priority used during Group Watch operation.
+
+When set to `On`, Group Watch prioritizes scanning the channels within the selected group over the other VFOs and APRS-999. This improves signal detection speed for larger groups but results in slower response times for the single VFOs and APRS-999.
+
+When set to `Off`, the other single VFOs and APRS-999 are scanned more frequently, keeping them more responsive. The trade-off is that signal detection within the watched group slows down by approximately four times.
+
+---
+
 ## MW Pause (MultiWatch Pause)
 
 Defines the delay, in seconds, after a signal loss or user interaction before **MultiWatch** resumes scanning all VFOs.
