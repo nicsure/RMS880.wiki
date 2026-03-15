@@ -87,7 +87,8 @@ Selects which VFOs will perform group watch operations when **MultiWatch** is se
 
 ## G-Watch Fast
 
-**Values:** `On`, `Off`
+**Values:** `On`, `Off`  
+**Default:** `On`
 
 Controls the scan priority used during Group Watch operation.
 
