@@ -224,7 +224,7 @@ Configures how PTT buttons map to VFOs.
 > ⚠️ **Note**  
 > When Multi PTT is enabled, the short-press and long-press key functions assigned to **S1** and **S2** are unavailable.
 >
-> When using S1 or S2 for transmitting, the main PTT button becomes the key to send a repeater tone.
+> When using S1 or S2 for transmitting, the main PTT button becomes the key to send a repeater tone.  
 > See: [Radio Operation → Repeater Tone](https://github.com/nicsure/RMS880/wiki/Radio-Mode#side-key-s2--repeater-tone)
 
 **Default value:** `Off`
