@@ -157,7 +157,7 @@ Pressing **S2** transmits a **legacy repeater access tone**.
 - Default tone: **1750 Hz**
 - The tone frequency is user-configurable
 
-> **⚠️ Note  **  
+> ⚠️ **Note**  
 > If you are transmitting using S1 or S2 with Multi-PTT, this key gets redefined to the main PTT key.
 
 See:  
