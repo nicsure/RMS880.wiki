@@ -216,6 +216,8 @@ Rapid audio cycling of the entire band.
 
 This is not a scan; the tuner steps through the band as quickly as possible at the current step rate, providing a fast audio sweep. Useful for estimating band activity and locating potentially interesting signals.
 
+This feature also replicates the function of the so called "Spirit Talker" device, a complete load of nonsense, but what the hell.
+
 ---
 
 ### SP-S1
