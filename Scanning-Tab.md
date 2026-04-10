@@ -72,13 +72,13 @@ This can be useful for catching replies during conversations.
 
 # Exclusions Tab
 
-The **Exclusions** tab displays the list of up to **50 ignored frequencies** currently stored in the radio.
+The **Exclusions** tab displays the list of up to **50 ignored frequencies or channels** currently stored in the radio.
 
-Ignored frequencies are added automatically when the user presses `#` on the radio during a scan. Once added, these frequencies are skipped during future scans, which is useful for avoiding nuisance signals.
+Ignored frequencies or channels are added automatically when the user presses `#` on the radio during a scan. Once added, these are skipped during future scans, which is useful for avoiding nuisance signals.
 
-Selecting a slot allows the frequency to be edited, created, or cleared using the controls on the right.
+Selecting a slot allows the frequency or channel to be edited, created, or cleared using the controls on the right.
 
-- Setting a slot’s frequency to **0** disables it and frees the slot for reuse
+- Setting a slot’s frequency & channel to **0** disables it and frees the slot for reuse
 - [Main Menu → Scanning → Save Ignores](https://github.com/nicsure/RMS880/wiki/Scanning-Menu#save-ignores) must be set to `On` for this tab to function.
 
 ---
