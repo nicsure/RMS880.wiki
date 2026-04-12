@@ -62,6 +62,7 @@ Firmware flashing always uses a **fixed baud rate of 115,200**.
 
 ⚠ **Important for macOS users**
 
-On macOS, **38,400 baud** is currently the **only reliable speed**.
+On macOS versions **Tahoe 26.3** or earlier, **38,400 baud** is the **only working speed**.
 
-Higher baud rates do not function correctly at this time. Investigation into the cause is ongoing.
+Faster speeds are working with **Tahoe 26.4** or later. You may need to experiment to find the fastest reliable speed for your system.
+
