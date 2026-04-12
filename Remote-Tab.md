@@ -50,8 +50,22 @@ In addition to mouse interaction, the following keyboard shortcuts are available
 
 ---
 
-## Note regarding PTT
+## Note Regarding PTT Usage with the Remote
 
-The radio transmits a significant amount of RF energy. This energy is capable of disrupting nearby electronics in much the same way an EMP pulse does. This can cause laptops and PCs to crash or reset, USB serial controllers to malfunction and all manner of unpredictable effects.
+The radio emits a significant amount of RF energy during transmission. This energy can interfere with nearby electronic devices in a manner similar to an EMP, potentially causing instability.
 
-If when you engage PTT using the remote everything stops working or other strange things happen this is why. Move the Radio away from your PC/Laptop and use Ferrite clamps on the USB Programming cable to help mitigate this effect. 
+Possible effects include:
+
+- Computers or laptops freezing, crashing, or restarting  
+- USB serial interfaces malfunctioning or disconnecting 
+- Keyboards and mice becoming unresponsive
+- Other unpredictable behaviour in nearby electronics  
+
+If issues occur when engaging PTT via the remote interface, RF interference is the most likely cause.
+
+To reduce these effects:
+
+- Increase the distance between the radio and your computer or laptop  
+- Use ferrite clamps on the USB programming cable  
+- Use an external cable fed antenna rather than one mounted directly on the radio.
+- Use a lower power setting
