@@ -47,3 +47,11 @@ In addition to mouse interaction, the following keyboard shortcuts are available
 | F1                               | S1           |
 | F2                               | S2           |
 | F3                               | EMG          |
+
+---
+
+## Note regarding PTT
+
+The radio transmits a significant amount of RF energy. This energy is capable of disrupting nearby electronics in much the same way an EMP pulse does. This can cause laptops and PCs to crash or reset, USB serial controllers to malfunction and all manner of unpredictable effects.
+
+If when you engage PTT using the remote everything stops working or other strange things happen this is why. Move the Radio away from your PC/Laptop and use Ferrite clamps on the USB Programming cable to help mitigate this effect. 
