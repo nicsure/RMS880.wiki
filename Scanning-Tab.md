@@ -91,6 +91,6 @@ The **Smart List** tab allows these remembered frequencies to be:
 
 - Read from the radio  
 - Inspected and exported  
-- Copied or pasted into the **Channels** tab  
+- Copied and pasted into the **Channels** tab  
 
 This provides a convenient way to turn frequently active scan hits into permanent channels.
