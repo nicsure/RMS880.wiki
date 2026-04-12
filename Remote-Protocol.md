@@ -84,7 +84,7 @@ Different font sizes and symbols must be implemented. All fonts are monospaced. 
 | 37 | Pause Icon |
 | 38 | UP Chevron |
 | 39 | Key Icon |
-| 40 | Circular Arrow |
+| 40 | Circular Arrow (Multiwatch) |
 | 41 | UP Arrow |
 | 42 | DOWN Arrow |
 | 43 | LEFT Arrow |
@@ -103,6 +103,11 @@ Different font sizes and symbols must be implemented. All fonts are monospaced. 
 | 56 | APRS Icon |
 | 57 | APRS Icon With Beacon |
 | 58 | Mute Icon |
+| 59 | ARPS 999 Mode Icon (No Automatic Beacons) |
+| 60 | ARPS 999 Mode Icon (With Automatic Beacons) |
+| 61 | Greyed Out Circular Arrow (Multiwatch Temporarily Disabled) |
+| 62 | Circular Arrow With G (Groupwatch mode) |
+
 
 
 
