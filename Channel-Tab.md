@@ -227,7 +227,7 @@ Options:
 - High
 - Very High
 
-**Zero** is a special diagnostic mode that performs a transmit cycle with little to no RF output.
+**Zero** is a special diagnostic mode that performs a transmit cycle with little to no RF output. This is useful for testing transmit functions like PTT-ID or Roger Beep without actually broadcasting with any significant output.
 
 ---
 
