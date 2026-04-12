@@ -4,7 +4,7 @@ RMS builds for **macOS** and **Linux** are available and linked from the nicFW r
 
 Because the RMS is developed on Windows, packaging non-Windows releases with the correct file permissions and operating-system–specific flags is more complex. As a result, Linux and macOS releases are provided primarily as **`.zip` archives** containing the required binaries and libraries. After extracting these files, users must manually set the appropriate execution permissions.
 
-This process is usually familiar to Linux users but can be less intuitive for macOS users. For this reason, macOS releases are also provided in a standard **App Bundle** format alongside the `.zip` files. However, Mac users must still deal with quarantining and third party app permissions. I do not have the resources to buy a Mac, let alone the ridiculously priced app signing certificates so Mac users are going to need to live with it.
+This process is usually familiar to Linux users but can be less intuitive for macOS users. For this reason, macOS releases are also provided in a standard **App Bundle** format alongside the `.zip` files. However, Mac users must still deal with quarantining and third party app permissions. 
 
 ---
 
