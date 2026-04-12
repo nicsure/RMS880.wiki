@@ -150,7 +150,7 @@ Controls how much inactive VFOs are dimmed relative to the active VFO.
 **Focus Mode:**  
 When set to 10, inactive VFOs are not drawn at all and the active VFO expands to fill the display.
 
-See Also: [Key Functions → Focus Mode](https://github.com/nicsure/RMS880/wiki/Radio-Mode#focuse)
+See Also: [Key Functions → Focus Mode](https://github.com/nicsure/RMS880/wiki/Radio-Mode#focus)
 
 ---
 
