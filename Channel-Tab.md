@@ -49,8 +49,8 @@ This makes it easy to move channel data between RMS, CHIRP, and other compatible
 
 ## Channel List Right-Click Menu
 
-**The channel list provides a context (right-click) menu for managing channels efficiently.**
-
+**The channel list provides a context (right-click) menu for managing channels efficiently.**  
+Note that actions like **Insert** or **Delete** that shift blocks of channels up or down will not affect channel 999, this channel is always left alone.
 
 
 ### Up
@@ -84,13 +84,13 @@ Overwrites channel slots starting at the selected position with the contents of 
 
 ### Insert
 
-Shifts all channels from the selected slot **down by one position**, erasing channel **999** if necessary, and leaves the selected slot empty.
+Shifts all channels from the selected slot **down by one position**, erasing channel **998** if necessary, and leaves the selected slot empty.
 
 
 
 ### Delete
 
-Erases the selected channel and shifts all subsequent channels **up by one position**, leaving channel **999** empty.
+Erases the selected channel and shifts all subsequent channels **up by one position**, leaving channel **998** empty.
 
 
 
