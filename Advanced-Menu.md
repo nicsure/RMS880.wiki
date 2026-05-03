@@ -285,3 +285,13 @@ Because this AFC system actively adjusts reception to “hunt” for the correct
 
 - **Values:** `On`, `Off`  
 - **Default:** `On`
+
+---
+
+## Baud Delay
+
+Controls an acknowledgement delay that radio introduces when changing BAUD rates.  
+If higher speeds are not working correctly in the RMS, try increasing this value.
+
+- **Values:** `100` to `2000` milliseconds  
+- **Default:** `100`
