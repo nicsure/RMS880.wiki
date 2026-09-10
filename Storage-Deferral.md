@@ -1,5 +1,7 @@
 # Storage Deferral Overview
 
+## _Note: Only the RT-880 uses storage deferral. The RT-950 Pro does not need it as it has a software power on/off system. Thus this section is only relevant for the RT-880._
+
 Like a PC, smartphone, or tablet, the radio contains non-volatile storage used to preserve its settings and operational state. Users generally expect the radio to return to the same state it was in when powered off, which means that nearly every user action must be saved, channel changes, frequency adjustments, and configuration updates.  
   
 However, the storage device used in the radio has a limited write endurance, typically rated for approximately 100,000 write cycles. Exceeding this limit can result in permanent storage failure, rendering the radio unusable.  
