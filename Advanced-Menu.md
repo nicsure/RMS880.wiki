@@ -37,7 +37,7 @@ Units are specific to the BK4819; refer to the datasheet for dB equivalents.
 
 ---
 
-## SPI Deferral
+## SPI Deferral _(RT-880 Only)_
 
 Defines how long configuration and state changes remain cached before being written to persistent storage.
 
@@ -57,7 +57,7 @@ Sets how long the detected tone readout remains visible after the signal or tone
 
 ---
 
-## AM AGC Fix
+## AM AGC Fix _(RT-880 Only)_
 
 A common issue with the BK4819 occurs when receiving strong AM signals: the built-in AGC cannot attenuate the signal sufficiently, resulting in overdrive.
 
@@ -69,7 +69,7 @@ When enabled, this setting disables the chip’s AGC in AM mode and replaces it 
 
 ## AM Emulation Notes
 
-The radio chip used in the RT-880 is the Beken BK4819. This chip is only capable of FM transmission.
+The radio chips used in the RT-880 & RT-950 are the Beken BK48x9. These chips are only capable of FM transmission.
 
 The radio attempts a very crude AM transmission emulation using frequency offset and over-modulated FM. While intelligible to a receiving station, audio quality is poor and adjacent-channel interference is likely.
 
