@@ -1,4 +1,4 @@
-# Welcome to the nicFW880 Documentation Wiki
+# Welcome to the nicFW880/950 Documentation Wiki
 
 ---
 
