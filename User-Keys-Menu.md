@@ -28,7 +28,7 @@ The press type is followed by the key identifier:
 - `Grn` — Green key (top-left of the keypad)
 - `Red` — Red key (top-right of the keypad)
 - `0–9`, `*`, `#` — Standard keypad keys
-- `S1` — Middle side button (Under main PTT)
+- `S1` — Side button under main PTT
 - `S2` — `RT-880`:Bottom side button / `RT-950`:Second from bottom
 - `S3` — `RT-950 Only`:Bottom side button
 - `EMG` — `RT-880 Only`:Top round orange button
