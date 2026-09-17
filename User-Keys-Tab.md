@@ -9,8 +9,9 @@ See:
 
 ## Fixed Keys
 
-The following keys have **fixed functionality** and cannot be reassigned:
-
+The following keys have **fixed functionality** and cannot be reassigned:  
+  
+  
 **RT-880(G)**  
 - SP-UP  
 - SP-DOWN  
@@ -19,7 +20,8 @@ The following keys have **fixed functionality** and cannot be reassigned:
 - SP-GREEN  
 - SP-*  
 - SP-#  
-
+  
+  
 **RT-950 Pro**  
 - SP-UP  
 - SP-DOWN  
