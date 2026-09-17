@@ -69,15 +69,15 @@ A `Lightning Bolt` icon will be shown next to the battery readout when the batte
 ---
 
 # Controls
-## SP-RED
+## SP-RED (_RT-880_) | SP-VM (_RT-950_)
 Switches the active position (VFO) between Frequency, Channel, and Group modes.
 * To switch to Channel Mode, at least one pre-programmed channel must exist.
 * To switch to Group Mode, at least one pre-programmed channel must be assigned to a group.
 
-## SP-#
+## SP-# (_RT-880)_ | SP-ABC (_RT-950_)
 Cycles the active position (VFO) between A, B, and C.
 
-> nicFW has historically used the above key combinations consistently across all supported radios.
+> Note: RT-880 only. nicFW has historically used the above key combinations consistently across all supported radios.
 However, the RT-880’s native firmware implements these functions in reverse. To accommodate this difference, a setting is provided to swap the behavior of SP-RED and SP-#.  
 See: [Main Menu → Advanced → #/Red Mode](https://github.com/nicsure/RMS880/wiki/Advanced-Menu#red-mode)
 
@@ -93,6 +93,13 @@ Behaviour depends on the active mode:
 See: [Main Menu → VFO → Step](https://github.com/nicsure/RMS880/wiki/VFO-Menu#step)
 * Channel Mode : Selects the next or previous pre-programmed channel.
 * Group Mode : Selects the next or previous pre-programmed channel that is a member of the currently selected group.
+
+## LEFT / RIGHT (_RT-950 Only_)
+Behaviour depends on the active mode:
+* Frequency Mode : Increases or decreases the active position’s frequency by 10 times the configured step size.
+See: [Main Menu → VFO → Step](https://github.com/nicsure/RMS880/wiki/VFO-Menu#step)
+* Channel Mode : Skips 10 channels back or forward.
+* Group Mode : Selects the next or previous group.
 
 ## PTT (or Muti-PTT)
 If transmission is permitted, begins transmitting on the selected frequency or channel _(on the relevant VFO in the case of Multi-PTT)_.  
@@ -113,7 +120,7 @@ _If the entered channel does not exist, the closest configured channel is select
 * Group Mode
 Functions the same as Channel Mode. If the entered channel is not a member of the selected group, the closest channel within that group will be selected instead.
 
-## 0 and * (Group Mode Only)
+## 0 and * (_RT-880 Group Mode Only_)
 Selects the previous or next group.
 
 ---
@@ -250,7 +257,7 @@ See : [Radio → Scanning → Channel/Group Scan](https://github.com/nicsure/RMS
 Default Key: LP-4  
 Available in Frequency Mode only. Starts a scan using the current VFO settings, rather than the scan settings defined in the menu.
 
-## Shut Down
+## Shut Down (_RT-880 Only_)
 Default Key: LP-EMG  
 Places the radio into a safe shutdown state so it may be powered off. This is only required when the red flash deferral icon is displayed.  
 See [Radio → Storage Deferral](https://github.com/nicsure/RMS880/wiki/Storage-Deferral)
