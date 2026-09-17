@@ -11,6 +11,8 @@ See:
 
 The following keys have **fixed functionality** and cannot be reassigned:
 
+**RT-880(G)**
+
 - SP-UP  
 - SP-DOWN  
 - SP-0 to SP-9  
@@ -18,5 +20,17 @@ The following keys have **fixed functionality** and cannot be reassigned:
 - SP-GREEN  
 - SP-*  
 - SP-#  
+
+**RT-950 Pro**
+
+- SP-UP  
+- SP-DOWN  
+- SP-LEFT
+- SP-RIGHT  
+- SP-0 to SP-9  
+- SP-GREEN  
+- SP-ABC
+- SP-VM
+
 
 ---
