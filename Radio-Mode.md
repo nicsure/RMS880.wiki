@@ -89,14 +89,14 @@ Opens the Function Menu.
 
 ## UP / DOWN
 Behaviour depends on the active mode:
-* Frequency Mode : Increases or decreases the active position’s frequency by the configured step size.
+* Frequency Mode : Increases or decreases the active position’s frequency by the configured step size.  
 See: [Main Menu → VFO → Step](https://github.com/nicsure/RMS880/wiki/VFO-Menu#step)
 * Channel Mode : Selects the next or previous pre-programmed channel.
 * Group Mode : Selects the next or previous pre-programmed channel that is a member of the currently selected group.
 
 ## LEFT / RIGHT (_RT-950 Only_)
 Behaviour depends on the active mode:
-* Frequency Mode : Increases or decreases the active position’s frequency by 10 times the configured step size.
+* Frequency Mode : Increases or decreases the active position’s frequency by 10 times the configured step size.  
 See: [Main Menu → VFO → Step](https://github.com/nicsure/RMS880/wiki/VFO-Menu#step)
 * Channel Mode : Skips 10 channels back or forward.
 * Group Mode : Selects the next or previous group.
