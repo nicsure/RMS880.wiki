@@ -81,10 +81,10 @@ Cycles the active position (VFO) between A, B, and C.
 However, the RT-880’s native firmware implements these functions in reverse. To accommodate this difference, a setting is provided to swap the behavior of SP-RED and SP-#.  
 See: [Main Menu → Advanced → #/Red Mode](https://github.com/nicsure/RMS880/wiki/Advanced-Menu#red-mode)
 
-## SP-GREEN
+## `RT-880`:SP-GREEN / `RT-950-Pro`:SP-BLUE
 Opens the Main Menu.
 
-## LP-GREEN
+## `RT-880`:LP-GREEN / `RT-950-Pro`:LP-BLUE
 Opens the Function Menu.
 
 ## UP / DOWN
