@@ -71,13 +71,15 @@ When enabled, this setting disables the chip’s AGC in AM mode and replaces it 
 
 The radio chips used in the RT-880 & RT-950 are the Beken BK48x9. These chips are only capable of FM transmission.
 
+_(RT-880)_
 The radio attempts a very crude AM transmission emulation using frequency offset and over-modulated FM. While intelligible to a receiving station, audio quality is poor and adjacent-channel interference is likely.
-
 This feature is **not recommended** for practical operation.
 
+_(RT-950 Pro)_
+The RT-950-Pro does this differently. It doesn't use the FM adjacent trick that the 880 does. It attempts to modulate a carrier by adjusting the output power. This is much closer to real AM. However, it's still far from perfect.
 ---
 
-## AM Hack Transpose
+## AM Hack Transpose _(RT-880 Only)_
 
 Defines the frequency offset used for AM emulation.
 
@@ -88,7 +90,7 @@ Defines the frequency offset used for AM emulation.
 
 ---
 
-## AM Hack Displacement
+## AM Hack Displacement _(RT-880 Only)_
 
 Defines the FM deviation used for AM emulation. Uses the same units as **TX Deviation**.
 
@@ -96,6 +98,30 @@ Defines the FM deviation used for AM emulation. Uses the same units as **TX Devi
 - **Default:** 99
 
 ---
+## AM TX Range _(RT-950 Pro Only)_
+
+Defines the vertical window around the TX audio waveform used to control the modulation. In effect, it functions like an inverted microphone gain control: a smaller value produces a tighter window and therefore higher modulation, making the audio louder.
+
+If the value is set too low for the TX audio level, the waveform will exceed the window and be clipped.
+
+- **Units:** 12 bit ADC units
+- **Range:** 100 to 3,000  
+- **Default:** 512
+
+---
+
+## AM TX Period _(RT-950 Pro Only)_
+
+Defines the length of the software PWM period used to modulate the TX output power and produce amplitude modulation.
+
+A larger value gives the PWM more time to affect the output power during each cycle, producing stronger power deflection. However, because the PWM now operates at a lower rate, increasing this value can reduce audio fidelity.
+
+- **Units:** 100 nano second units.
+- **Range:** 100–3000  
+- **Default:** 1400
+
+---
+
 
 ## Noise Gate
 
