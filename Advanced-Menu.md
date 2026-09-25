@@ -201,7 +201,7 @@ Increasing the value raises the maximum audio output, which can be helpful in no
 
 ---
 
-## #/Red Mode
+## #/Red Mode _(RT-880 Only)_
 
 Swaps the functions of `SP-#` and `SP-RED`.
 
