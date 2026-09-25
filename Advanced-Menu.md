@@ -101,7 +101,7 @@ Defines the FM deviation used for AM emulation. Uses the same units as **TX Devi
 ---
 ## AM TX Range _(RT-950 Pro Only)_
 
-Defines the vertical window around the TX audio waveform used to control the modulation. In effect, it functions like an inverted microphone gain control: a smaller value produces a tighter window and therefore higher modulation, making the audio louder.
+Defines the vertical normalization window around the TX audio waveform used to control the modulation. In effect, it functions like an inverted microphone gain control: a smaller value produces a tighter window and therefore higher modulation, making the audio louder.
 
 If the value is set too low for the TX audio level, the waveform will exceed the window and be clipped.
 
