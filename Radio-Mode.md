@@ -106,7 +106,7 @@ If transmission is permitted, begins transmitting on the selected frequency or c
 Also see: [Main Menu → VFO → Multi-PTT](https://github.com/nicsure/RMS880/wiki/VFO-Menu#multi-ptt)
 
 ## Numeric Keys (0–9)
-(Note: 0 is not used for channel selection in Group Mode)
+(Note: 0 is not used for channel selection in Group Mode on the RT-880)
 * Frequency Mode  
 Begins entry of a new frequency. The first key pressed becomes the first digit; subsequent keys enter additional digits.  
 Press * to enter a decimal point  
