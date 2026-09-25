@@ -74,9 +74,10 @@ The radio chips used in the RT-880 & RT-950 are the Beken BK48x9. These chips ar
 _(RT-880)_
 The radio attempts a very crude AM transmission emulation using frequency offset and over-modulated FM. While intelligible to a receiving station, audio quality is poor and adjacent-channel interference is likely.
 This feature is **not recommended** for practical operation.
-
+  
 _(RT-950 Pro)_
 The RT-950-Pro does this differently. It doesn't use the FM adjacent trick that the 880 does. It attempts to modulate a carrier by adjusting the output power. This is much closer to real AM. However, it's still far from perfect.
+
 ---
 
 ## AM Hack Transpose _(RT-880 Only)_
