@@ -76,7 +76,7 @@ The radio attempts a very crude AM transmission emulation using frequency offset
 This feature is **not recommended** for practical operation.
   
 _(RT-950 Pro)_
-The RT-950-Pro does this differently. It doesn't use the FM adjacent trick that the 880 does. It attempts to modulate a carrier by adjusting the output power. This is much closer to real AM. However, it's still far from perfect.
+The RT-950-Pro does this differently. It doesn't use the FM adjacent trick that the 880 does. It modulates a carrier by adjusting the output power (and thus the amplitude). Meaning the 950 is real AM rather than the hack the 880 uses.
 
 ---
 
@@ -103,23 +103,11 @@ Defines the FM deviation used for AM emulation. Uses the same units as **TX Devi
 
 Defines the vertical normalization window around the TX audio waveform used to control the modulation. In effect, it functions like an inverted microphone gain control: a smaller value produces a tighter window and therefore higher modulation, making the audio louder.
 
-If the value is set too low for the TX audio level, the waveform will exceed the window and be clipped.
+If the value is set too low for the TX audio level, the waveform will exceed the window and be clipped resulting in distortion.
 
 - **Units:** 12 bit ADC units
 - **Range:** 100 to 3,000  
-- **Default:** 512
-
----
-
-## AM TX Period _(RT-950 Pro Only)_
-
-Defines the length of the software PWM period used to modulate the TX output power and produce amplitude modulation.
-
-A larger value gives the PWM more time to affect the output power during each cycle, producing stronger power deflection. However, because the PWM now operates at a lower rate, increasing this value can reduce audio fidelity.
-
-- **Units:** 100 nano second units.
-- **Range:** 100–3000  
-- **Default:** 1400
+- **Default:** 256
 
 ---
 
