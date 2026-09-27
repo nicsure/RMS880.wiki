@@ -72,11 +72,18 @@ When enabled, this setting disables the chip’s AGC in AM mode and replaces it 
 The radio chips used in the RT-880 & RT-950 are the Beken BK48x9. These chips are only capable of FM transmission.
 
 _(RT-880)_
-The radio attempts a very crude AM transmission emulation using frequency offset and over-modulated FM. While intelligible to a receiving station, audio quality is poor and adjacent-channel interference is likely.
+The RT-880 attempts a crude emulation of AM transmission by combining frequency offset with heavily over-modulated FM.
+
+This produces a large deviation in the carrier frequency as the signal is modulated. As the carrier swings above and below the AM receiver’s tuned frequency, the signal moves into and out of the receiver’s passband. This causes the apparent received signal strength to vary.
+
+The AM receiver interprets these variations in signal strength as changes in amplitude, effectively recovering the original modulation from the FM signal.
+
+
+While intelligible to a receiving station, audio quality is poor and adjacent-channel interference is likely.
 This feature is **not recommended** for practical operation.
   
 _(RT-950 Pro)_
-The RT-950-Pro does this differently. It doesn't use the FM adjacent trick that the 880 does. It modulates a carrier by adjusting the output power (and thus the amplitude). Meaning the 950 is real AM rather than the hack the 880 uses.
+The RT-950-Pro does this differently. It doesn't use the FM adjacent trick that the 880 does. It modulates a carrier by adjusting the output power (and thus the amplitude). Meaning the 950 produces true AM rather than the hack the 880 uses.
 
 ---
 
