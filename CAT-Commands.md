@@ -20,7 +20,8 @@ Each command returns a text response that is one of the following:
 
 Responses are terminated with `<CR><LF>` (ASCII 13, 10) and followed by the command prompt (if `E 2` is active):
 
-`cmd:`
+`cmd:`  
+The command prompt is not followed by a CRLF, it is just the 4 ASCII characters 'c','m','d',':'
 
 Each command described below documents its expected responses.
 
