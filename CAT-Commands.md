@@ -37,6 +37,7 @@ Implementations are encouraged to do this to confirm valid communication before 
 
 > ⚠️ Note: The list below documents all currently available CAT commands.  
 > Additional commands may be introduced in future revisions based on user requests.
+> It is also worth noting that responses to commands and to queries are authoritative, the sent command parameters are NOT, the radio may send different responses to the ones requested in the command.
 
 ## RX Frequency
 
