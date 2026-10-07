@@ -134,8 +134,11 @@ Selects one of four preset envelopes used to modulate the carrier to produce AM 
 - 0 : Long period + short post-amble
 - 1 : Long period + Long post-amble
 - 2 : Short period + Short post-amble
-- 3 : Short period + Long post-amble
-
+- 3 : Short period + Long post-amble  
+  
+Short periods produce cleaner but quieter audio.  
+Short post-ambles result in louder audio but with reduced output power.
+  
 - **Range:** 0 to 3
 - **Default:** 3
 
