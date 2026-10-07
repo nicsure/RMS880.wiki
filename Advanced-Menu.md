@@ -67,21 +67,26 @@ When enabled, this setting disables the chip’s AGC in AM mode and replaces it 
 
 ---
 
-## AM Emulation Notes
+## AM/DSB Emulation Notes
 
 The radio chips used in the RT-880 & RT-950 are the Beken BK48x9. These chips are only capable of FM transmission.
 
 ### _(RT-880)_
 The RT-880 attempts a crude emulation of AM transmission by combining frequency offset with heavily over-modulated FM.
 This produces a large deviation in the carrier frequency as the signal is modulated. As the carrier swings above and below the AM receiver’s tuned frequency, the signal moves into and out of the receiver’s passband. This causes the apparent received signal strength to vary.
-The AM receiver interprets these variations in signal strength as changes in amplitude, effectively recovering the original modulation from the FM signal.
-
-
+The AM receiver interprets these variations in signal strength as changes in amplitude, effectively recovering the original modulation from the FM signal.  
+  
 While intelligible to a receiving station, audio quality is poor and adjacent-channel interference is likely.
 This feature is **not recommended** for practical operation.
-  
+   
+The 880 cannot produce DSB TX  
+
 ### _(RT-950 Pro)_ 
 The RT-950-Pro does this differently. It doesn't use the FM adjacent trick that the 880 does. It modulates a carrier by adjusting the output power (and thus the amplitude). Meaning the 950 produces true AM rather than the hack the 880 uses.
+
+DSB is tricker and is currently still highly experimental, so it is not ready for actual use yet.  
+  
+The BK4829 is reasonably quick to respond to output power changes, but the PA lags very slightly. This is fine for AM because the whole thing gets smoothed out by the filtering stages. For DSB however, the power swings need to be much greater, essentially from 0% to 100%. This presents a problem, as the PA typically requires a short period to "get going" so to speak. So falling to 0% on no audio input produces a significant power drop and harsh ramps. To combat this, the DSB system maintains a very low output carrier at zero audio level to prevent the PA "falling asleep". This very low power carrier would not propagate very far, so to a distant station it would be non-existent, but to a very close by receiver (such as when testing/evaluating), the carrier will be detected resulting in an audible whine. It is recommended when performing such tests, that the receiving radio's RF-Gain control be adjusted down until the whine is not perceptible.
 
 ---
 
