@@ -104,7 +104,7 @@ Defines the FM deviation used for AM emulation. Uses the same units as **TX Devi
 - **Default:** 99
 
 ---
-## AM TX Range _(RT-950 Pro Only)_
+## AM/DSB TX Range _(RT-950 Pro Only)_
 
 Defines the vertical normalization window around the TX audio waveform used to control the modulation. In effect, it functions like an inverted microphone gain control: a smaller value produces a tighter window and therefore higher modulation, making the audio louder.
 
@@ -116,6 +116,39 @@ If the value is set too low for the TX audio level, the waveform will exceed the
 
 ---
 
+## AM/DSB Mic Gain _(RT-950 Pro Only)_
+
+This setting adjusts the microphone pre-amplifier stage specifically for AM/DSB TX audio, so is more like a conventional Mic Gain control.   
+Typically, you would find a balance between this and AM TX Range above for optimum results. Experimentation is the key.
+
+- **Range:** 0 to 15  
+- **Default:** 8
+
+
+---
+
+## AM Envelope  _(RT-950 Pro Only)_
+
+Selects one of four preset envelopes used to modulate the carrier to produce AM transmission.
+
+- 0 : Long period + short post-amble
+- 1 : Long period + Long post-amble
+- 2 : Short period + Short post-amble
+- 3 : Short period + Long post-amble
+
+- **Range:** 0 to 3
+- **Default:** 3
+
+---
+
+## DSB Phase Frequency _(RT-950 Pro Only)_
+
+Controls the momentary frequency shift required to affect the RF phase by 180 degrees on zero crossing of the audio waveform.
+
+- **Range:** 0.00 to 41.00 MHz
+- **Default:** 3
+
+---
 
 ## Noise Gate
 
