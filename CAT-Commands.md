@@ -555,6 +555,27 @@ Since the protocol is fully transactional, the radio does not send unprompted da
 
 ---
 
+## Changing Settings
+
+**Command Format:**  
+- `W AAAA C [VVVVV]`  
+Where:  
+AAAA is the settings offset.  
+C is the byte count (1 = Single unsigned byte, 2 = 16 bit unsigned little endian, 4 = 32 bit unsigned little endian)  
+VVVVV is the value to change the setting to, if omitted, the command acts as a query of the setting offset.
+Note: All values must contain the correct number of digits, 4 for offset, 1 for byte count and 5 for value, use leading zeros. Values should be supplied in decimal. When the setting requires a signed negative value, the corresponding unsigned value should be sent. For example: -2 is 65534 for a 16 bit value. Responses also follow the same negative behaviour. Every multi-byte setting will have an offset value that is an integer multiple of the byte count. I.e. 16 bit settings will always have an even offset, 32 bit settings will always have an offset that is a multiple of 4.
+  
+**Command Responses:**
+- `W AAAA VVVVV` = Change Applied, also sent as a response to a query.
+- `E Offset invalid`
+- `E Byte count invalid`
+  
+Changing settings can be dangerous. If the wrong offset, invalid values or incorrect byte count is used it will change unintended settings values resulting in seemingly random problems.
+  
+As it is a large undertaking to document every setting offset, size and valid values, for now, please post requesting this information until a comprehensive list can be published.
+
+---
+
 ## Command Replies
 
 **Command Format:**
