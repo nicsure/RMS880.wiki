@@ -538,9 +538,18 @@ Queries the current state of the radio's squelch.
 - `D XXX YYY`  
 Where XXX is the current signal level and YYY is the external noise level.  
 Values are 3 digits with leading zeros.  
-Units are in the BK4819's register format.  
-* Divide by 2 and subtract 160 to convert to dBm
-
+Units are in the BK4819's register format, these are half dBm units with a positive offset of 160.
+* Divide by 2 then subtract 160 to convert to dBm
+* Signal meter S-Units are defined as 6 dBm per S unit above the natural signal floor of the band.
+  - 0 Mhz to 107 MHz : -115 dBm
+  - 107 Mhz to 137 MHz : -105 dBm
+  - 137 Mhz to 173 MHz : -110 dBm
+  - 173 Mhz to 350 MHz : -126 dBm
+  - 350 Mhz to 400 MHz : -123 dBm
+  - 400 Mhz to 470 MHz : -124 dBm
+  - 470 Mhz to 671 MHz : -129 dBm
+  - 671 MHz and above : -135 dBm  
+  
 Queries the current signal and external noise levels being received by the radio.  
 
 ---
