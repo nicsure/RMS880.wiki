@@ -33,6 +33,14 @@ Sending a single `<CR>` with no command returns only the prompt (providing `E 2`
 
 Implementations are encouraged to do this to confirm valid communication before sending commands.
 
+## General info
+
+Unless otherwise stated, all numerical values are decimal. Numerical values must always have the correct number of digits, left side zero padding must be used when the value has less digits than the amount required.  
+  
+Implementations are encouraged to use the detection of a CR (ASCII 13) **ONLY** to detect the end of a response string. At all other times both CR and LF character should be ignored. They are sent to make operation via a terminal emulator more visually friendly.  
+  
+All text communication is plain 8 bit ASCII, only characters from 'Space' (ASCII 32) to '~' (ASCII 126) are accepted.  
+
 ---
 
 > ⚠️ Note: The list below documents all currently available CAT commands.  
