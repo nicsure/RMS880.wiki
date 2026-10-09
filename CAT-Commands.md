@@ -121,15 +121,16 @@ T
 
 **Command Responses:**
 - `V X`  
-Where X is the VFO actually switched to or the reply to a query. Sometimes the system may not allow a switch to a particular VFO.
+Where X is the VFO actually switched to ('A', 'B' or 'C') or the reply to a query. Sometimes the system may not allow a switch to a particular VFO.
 - `E Invalid VFO`  
 If the VFO number was incorrectly formatted or outside the valid range of 1 to 3
 
-Sets or queries the currently active VFO.
+Sets or queries the currently active VFO.  
+Note that while 1,2,3 and A,B,C can be used as valid parameters, the response is always A,B or C.
 
 ### Setting the Active VFO
 
-The active VFO may be selected using either numeric or letter identifiers:
+The active VFO may be selected using either numeric or letter identifiers, however the response is always a letter:
 
 - `1` or `A` → VFO-A  
 - `2` or `B` → VFO-B  
@@ -174,7 +175,7 @@ Sets or queries the operating mode of the currently active VFO.
 
 ### Setting the mode
 
-The active VFO's mode may be set using either numeric or letter identifiers:
+The active VFO's mode may be set using either numeric or letter identifiers, however the response is always a number:
 
 - `0` or `V` → Frequency Mode  
 - `1` or `C` → Channel Mode  
@@ -522,6 +523,24 @@ Units are in the BK4819's register format.
 * Divide by 2 and subtract 160 to convert to dBm
 
 Queries the current signal and external noise levels being received by the radio.  
+
+---
+
+## Squelch, Signal & ExNoise
+
+**Command Format:**  
+- `Z`
+
+**Command Responses:**
+- `Z S XXX YYY` 
+Where:  
+S is the Squelch State  
+XXX is the signal level  
+YYY is the ex-noise level  
+ 
+Response values are the same as the individual request formats for `Squelch` and `Signal & ExNoise` described above.
+
+Since the protocol is fully transactional, the radio does not send unprompted data. This means that in order to keep track of Squelch state and the RSSI/Ex-Noise levels. It is necessary to continually poll the radio. Doing this with two separate commands is not ideal. This command combines both S and D commands into a single command to simplify polling.
 
 ---
 
