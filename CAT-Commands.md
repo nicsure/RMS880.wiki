@@ -482,10 +482,10 @@ If a value other than those allowed was supplied.
 If the command was malformed.
 
 Triggers and Releases any of the keypad buttons.  
-Short and Long presses are the duty of the implementing system with respect to timing.
+Short and Long presses are the duty of the implementing system with respect to timing. A long press should be held for 0.8 seconds at least before releasing. A single press should be held and released in 0.1 seconds.
 
 > Note regarding Multi-PTT:
-> - Use `P S` and `P T` to engage Multi-PTT on VFO-B and VFO-C.
+> - Use `P S` and `P T` to engage Multi-PTT on VFO-B and VFO-C if Multi-PTT is enabled. However it is recommended that single PTT mode be used with CAT control.
 > - Use `P X` to release Multi-PTT on VFO-B and VFO-C.
 
 | Value | Key |
@@ -501,6 +501,8 @@ Short and Long presses are the duty of the implementing system with respect to t
 | T | S2 |
 | E | EMG |
 | X | RELEASE KEY |
+  
+Key presses are intended as a stop-gap feature for implementations to define key macros for changing settings or activating functions not yet supported by the CAT system. Key macros are not always guaranteed to function due to the state of the radio and the lack of responses to verify the change. It is thus recommended that a particular function be requested for inclusion in the CAT protocol and this system be used only as a temporary work-around.
 
 ---
 
