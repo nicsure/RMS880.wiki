@@ -193,7 +193,9 @@ Sets the active VFO to Group Mode.
 M V
 ```
 
-Sets the active VFO to Frequency Mode.
+Sets the active VFO to Frequency Mode.  
+
+Note: The radio may sometimes refuse to switch to a particular mode. This can happen for example if no channels/groups are programmed into the radio, thus it cannot switch to channel or group modes in this case. The reply will indicate if the mode switch succeeded or not.
 
 ### Querying the Active VFO's Mode
 
