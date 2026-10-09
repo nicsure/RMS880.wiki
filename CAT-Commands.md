@@ -55,7 +55,7 @@ Sets or queries the currently active VFO's **receive frequency** in Hz.
 ### Setting the RX Frequency
 
 - If the VFO is in **Channel** or **Group** mode, the selected pre-programmed channel’s RX frequency will be permanently updated to the specified value.
-- The **TX frequency automatically follows** the RX frequency and preserves any configured offset.
+- The **TX frequency automatically follows** the RX frequency and preserves any configured offset. Implementations need to take this into account. It is recommended that after an RX frequency being set, the TX frequency is subsequently queried and updated appropriately.
 - The frequency **must** be supplied in the exact format shown.
 - Leading and trailing zeros are required.
 
