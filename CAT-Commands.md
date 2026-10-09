@@ -570,7 +570,7 @@ Note: All values must contain the correct number of digits, 4 for offset, 1 for 
 - `W AAAA VVVVV` = Change Applied, also sent as a response to a query.
 - `E Invalid parameters`
   
-Changing settings can be dangerous. If the wrong offset, invalid values or incorrect byte count is used it will change unintended settings values resulting in seemingly random problems.
+Changing settings can be dangerous. If the wrong offset, invalid values or incorrect byte count is used it will change unintended settings values and/or set values outside the valid range resulting in seemingly random problems.
   
 As it is a large undertaking to document every setting offset, size and valid values, for now, please post requesting this information until a comprehensive list can be published.
 
