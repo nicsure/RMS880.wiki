@@ -257,8 +257,12 @@ C
 - `Q [0 to 3]`
 
 **Command Responses:**
-- `Q X`  
-Where X is the actual modulation switched to (0 to 2) or the response to a query.
+- `Q X [A]`  
+Where:  
+X is the actual modulation switched to (0 to 2) or the response to a query.  
+A is appended when the modulation was selected automatically by the radio, otherwise if the modulation mode is set explicitly, the A is not present.  
+Note: The radio may disallow certain modulation modes in some cases. If this happens the reply will return a different modulation value from the one selected.  
+
 - `E Invalid Modulation Mode`  
 If the input was incorrectly formatted or outside the valid range of 0 to 3.
 - `E Invalid Modulation`  
@@ -306,8 +310,11 @@ Q
 - `B [W, N, A]`
 
 **Command Responses:**
-- `B X`  
-Where X is the actual bandwidth switched to (W or N) or the response to a query.
+- `B X [A]`  
+Where:  
+X is the actual bandwidth switched to (W or N) or the response to a query.
+A is appended when the bandwidth was selected automatically by the radio, otherwise if the bandwidth is set explicitly, the A is not present.  
+Note: The radio may disallow certain bandwidth settings in some cases. If this happens the reply will return a different bandwidth value from the one selected.  
 - `E Invalid Bandwidth Value`  
 If the input was incorrectly formatted or outside the valid values (W, N, A)
 - `E Invalid Bandwidth Syntax`  
@@ -532,7 +539,7 @@ Queries the current signal and external noise levels being received by the radio
 - `Z`
 
 **Command Responses:**
-- `Z S XXX YYY` 
+- `Z S XXX YYY`  
 Where:  
 S is the Squelch State  
 XXX is the signal level  
