@@ -2,13 +2,13 @@
 
 ## Overview
 
-**CAT (Computer Aided Transceiver)** allows a radio to be remotely controlled by a host machine over a serial connection using structured command/response messages.
+**CAT (Computer Aided Transceiver)** allows a radio to be remotely controlled by a host machine over a serial/BTLE connection using structured command/response messages.
 
 This is distinct from the **Remote** tab of the RMS, which functions as a screen and keypad mirroring system. CAT operates using a command-driven control paradigm instead.
 
 ## Connection and framing
 
-Commands are sent as plain text at **38,400 baud** over the standard programming interface and **must** be terminated with _**ONLY**_ a `<CR>` (carriage return, ASCII 13).
+Commands are sent as plain text at **38,400 baud** over the standard programming interface or at **9,600 baud** over BTLE, and **must** be terminated with _**ONLY**_ a `<CR>` (carriage return, ASCII 13).
 
 ## Responses and prompt
 
@@ -39,7 +39,7 @@ Unless otherwise stated, all numerical values are decimal. Numerical values must
   
 Implementations are encouraged to use the detection of a CR (ASCII 13) **ONLY** to detect the end of a response string. At all other times both CR and LF character should be ignored. They are sent to make operation via a terminal emulator more visually friendly.  
   
-All text communication is plain 8 bit ASCII, only characters from 'Space' (ASCII 32) to '~' (ASCII 126) are accepted.  
+All text communication is plain 8 bit ASCII, only characters from 'Space' (ASCII 32) to '~' (ASCII 126) and 'CR' (ASCII 13) are accepted.  
 
 ---
 
