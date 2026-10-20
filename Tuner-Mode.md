@@ -27,11 +27,14 @@ See: [Main Menu → Advanced → LW Start](https://github.com/nicsure/RMS880/wik
 
 Tuner Mode can optionally display a **spectrum scope** showing activity around the tuned frequency while simultaneously receiving audio. This feature has several important limitations:
 
+- **Relevant to the RT-880 only**.
 - On the **FM Broadcast band**, the scope functions correctly using only a single antenna.
 - On **Short Wave 3**, the scope requires **dual antennas** and only operates correctly on frequencies **above 18 MHz**.
 - The spectrum scope uses the **BK4819 radio SoC** to scan surrounding frequencies rather than the Si4732 tuner.
 
 Because of this architecture, enabling the scope may introduce **audible interference**. The scope can be disabled if this interference becomes undesirable (see controls below).
+
+The scope will only function on the FM-Broadcast band on the RT-950 Pro.
 
 ---
 
