@@ -1,7 +1,7 @@
 ## Tuner Mode Overview
 
 Tuner Mode is a receive-only operating mode that utilizes the highly flexible **Si4732 tuner chip** built into the RT-880. This mode supports reception of **Broadcast FM**, **Long Wave (LW)**, **Medium Wave (MW)**, and **Short Wave (SW)** radio bands.  
-Some bands require the use of a **secondary antenna**, as detailed below.  
+With the RT-880 only, some bands require the use of a **secondary antenna**, as detailed below.  
 
 By default, the tuner is started by a long press of the 8 key.
 
