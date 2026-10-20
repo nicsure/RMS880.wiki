@@ -109,12 +109,12 @@ The current BFO value is displayed at the bottom of the display as `BFO: +000`.
 
 ---
 
-### SP-GREEN
+### SP-GREEN (RT-880) / SP-BLUE (RT-950 Pro)
 Opens the **Main Menu**
 
 ---
 
-### LP-GREEN
+### LP-GREEN (RT-880) / LP-BLUE (RT-950 Pro)
 Opens the **Tuner Function Menu**, which lists all available tuner functions along with their associated key presses.
 
 - Functions may also be executed by selecting them and pressing `GREEN`
@@ -127,7 +127,7 @@ Resets the BFO fine-tune value back to zero.
 
 ---
 
-### SP-RED
+### SP-RED (RT-880) / SP-V/M (RT-950 Pro)
 Toggles between **Frequency Mode** and **Channel Mode**.
 
 - Tuner channels share the same 999 slots as Radio Mode channels
@@ -202,13 +202,13 @@ The current bandwidth is displayed as `BW: X kHz`.
 
 ---
 
-### SP-EMG
+### SP-EMG (RT-880) / SP-S3 (RT-950 Pro)
 Toggles between **Day** and **Night** display modes.  
 Duplicate function of [Key Functions → Day / Night Mode](https://github.com/nicsure/RMS880/wiki/Radio-Mode#day--night-mode).
 
 ---
 
-### LP-RED
+### LP-RED (RT-880) / SP-RED (RT-950 Pro)
 Exits Tuner Mode and returns to Radio Mode.
 
 ---
@@ -222,7 +222,7 @@ This feature also replicates the function of the so called "Spirit Talker" devic
 
 ---
 
-### SP-S1
+### SP-S1 (RT-880) / SP-ABC (RT-950 Pro)
 Cycles between available bands: **FM, LW, MW, SW1, SW2, SW3**.  
 The band name is displayed above the tuned frequency.
 
