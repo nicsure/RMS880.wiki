@@ -9,9 +9,9 @@ By default, the tuner is started by a long press of the 8 key.
 
 ### Available Bands
 
-| Band | Frequency Range | Modulation | Antenna |
+| Band | Frequency Range | Modulation | Antenna (RT-880 Only)|
 |-----|-----------------|------------|---------|
-| Broadcast FM | 64 – 108 MHz | Wideband FM | Primary Antenna (RT-880 Only)|
+| Broadcast FM | 64 – 108 MHz | Wideband FM | Primary Antenna|
 | Long Wave (LW) | 103 – 522 kHz | AM / USB / LSB / CW | Secondary Antenna |
 | Medium Wave (MW) | 530 – 1700 kHz | AM / USB / LSB / CW | Secondary Antenna |
 | Short Wave 1 | 1.700 – 6.000 MHz | AM / USB / LSB / CW | Secondary Antenna |
