@@ -13,6 +13,11 @@ All packets begin with:
 - **Signature byte:** `0xAA`
 - **Command ID byte**
 
+And end with
+
+- **Signature byte:** `0x55`
+
+
 Any following data is command-specific.
 
 - All multi-byte values are **little endian**
