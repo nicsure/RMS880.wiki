@@ -30,10 +30,22 @@ Sets the maximum continuous transmission time, in seconds.
 
 Adjusts the sensitivity of the radio’s microphone.
 
-- Range: **0** (minimum gain) to **31** (maximum gain)
+- RT-880 - Range: **0** (minimum gain) to **31** (maximum gain)
+- RT-950 Pro - Range: **0** (minimum gain) to **63** (maximum gain)
 - This is a relative level with no physical unit
 
 **Default value:** `25`
+
+---
+
+## Mic Boost (RT-950 Pro Only)
+
+An additional microphone adjustment that increases the pre-emphasis gain for the microphone. It is useful especially for some external mics that may have low pickup. Setting this value too high will result is audio distortion.
+
+- Range: **0** (minimum gain) to **30** (maximum gain)
+- This is a relative level with no physical unit
+
+**Default value:** `1`
 
 ---
 
