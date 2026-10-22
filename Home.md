@@ -66,7 +66,7 @@
   - [Storage Deferral](https://github.com/nicsure/RMS880/wiki/Storage-Deferral)
   - [T9 Text Entry](https://github.com/nicsure/RMS880/wiki/T9-Text-Entry)
   - [NOAA](https://github.com/nicsure/RMS880/wiki/NOAA)
-  - Factory Reset
+### Factory Reset / Storage Reset
     > When the radio is turned off, press and hold:  
       **(RT-880)** `EMG` _(Top Button)_  
       **(RT-950)** `SK3` _(Bottom Side Button)_  
