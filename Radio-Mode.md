@@ -8,6 +8,10 @@ The frequency range of the radio in this operating mode is from **18 MHz** to **
 
 While Radio mode shares many similarities with other radio models and firmware, providing a familiar environment, there are some notable differences in how nicFW operates that may feel unfamiliar at first.
 
+
+![alt](https://github.com/nicsure/RMS880/blob/main/symbols.jpg?raw=true)
+
+
 ## Positions (VFOs)
 
 The radio can operate on up to three frequencies or channels simultaneously. Historically, these “positions” are called VFOs (Variable Frequency Oscillators) and are labelled A, B, and C from top to bottom.
