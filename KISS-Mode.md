@@ -1,6 +1,8 @@
 # KISS Mode Overview
 
-When **KISS Mode** is enabled, the radio operates as a **TTNC (Transceiver and Terminal Node Controller)**. This mode requires a 38,400 baud serial connection to a host system using the standard programming cable and software capable of communicating via the **KISS protocol**.
+When **KISS Mode** is enabled, the radio operates as a **TTNC (Transceiver and Terminal Node Controller)**. This mode requires a 38,400 baud serial connection to a host system using the standard programming cable and software capable of communicating via the **KISS protocol**.  
+
+KISS mode will also function over Bluetooth Low Energy on radios equipped with that capability.  
 
 See: [Main Menu → APRS → KISS Mode](https://github.com/nicsure/RMS880/wiki/APRS-Menu#kiss-mode)
 
